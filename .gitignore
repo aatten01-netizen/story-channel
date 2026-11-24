@@ -1,0 +1,3 @@
+out/*/audio.wav
+out/*/voice/
+__pycache__/

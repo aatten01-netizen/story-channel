@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "The Day a Wave of Molasses Killed 21 People",
+    "thumb_text": "A 25-foot wave of molasses",
+    "description": "January 15, 1919. A warm winter day in Boston, a giant tank nobody tested, and a disaster that sounds like a joke until you hear what happened. Sample video made with the Story Channel pipeline.",
+    "tags": ["great molasses flood", "boston 1919", "history stories", "true stories", "disaster history", "weird history"]
+  },
+  "sources": [
+    "Wikipedia, 'Great Molasses Flood' - https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+    "Smithsonian Magazine, 'The Great Molasses Flood of 1919' - https://www.smithsonianmag.com/history/the-great-molasses-flood-of-1919-79617510/"
+  ],
+  "style": {"bg": "#0E0F12", "fg": "#F4F1EA", "accent": "#C8782A", "muted": "#9A958C"},
+  "captions": true,
+  "scenes": [
+    {"type": "title", "kicker": "Boston, 1919", "text": "The day a wave of molasses swept through a city",
+     "say": "In 1919, a wave of molasses taller than a two story house swept through a neighborhood in Boston. This is not a joke. Twenty one people never went home."},
+    {"type": "text", "text": "January 15th. Unusually warm for a Boston winter.",
+     "say": "January fifteenth was oddly warm for Boston in winter. People were outside, kids were playing, and workers were eating lunch near the harbor."},
+    {"type": "number", "value": 2300000, "suffix": " gal", "label": "of molasses in one steel tank by the harbor",
+     "say": "Above them stood a steel tank holding about two point three million gallons of molasses, waiting to be turned into industrial alcohol."},
+    {"type": "quote", "text": "The tank leaked so badly that it was painted brown to hide the streaks.", "who": "a detail later told in court",
+     "say": "And the tank had a problem. It leaked so much that the company painted it brown, so the streaks would not show."},
+    {"type": "text", "text": "It was never filled with water to test it. Not once.",
+     "say": "It had never been properly tested. Nobody had filled it with water first to see if it would hold."},
+    {"type": "number", "value": 25, "suffix": " ft", "label": "high wave, moving about 35 miles per hour",
+     "say": "Just after noon, the tank burst. A wave of molasses about twenty five feet high rolled through the streets at around thirty five miles an hour."},
+    {"type": "bars", "title": "The cost", "short": false, "bars": [
+      {"label": "Killed", "value": 21, "show": "21"},
+      {"label": "Injured", "value": 150, "show": "about 150"}],
+     "say": "Twenty one people were killed and around one hundred fifty were hurt. Rescuers struggled for days, because the thick, cold molasses trapped everything it touched."},
+    {"type": "timeline", "short": false, "points": [
+      {"when": "1915", "what": "Tank built fast, never tested"},
+      {"when": "Jan 1919", "what": "Tank bursts"},
+      {"when": "1919-1925", "what": "Huge lawsuit"},
+      {"when": "After", "what": "Stricter building rules"}],
+     "say": "Families sued, and after years in court the company was found responsible. The disaster helped push stricter rules for how big structures are built and checked."},
+    {"type": "text", "text": "Locals say on hot days, the North End still smells sweet.",
+     "say": "People in Boston have said that for years after, on hot summer days, you could still smell molasses. Follow for more true stories that sound made up."}
+  ]
+}

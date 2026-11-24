@@ -1,0 +1,11 @@
+# PLAN - Story Channel
+- [x] 1. Video factory skeleton (Python + ffmpeg instead of Remotion: no browser download needed, runs anywhere free): 16:9 + 9:16 Shorts, README.
+- [ ] 2. CHANNEL-RULES.md: hook formula, pacing, caption style, colors/fonts, script length, banned habits.
+- [x] 3. Script format (JSON: scenes with narration, on-screen text, visual type) + one sample script on a neutral public-domain story.
+- [x] 4. Free TTS step: narration text -> audio file per scene, with timing fed into Remotion.
+- [x] 5. Scene templates: title card, map/timeline, number counter, quote card, chart, captions over stock-free shapes.
+- [x] 6. One-command build: script.json -> finished MP4 + thumbnail PNG + title/description/tags file. Render and check it.
+- [ ] 7. WAIT FOR ANDY: topic/spin + the product the channel sells. Then 10 topic ideas with hooks.
+- [ ] 8. First 3 real videos in the chosen spin, ready for Andy to upload.
+- [ ] 9. Shorts cut from each long video (3 per video).
+- [ ] 10. REVENUE.md path + launch checklist (channel setup steps for Andy).

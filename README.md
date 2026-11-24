@@ -1,0 +1,12 @@
+# Story Channel - video factory
+
+One command turns a story script into a finished YouTube video:
+`python3 make_video.py scripts/<story>.json` (add `--short` for a 9:16 Short)
+
+Output in `out/<story>/`: `video.mp4`, `thumbnail.png`, `upload.md` (title, description, tags, sources).
+Needs: Python + Pillow, ffmpeg, and a voice: your own recordings (best: put 01.wav, 02.wav... in
+out/<story>/voice/), or Piper (free, natural; put a voice .onnx in voices/), or espeak-ng (free, robotic, drafts).
+
+Scene types for scripts: title, text, number (counts up), quote, timeline, bars. Every scene has "say"
+(the narration) and gets burned-in captions.
+Sample: scripts/molasses-flood.json (neutral history story to test the pipeline; the channel topic is Andy's pick).
