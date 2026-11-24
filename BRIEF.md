@@ -20,4 +20,4 @@ His income claim is his own and not verified. He sells a paid community, so trea
   first 10 seconds and a unique angle. Andy recording the voiceover is the safest option for monetization.
 - Bots never upload. The bot makes finished video files plus title, description and thumbnail; Andy uploads.
 - Own product: every video points viewers to something Andy owns (decided with the topic).
-- TOPIC NOT PICKED YET. Andy will choose the spin. Build the topic-neutral pipeline first.
+- TOPIC (Andy, Nov 24, 2026): home and life stories - money mistakes, scams, home disasters. Every video points to the printables in the Shopify store. Weird history was considered and not picked.
