@@ -1,0 +1,110 @@
+# Channel Rules (every video follows these)
+
+Topic (Andy, Nov 24, 2026): **true home and life stories - money mistakes, scams, home disasters.**
+Channel promise in one line: *"Real stories of everyday disasters, and the 5-minute habit that would have stopped them."*
+Every video ends with the matching printable from the store (see the shopify-store repo's PRODUCT-IDEAS.md).
+
+`python3 check_script.py scripts/<story>.json` checks the measurable rules below (marked **[checked]**).
+Fix every ERROR before rendering; WARNINGs need a reason.
+
+---
+
+## 1. Story structure (long video, 6-10 minutes)
+
+| Part | Share | What happens | Scene types that fit |
+|---|---|---|---|
+| 1. Hook | first 10 s | The cost + the tiny mistake + a promise. | title |
+| 2. Stakes | ~10% | Who this person is (no private full names), why the money/home mattered. | text, number |
+| 3. Build-up | ~35% | 3-5 beats where it goes wrong, each beat a small "should have noticed". | text, timeline, quote |
+| 4. The turn | ~10% | The moment it all lands. One big number. | number |
+| 5. Fallout | ~15% | What it really cost: money, time, stress. Real figures from sources. | bars, number |
+| 6. Don't be next | ~20% | 2-3 plain habits that stop this. General tips, not financial/legal advice. | text, bars |
+| 7. Product + next | last 20 s | One soft line about the printable, then a tease of the next story. | text |
+
+Shorts (30-55 s): hook, 3-4 beats, the number, one habit, "full story on the channel". No product pitch in Shorts beyond the pinned comment.
+
+## 2. Hook formula (first scene) **[checked: 35 words max]**
+
+`[Specific cost or loss] + [the small everyday mistake] + [why you should keep watching].`
+
+Patterns to rotate (never the same pattern two uploads in a row):
+- **Cost first:** "One missed letter cost this family their house. It took eleven months, and every warning was in their mailbox."
+- **Mistake first:** "He answered one phone call from his 'bank'. Forty minutes later, his savings were gone."
+- **Ordinary first:** "It started with a drip under the sink. Nine days later, the kitchen floor was in the basement."
+- **Question:** "What does a forgotten $9 subscription cost over ten years? For one couple, more than a used car."
+
+The hook's numbers must appear in the sources. No "you won't believe".
+
+## 3. Pacing and length
+
+- Narration speed ~150 words/minute. Long video: **900-1,600 words** total **[checked]**. Short: 75-140 words.
+- One scene = one idea. Narration per scene **40 words max** (about 15 s) **[checked: error over 45]**, so the picture changes at least every 15 s.
+- On-screen text: **14 words max** per scene **[checked]**; title cards 12. The screen shows the key phrase, the voice tells the story. Never put the full narration on screen (captions already do that).
+- No more than 2 scenes of the same type in a row **[checked as warning]**.
+- Pause (`"pause"`) 0.45 s normal, 1.0-1.5 s only right after the turn.
+
+## 4. Look
+
+Pipeline defaults (make_video.py): DejaVu Sans Bold, dark background, slow push-in, light grain, vignette, burned-in captions (7 words at a time; 4 in Shorts).
+
+| Series | bg | fg | accent | muted |
+|---|---|---|---|---|
+| Money mistakes | `#0E0F12` | `#F4F1EA` | `#3FAE6A` (money green) | `#9A958C` |
+| Scams | `#0E0F12` | `#F4F1EA` | `#D9483B` (warning red) | `#9A958C` |
+| Home disasters | `#0E0F12` | `#F4F1EA` | `#E8A33D` (hazard amber) | `#9A958C` |
+
+- Put the series colors in the script's `"style"` block. Same series = same colors, so viewers recognise it.
+- Thumbnail: `thumb_text` **6 words max** **[checked]**, all caps (the pipeline does this), one number or object in it ("$41,000 PHONE CALL").
+- Captions always on (`"captions": true`). Many viewers watch muted.
+
+## 5. Voice
+
+- Best: Andy's own voice (drop 01.wav, 02.wav... in `out/<story>/voice/`). Calm, plain, like telling a neighbour.
+- Piper (free) is OK for uploads if marked as synthetic in YouTube Studio. espeak is for drafts only, never uploads.
+- Second person in the lesson part ("check your..."), third person in the story part.
+
+## 6. Truth and safety rules (non-negotiable)
+
+- **Real cases only**, from at least **2 sources** with links **[checked]**: news reports, court records, FTC, CFPB, BBB Scam Tracker, insurance-industry reports, government sites.
+- Private people: first name only or "a homeowner in Ohio". Never full names, addresses or photos of private people. Public court cases may use the names in the record, but default to first names anyway.
+- Never write Andy's town, farm town or school town; say "southwest Wisconsin" if it ever comes up.
+- Any number on screen must be in a source. If a source gives a range, say the range. Estimates are said out loud as estimates.
+- Dramatised lines (things nobody recorded) are not shown as `quote` scenes. `quote` = real, sourced words only.
+- **Scam videos explain how to spot and stop a scam, never how to run one.** No scripts a scammer could reuse, no step-by-step of the money-moving part.
+- Lessons are general tips, not financial, legal or insurance advice. Say "talk to your bank / insurer / a licensed pro" where it matters.
+- Never blame or mock the victim. The tone is "this could be any of us".
+- No fake numbers, reviews, testimonials or income claims, ever.
+- YouTube's inauthentic/mass-produced content policy: every video is its own researched story with its own script. No re-voiced copies of other channels, no templated "Top 10" fillers.
+
+## 7. Product mention (the money part) **[checked]**
+
+- Each script has `meta.product` with `name` and `url` (the store link Andy fills in once the store is live; use `"url": "STORE-LINK"` until then).
+- The product name is said once, in the last scene, softly. Template:
+  "If you want to make sure this never happens in your house, I made a simple [printable name]. It's linked in the description." 
+- Description line 1 = the product link. Pinned comment = the same link.
+- One product per video. Never link Andy's four companies (Bedrock Ag/Commodity Wire, Keel, the discipline company, the small business company).
+
+## 8. Titles, descriptions, tags **[checked]**
+
+- Title **60 characters or less** (warning) / 70 (error). Pattern: `[Person] + [small mistake] + [big cost]`, e.g. "He Ignored One Letter From the Bank. It Cost Him His House".
+- Title and thumbnail say different things that add up (thumbnail = the number, title = the story).
+- Description: line 1 product link, then 2-3 sentences of story, then "Sources:" (the pipeline adds them to upload.md; paste them in), then "General information, not financial or legal advice."
+- 5-15 tags: the case, the type of mistake, "true story", "scam story"/"home disaster"/"money mistakes", the product type.
+
+## 9. Banned habits **[checked phrases]**
+
+- "Hey guys, welcome back", "before we start, smash that like button", any intro longer than the hook.
+- "You won't believe", "shocking", "insane", "gone wrong" as filler, ALL-CAPS titles.
+- Promising something in the title the video doesn't show.
+- Fake urgency ("watch before it's deleted").
+- Sad music over a real victim's photo. Real photos of private people at all.
+- Income, savings or "this printable will save you $X" claims.
+- Targeting or mentioning FFA, schools, colleges or students as an audience.
+
+## 10. Before every upload (Andy)
+
+1. `python3 check_script.py scripts/<story>.json` shows no ERRORs.
+2. `python3 make_video.py scripts/<story>.json` and `--short`, then watch the whole thing once.
+3. Check every number against the sources in upload.md.
+4. Mark "altered or synthetic content" if the voice is AI.
+5. Product link in description line 1 and the pinned comment.

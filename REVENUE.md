@@ -1,7 +1,12 @@
 # Revenue
-- Money comes from: Andy's own product linked in every video (picked with the topic), then YouTube ads after
-  monetization (1,000 subs + 4,000 watch hours, or the Shorts route).
-- Estimate only, not a promise: zero until videos get views. The pipeline cuts cost per video to near $0;
-  the story quality decides the money.
-- Missing before first dollar: topic + product (Andy), the pipeline (steps 1-6), first uploads (Andy).
-- Fastest next step: build steps 1-6 so a video can be made the day Andy picks the topic.
+- Topic (Andy, Nov 24): home and life stories (money mistakes, scams, home disasters).
+- Money comes from: the matching printable linked in every video (description line 1 + pinned comment,
+  sold through the store in the shopify-store repo), then YouTube ads after monetization
+  (1,000 subs + 4,000 watch hours, or the Shorts route).
+- Price: printables about $1.99-$7 each, bundle later (set in the shopify-store repo).
+- Estimate only, not a promise: zero until videos get views. Example math, clearly a guess: a video with
+  10,000 views and 0.3% of viewers buying a $5 printable = about $150. The story quality decides the views.
+- Done: video pipeline (steps 1, 3-6), channel rules + script checker (step 2).
+- Missing before first dollar: 10 topic ideas tied to printables (step 7), first 3 real videos (step 8),
+  the store live with real product links (Andy, shopify-store repo), Andy creates the channel and uploads.
+- Fastest next step: step 7 (10 hooks, each tied to a built printable), then write video 1.

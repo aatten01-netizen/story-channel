@@ -1,6 +1,6 @@
 # PLAN - Story Channel
 - [x] 1. Video factory skeleton (Python + ffmpeg instead of Remotion: no browser download needed, runs anywhere free): 16:9 + 9:16 Shorts, README.
-- [ ] 2. CHANNEL-RULES.md: hook formula, pacing, caption style, colors/fonts, script length, banned habits.
+- [x] 2. CHANNEL-RULES.md (done Dec 3: rules for the home/life-stories topic + check_script.py that tests every script): hook formula, pacing, caption style, colors/fonts, script length, banned habits.
 - [x] 3. Script format (JSON: scenes with narration, on-screen text, visual type) + one sample script on a neutral public-domain story.
 - [x] 4. Free TTS step: narration text -> audio file per scene, with timing fed into Remotion.
 - [x] 5. Scene templates: title card, map/timeline, number counter, quote card, chart, captions over stock-free shapes.
