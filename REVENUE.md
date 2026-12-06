@@ -6,7 +6,7 @@
 - Price: printables about $1.99-$7 each, bundle later (set in the shopify-store repo).
 - Estimate only, not a promise: zero until videos get views. Example math, clearly a guess: a video with
   10,000 views and 0.3% of viewers buying a $5 printable = about $150. The story quality decides the views.
-- Done: video pipeline (steps 1, 3-6), channel rules + script checker (step 2).
-- Missing before first dollar: 10 topic ideas tied to printables (step 7), first 3 real videos (step 8),
+- Done: video pipeline (steps 1, 3-6), channel rules + script checker (step 2), 10 sourced story ideas each tied to a built printable (step 7, TOPICS.md).
+- Missing before first dollar: first 3 real videos (step 8),
   the store live with real product links (Andy, shopify-store repo), Andy creates the channel and uploads.
-- Fastest next step: step 7 (10 hooks, each tied to a built printable), then write video 1.
+- Fastest next step: step 8, video 1 = TOPICS.md idea 1 (shoebox scam -> Scam-Proof Household Binder, $4.99). Ideas 2-3 sell the $1.99 Subscription Audit and the $4.99 Home Maintenance Log.

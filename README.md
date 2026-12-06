@@ -4,6 +4,7 @@ One command turns a story script into a finished YouTube video:
 `python3 make_video.py scripts/<story>.json` (add `--short` for a 9:16 Short)
 
 Check a script first: `python3 check_script.py scripts/<story>.json` (rules in CHANNEL-RULES.md).
+Story ideas: `TOPICS.md` (edit `topics.json`, then `python3 check_topics.py --md`).
 
 Output in `out/<story>/`: `video.mp4`, `thumbnail.png`, `upload.md` (title, description, tags, sources).
 Needs: Python + Pillow, ffmpeg, and a voice: your own recordings (best: put 01.wav, 02.wav... in
