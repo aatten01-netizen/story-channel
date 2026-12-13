@@ -1,0 +1,253 @@
+{
+ "meta": {
+  "title": "A Finance Writer Put $50,000 in a Shoebox for a Stranger",
+  "thumb_text": "$50,000 in a shoebox",
+  "description": "The Scam-Proof Household Binder (printable): STORE-LINK\n\nA finance columnist got one call that looked like it came from Amazon. Hours later, she handed $50,000 in cash, in a shoebox, to a stranger in a car. She told the whole story herself so other people would spot it. Here is how the trap was built, step by step, and three plain habits that stop it.\n\nSources are listed below. General information, not financial or legal advice. If a call about your money feels wrong, hang up and call your bank on the number printed on your card.",
+  "tags": [
+   "shoebox scam",
+   "charlotte cowles",
+   "impostor scam",
+   "fake cia agent scam",
+   "amazon scam call",
+   "ftc impersonation scam",
+   "scam story",
+   "true story",
+   "phone scam",
+   "how to spot a scam",
+   "family code word",
+   "scam proof binder",
+   "printable"
+  ],
+  "product": {
+   "name": "Scam-Proof Household Binder",
+   "url": "STORE-LINK"
+  }
+ },
+ "sources": [
+  "ABC7 New York, 'Financial advice columnist shares warning about phone scams after being swindled out of $50K' (Feb 2024) - https://abc7ny.com/phone-scam-artists-nyc-crime-fraud/14445289",
+  "Deseret News, the shoebox scam explained, step by step (Feb 16, 2024) - https://www.deseret.com/u-s-world/2024/2/16/24075114/charlotte-cowles-50000-shoebox-scam-amazon-ftc-cia",
+  "FTC press release, 'Nationwide Fraud Losses Top $10 Billion in 2023' (impostor scams: nearly $2.7 billion reported lost) - https://www.ftc.gov/news-events/news/press-releases/2024/02/nationwide-fraud-losses-top-10-billion-2023-ftc-steps-efforts-protect-public",
+  "Her own account: Charlotte Cowles, 'The Day I Put $50,000 in a Shoe Box and Handed It to a Stranger', New York Magazine / The Cut, Feb 2024"
+ ],
+ "style": {
+  "bg": "#0E0F12",
+  "fg": "#F4F1EA",
+  "accent": "#D9483B",
+  "muted": "#9A958C"
+ },
+ "captions": true,
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "A true story",
+   "text": "She writes money advice. She gave a stranger $50,000.",
+   "say": "She writes money advice for a living. One day she put fifty thousand dollars in a shoebox and handed it to a stranger. Here is every step, and the one that should have stopped it."
+  },
+  {
+   "type": "text",
+   "text": "October 31, 2023. An ordinary afternoon.",
+   "say": "It was October thirty first, twenty twenty three. Charlotte is a finance columnist in New York. She has a family, savings, and a job explaining money to other people. Nobody would call her an easy target."
+  },
+  {
+   "type": "text",
+   "text": "The phone rings. It looks like Amazon.",
+   "say": "That afternoon her phone rang. The caller said she was from Amazon. There was unusual activity on the account, she said. Somebody had been buying laptops and tablets."
+  },
+  {
+   "type": "number",
+   "value": 8000,
+   "prefix": "$",
+   "label": "in MacBooks and iPads she never ordered",
+   "say": "About eight thousand dollars of them. Charlotte checked and couldn't find the order. The caller had an answer ready. It was on a business account in her name. Charlotte had never opened a business account.",
+   "short": false
+  },
+  {
+   "type": "text",
+   "text": "Move one: a problem you can't check.",
+   "say": "This is the first move in almost every impostor scam. They hand you a problem you can't see for yourself. Her bank and her cards looked normal. That should have been a relief. Instead it just felt confusing."
+  },
+  {
+   "type": "title",
+   "text": "Passed to a \"federal investigator\".",
+   "say": "The caller said Amazon worked with the Federal Trade Commission on cases like this, and passed her along. A man came on the line. He gave a name and a badge number, and he sounded calm and official.",
+   "kicker": "Move two"
+  },
+  {
+   "type": "text",
+   "text": "He already knew her address and birthday.",
+   "say": "He asked her to confirm her home address, her birthday, and the last four digits of her Social Security number. He already had them. To her, that felt like proof he was real.",
+   "short": false
+  },
+  {
+   "type": "quote",
+   "text": "Very intimate details",
+   "who": "Charlotte, on what the callers knew (ABC7 New York)",
+   "say": "Later she told reporters the callers had very intimate details about her and her family. Police told her that kind of information can be found or bought online. Knowing your birthday proves nothing."
+  },
+  {
+   "type": "bars",
+   "title": "What he said was tied to her name",
+   "bars": [
+    {
+     "label": "Bank accounts",
+     "value": 22,
+     "show": "22"
+    },
+    {
+     "label": "Vehicles",
+     "value": 9,
+     "show": "9"
+    },
+    {
+     "label": "Properties",
+     "value": 4,
+     "show": "4"
+    }
+   ],
+   "say": "Then the story got bigger. He said twenty two bank accounts, nine vehicles and four properties were tied to her identity, and more than three million dollars had been wired overseas.",
+   "short": false
+  },
+  {
+   "type": "text",
+   "text": "A rental car. Warrants in two states.",
+   "say": "He said a rental car in her name had turned up near the border with drugs in the trunk. Warrants were out in Maryland and Texas. Money laundering. Drug trafficking. All under her name."
+  },
+  {
+   "type": "text",
+   "text": "Now fear is doing the thinking.",
+   "say": "Notice what is happening. Every new detail is worse than the last, and each one lands before she can check the one before it. She is not being careless. Fear is doing her thinking for her.",
+   "short": false
+  },
+  {
+   "type": "number",
+   "value": 80000,
+   "prefix": "about $",
+   "label": "what she said she had, when he asked",
+   "say": "Then he asked how much money she had. She told him, about eighty thousand dollars. That question is the whole point of the call. Everything before it was setup.",
+   "short": false
+  },
+  {
+   "type": "text",
+   "text": "A second \"agent\". This time, the CIA.",
+   "say": "He transferred her again, to a man who said he was with the CIA. Another name, another badge number. Each handoff made the story feel bigger and more official, not less."
+  },
+  {
+   "type": "quote",
+   "text": "Don't tell anyone... everyone is a suspect.",
+   "who": "what the fake agent told her (ABC7 New York)",
+   "say": "And then came the rule that holds the whole scam together. Don't tell anyone. Everyone is a suspect. She was even warned that calling a lawyer would get her arrested."
+  },
+  {
+   "type": "text",
+   "text": "Secrecy is the scam.",
+   "say": "This is the line to remember. A real agency will never tell you to hide something from your own family. The moment someone asks you to keep it secret, you are not talking to the government."
+  },
+  {
+   "type": "text",
+   "text": "Their \"fix\": take the money out, in cash.",
+   "say": "The fix they offered sounded protective. Take about fifty thousand dollars out in cash, so the family would have money while the case was sorted out. In their story, she was saving it, not losing it.",
+   "short": false
+  },
+  {
+   "type": "number",
+   "value": 5,
+   "prefix": "over ",
+   "suffix": " hours",
+   "label": "on the phone, by her own count",
+   "say": "By then she had been on the phone for more than five hours. Long calls are not an accident. The longer you stay on, the harder it is to step back and see the whole picture.",
+   "short": false
+  },
+  {
+   "type": "timeline",
+   "points": [
+    {
+     "when": "Afternoon",
+     "what": "\"Amazon\" calls about fraud"
+    },
+    {
+     "when": "Next",
+     "what": "Fake federal investigator"
+    },
+    {
+     "when": "Then",
+     "what": "Fake CIA agent"
+    },
+    {
+     "when": "Evening",
+     "what": "Cash in a shoebox"
+    }
+   ],
+   "say": "Look at the whole day at once. An online store, then a federal agency, then the CIA, then a bank withdrawal. Each step was only a little bigger than the one before it.",
+   "short": false
+  },
+  {
+   "type": "number",
+   "value": 50000,
+   "prefix": "$",
+   "label": "in cash, packed in a shoebox",
+   "say": "She went to the bank and took out the cash. She was told to put it in a shoebox. Around six that evening, near her home, a car pulled up.",
+   "pause": 0.8
+  },
+  {
+   "type": "text",
+   "text": "Through the back window of a car.",
+   "say": "She put the box through the car's back window. The car drove away. She went back inside, still believing she had just done the careful, responsible thing.",
+   "pause": 1.3
+  },
+  {
+   "type": "title",
+   "text": "It all fell apart.",
+   "say": "Later that night, the story finally stopped making sense. She told her husband. She called the police. The money was gone, and the people who took it were never agents of anything.",
+   "kicker": "That night"
+  },
+  {
+   "type": "text",
+   "text": "The money did not come back.",
+   "say": "She filed a police report. She told reporters she could not get the money back. Cash handed to a stranger is about the hardest money there is to trace.",
+   "short": false
+  },
+  {
+   "type": "text",
+   "text": "So she wrote the whole thing down.",
+   "say": "Then she did something brave. She wrote the full story for New York Magazine, under her own name, so other people would recognise the pattern before it reached them.",
+   "short": false
+  },
+  {
+   "type": "title",
+   "text": "Not to break her. To bend what felt real.",
+   "say": "It's easy to think you would never fall for it. A psychology professor who studies coerced confessions told her the goal was never to break her. It was to slowly bend her sense of what was real.",
+   "short": false,
+   "kicker": "Why it works"
+  },
+  {
+   "type": "number",
+   "value": 2.7,
+   "prefix": "$",
+   "suffix": " billion",
+   "format": "{:.1f}",
+   "label": "reported lost to impostor scams in 2023 (FTC)",
+   "say": "And she is far from alone. The FTC says people reported losing nearly two point seven billion dollars to impostor scams in twenty twenty three. That only counts the people who reported it."
+  },
+  {
+   "type": "text",
+   "text": "Habit 1: Hang up. Call the real number.",
+   "say": "So here is how to keep this out of your house. Habit one. If anyone calls about a problem with your account, hang up. Then call the number on the company's real website, or on the back of your card."
+  },
+  {
+   "type": "title",
+   "kicker": "Habit 2",
+   "text": "\"Don't tell anyone\" means it's a scam.",
+   "say": "Habit two. Real agencies don't ask you to take out cash, buy gift cards, or hand money to a courier. And anyone who says don't tell your family is the scam. Every single time."
+  },
+  {
+   "type": "text",
+   "text": "Habit 3: A family code word.",
+   "say": "Habit three. Pick a family code word and one simple rule. Nobody moves money because of a phone call until they have talked to someone else in the family first. Write it down where everyone sees it."
+  },
+  {
+   "type": "text",
+   "text": "The Scam-Proof Household Binder. Link below.",
+   "say": "If you want this ready on paper, I made a simple Scam-Proof Household Binder, with spots for your real numbers and your code word. It's linked in the description. Next time, a subscription built to be hard to cancel."
+  }
+ ]
+}

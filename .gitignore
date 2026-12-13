@@ -1,3 +1,6 @@
 out/*/audio.wav
 out/*/voice/
 __pycache__/
+voices/*.onnx
+voices/*.onnx.json
+voices/MODEL_CARD

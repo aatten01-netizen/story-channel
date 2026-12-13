@@ -29,7 +29,9 @@ def font(size, bold=True):
 def tts(text, out_wav):
     piper_model = next((ROOT / "voices").glob("*.onnx"), None) if (ROOT / "voices").exists() else None
     if piper_model and shutil.which("piper"):
-        subprocess.run(["piper", "--model", str(piper_model), "--output_file", str(out_wav)],
+        # length_scale 1.3 = about 170 words a minute (Piper's default runs near 225, too fast to follow)
+        subprocess.run(["piper", "--model", str(piper_model), "--length_scale", os.environ.get("PIPER_PACE", "1.3"),
+                        "--sentence_silence", "0.25", "--output_file", str(out_wav)],
                        input=text.encode(), check=True, capture_output=True)
     elif shutil.which("espeak-ng"):
         subprocess.run(["espeak-ng", "-v", "en-us", "-s", "155", "-p", "38", "-w", str(out_wav), text],

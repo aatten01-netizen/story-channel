@@ -6,6 +6,6 @@
 - [x] 5. Scene templates: title card, map/timeline, number counter, quote card, chart, captions over stock-free shapes.
 - [x] 6. One-command build: script.json -> finished MP4 + thumbnail PNG + title/description/tags file. Render and check it.
 - [x] 7. (done Dec 6: topics.json + TOPICS.md, 10 sourced ideas, check_topics.py) TOPIC PICKED (Andy, Nov 24, 2026): HOME AND LIFE STORIES - true stories about money mistakes, scams and home disasters. Product: the printables (sold through the Shopify store). Write 10 topic ideas with hooks, each tied to a printable.
-- [ ] 8. First 3 real videos in the chosen spin, ready for Andy to upload. Start with TOPICS.md ideas 1-3 (shoebox scam, Prime cancel maze, Texas freeze pipes - upload the freeze one by January).
+- [ ] 8. (1 of 3 done Dec 13: shoebox scam in ready/) First 3 real videos in the chosen spin, ready for Andy to upload. Start with TOPICS.md ideas 1-3 (shoebox scam, Prime cancel maze, Texas freeze pipes - upload the freeze one by January).
 - [ ] 9. Shorts cut from each long video (3 per video).
 - [ ] 10. REVENUE.md path + launch checklist (channel setup steps for Andy).

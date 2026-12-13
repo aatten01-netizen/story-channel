@@ -13,3 +13,7 @@ out/<story>/voice/), or Piper (free, natural; put a voice .onnx in voices/), or 
 Scene types for scripts: title, text, number (counts up), quote, timeline, bars. Every scene has "say"
 (the narration) and gets burned-in captions.
 Sample: scripts/molasses-flood.json (neutral history story to test the pipeline; the channel topic is Andy's pick).
+
+Voice setup (free, natural): `pip install piper-tts`, then
+`curl -L https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-en-us-ryan-medium.tar.gz | tar xz -C voices`.
+Pace: PIPER_PACE env var (default 1.3, about 170 words a minute). Finished videos: ready/ + READY.md.
