@@ -198,13 +198,63 @@ def caption(d, w, h, text, p, st, short):
     d.text(((w - tw) / 2, y), s, font=f, fill=st.fg)
 
 
+_GLOW = {}
+
+
+def _glow(size, color):
+    """Soft colored light behind the illustration, made once per size/color."""
+    key = (size, color)
+    if key not in _GLOW:
+        g = Image.new("L", (size, size), 0)
+        ImageDraw.Draw(g).ellipse((size * .28, size * .28, size * .72, size * .72), fill=110)
+        g = g.filter(ImageFilter.GaussianBlur(size // 7))
+        layer = Image.new("RGBA", (size, size), color)
+        layer.putalpha(g)
+        _GLOW[key] = layer
+    return _GLOW[key]
+
+
+def draw_art(base, sc, st, t, p, short):
+    """Dec 13, 2026 (Andy: video 1 was white text on black for 5 minutes): every scene with "art" gets a drawn
+    illustration that floats and pushes in, with a colored glow behind it."""
+    import art as artmod
+    w, h = base.size
+    size = int(min(w, h) * (0.62 if not short else 0.5))
+    pop = ease(p / 0.18)
+    s = max(8, int(size * (0.85 + 0.15 * pop) * (1 + 0.05 * p)))
+    im = artmod.art(sc["art"], s)
+    if sc["art"] in ("phone", "warning"):
+        im = im.rotate(math.sin(t * 9) * 4 * (1 - ease(p / 0.6)), resample=Image.BICUBIC)
+    cx = w * (0.24 if not short else 0.5)
+    cy = h * (0.47 if not short else 0.30) + math.sin(t * 1.3) * h * 0.012
+    gl = _glow(int(size * 1.5), st.accent)
+    base.paste(gl, (int(cx - gl.width / 2), int(cy - gl.height / 2)), gl)
+    base.paste(im, (int(cx - im.width / 2), int(cy - im.height / 2)), im)
+
+
 def render_frame(sc, st, t, p, size, short, show_caption):
     w, h = size
     zoom = 1.0 + 0.04 * p  # slow push-in
     base = Image.new("RGB", (int(w * zoom), int(h * zoom)), st.bg)
     d = ImageDraw.Draw(base)
     grain_lines(d, base.width, base.height, t, "#16181D")
-    SCENES[sc["type"]](base, d, sc, st, t, p)
+    if sc.get("art") and sc["type"] not in ("bars", "timeline"):  # wide charts keep the full frame
+        draw_art(base, sc, st, t, p, short)
+        # text goes in the other part of the frame: right side (wide) or bottom (Shorts)
+        if not short:
+            px = int(base.width * 0.44)
+            panel = Image.new("RGB", (base.width - px, base.height), st.bg)
+            pd = ImageDraw.Draw(panel)
+            SCENES[sc["type"]](panel, pd, sc, st, t, p)
+            text_only = panel.convert("L").point(lambda v: 255 if v > 30 else 0)
+            base.paste(panel, (px, 0), text_only)
+        else:
+            py = int(base.height * 0.5)
+            panel = Image.new("RGB", (base.width, base.height - py), st.bg)
+            SCENES[sc["type"]](panel, ImageDraw.Draw(panel), sc, st, t, p)
+            base.paste(panel, (0, py), panel.convert("L").point(lambda v: 255 if v > 30 else 0))
+    else:
+        SCENES[sc["type"]](base, d, sc, st, t, p)
     ox, oy = (base.width - w) // 2, (base.height - h) // 2
     img = vignette(base.crop((ox, oy, ox + w, oy + h)))
     if show_caption:
@@ -219,6 +269,30 @@ def thumbnail(meta, st, path, size=(1280, 720)):
     w, h = size
     img = Image.new("RGB", size, st.bg)
     d = ImageDraw.Draw(img)
+    if meta.get("thumb_art"):
+        # Dec 13, 2026: a picture people can read at a glance, words in a box beside it
+        import art as artmod
+        gl = _glow(int(h * 1.3), st.accent)
+        img.paste(gl, (int(w * 0.78 - gl.width / 2), int(h * 0.5 - gl.height / 2)), gl)
+        a = artmod.art(meta["thumb_art"], int(h * 0.82)).rotate(-6, resample=Image.BICUBIC, expand=True)
+        img.paste(a, (int(w * 0.78 - a.width / 2), int(h * 0.5 - a.height / 2)), a)
+        words = meta["thumb_text"].upper().split()
+        cut = 1 if any(c.isdigit() for c in words[0]) else len(words) // 2
+        top, bottom = " ".join(words[:cut]), " ".join(words[cut:])
+        f = font(int(h * 0.15))
+        while max(f.getlength(top), f.getlength(bottom)) > w * 0.5 and f.size > 40:
+            f = font(f.size - 4)
+        y = h * 0.22
+        for i, line in enumerate((top, bottom)):
+            if not line:
+                continue
+            tw = f.getlength(line)
+            if i == 0:
+                d.rectangle((w * 0.04, y - h * 0.02, w * 0.04 + tw + w * 0.04, y + f.size + h * 0.03), fill=st.accent)
+            d.text((w * 0.06, y), line, font=f, fill=st.fg, stroke_width=4 if i else 0, stroke_fill=(0, 0, 0))
+            y += f.size * 1.35
+        vignette(img).save(path)
+        return
     d.rectangle((0, 0, w * 0.035, h), fill=st.accent)
     draw_wrapped(d, meta["thumb_text"].upper(), (w * 0.08, h * 0.12, w * 0.92, h * 0.88), font(int(h * 0.15)),
                  st.fg, align="left", line_gap=1.05)

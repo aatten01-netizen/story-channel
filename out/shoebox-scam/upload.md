@@ -11,7 +11,7 @@ Sources are listed below. General information, not financial or legal advice. If
 
 **Tags:** shoebox scam, charlotte cowles, impostor scam, fake cia agent scam, amazon scam call, ftc impersonation scam, scam story, true story, phone scam, how to spot a scam, family code word, scam proof binder, printable
 
-**Length:** 333 seconds
+**Length:** 334 seconds
 
 Before uploading: check every fact against the sources below, and mark the video 'altered or synthetic content' in YouTube Studio if it uses an AI voice.
 
