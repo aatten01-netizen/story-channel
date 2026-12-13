@@ -4,3 +4,5 @@ __pycache__/
 voices/*.onnx
 voices/*.onnx.json
 voices/MODEL_CARD
+# finished copies live in ready/<story>/
+out/shoebox-scam/video.mp4
