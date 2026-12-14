@@ -327,7 +327,27 @@ def render_frame(sc, st, t, p, size, short, show_caption):
     return img
 
 
+def thumbnail_anim(meta, path, size=(1280, 720)):
+    """Dec 14, 2026: thumbnail drawn from an animated scene (meta["thumb_anim"]), zoomed in on the moment, with
+    2-4 huge words in a bold outlined box. One clear emotion, high contrast."""
+    import anim
+    w, h = size
+    img = anim.frame(meta["thumb_anim"], 0.6, 0.99, 1.0, size)
+    d = ImageDraw.Draw(img)
+    words = meta["thumb_text"].upper()
+    f = font(int(h * 0.17))
+    while f.getlength(words) > w * 0.9 and f.size > 50:
+        f = font(f.size - 4)
+    tw = f.getlength(words)
+    x, y = (w - tw) / 2, h * 0.06
+    d.rectangle((x - 24, y - 10, x + tw + 24, y + f.size * 1.2), fill=meta.get("thumb_color", "#D9483B"))
+    d.text((x, y), words, font=f, fill="#FFFFFF", stroke_width=6, stroke_fill="#000000")
+    img.save(path)
+
+
 def thumbnail(meta, st, path, size=(1280, 720)):
+    if meta.get("thumb_anim"):
+        return thumbnail_anim(meta, path, size)
     w, h = size
     img = Image.new("RGB", size, st.bg)
     d = ImageDraw.Draw(img)
@@ -392,9 +412,20 @@ def build(script_path, short=False):
                             str(padded)], check=True)
             pads.append(padded)
             fh.write(f"file '{padded.resolve()}'\n")
-    audio = out / "audio.wav"
+    voice = out / "voice.wav"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
-                    "-c", "pcm_s16le", str(audio)], check=True)
+                    "-c", "pcm_s16le", str(voice)], check=True)
+    # Dec 14, 2026: sound effects + soft music under the voice (sfx.py, made in code)
+    audio = out / "audio.wav"
+    if spec.get("sfx", True):
+        import sfx
+        bed = out / "sfx.wav"
+        sfx.sfx_track(scenes, durs, bed)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(voice), "-i", str(bed), "-filter_complex",
+                        "[1:a]volume=0.55[b];[0:a][b]amix=inputs=2:duration=first:normalize=0", "-c", "pcm_s16le",
+                        str(audio)], check=True)
+    else:
+        shutil.copy(voice, audio)
 
     # 3) frames straight into ffmpeg
     video = out / "video.mp4"

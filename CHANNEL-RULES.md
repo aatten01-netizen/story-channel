@@ -147,3 +147,10 @@ Any scene can carry an "anim" key instead of a static stick beat:
              "then": "<act after walking>", "flip": true}], "props": [{"art": "phone", "x": 840, "y": 560, "size": 160}]}
 Use it for most story scenes: characters walk in, talk, react; camera slowly pushes in. Vary sets and day/night.
 New sets get added to anim.SETS as stories need them (kitchen, car, office...).
+
+## SOUND + THUMBNAILS (Dec 14, 2026)
+- Sound: sfx.py adds rain (night room), city hum (street), footsteps (walking actors), a phone ring (phone prop),
+  a whoosh on cuts and a soft music bed, mixed under the voice automatically. Turn off with "sfx": false.
+- Thumbnails: put "thumb_anim" (an anim scene, zoomed in 1.4-1.6 on the key moment, one clear emotion like shock)
+  and "thumb_text" (2-4 huge words, e.g. "$50,000 GONE") in meta. Optional "thumb_color". Every video and Short
+  gets one.
