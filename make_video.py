@@ -191,7 +191,7 @@ def caption(d, w, h, text, p, st, short):
     s = " ".join(g)
     f = font(int(h * (0.032 if not short else 0.026)))
     tw = f.getlength(s)
-    y = h * (0.88 if not short else 0.80)
+    y = h * (0.88 if not short else 0.91)
     pad = h * 0.012
     d.rounded_rectangle(((w - tw) / 2 - pad * 2, y - pad, (w + tw) / 2 + pad * 2, y + f.size + pad),
                         radius=int(pad), fill=(0, 0, 0))
