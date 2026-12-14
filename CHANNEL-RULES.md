@@ -126,3 +126,16 @@ Pipeline defaults (make_video.py): DejaVu Sans Bold, dark background, slow push-
 8. SHORTS FEED THE LONG VIDEOS: under 60 s, hook in the first 2 s, the end line points to the full story or the
    series ("Full story on the channel"). Stay in the channel's lane so YouTube learns who to show it to.
 9. STORY OVER VISUALS: simple stick art is fine; what wins is a relatable, emotional true story told fast.
+
+## FORMAT TO STUDY: "Your Life at Every Level of ___" (Andy, Dec 14, 2026, from Arnie Finance, 166K subs)
+What their channel does: one recurring character, second-person POV ("you"), a ladder of levels that escalates
+(Level 1 small -> Level 10 extreme), cozy detailed scenes, ~28-30 minute videos (long = more mid-roll ads),
+money-themed topics (winning the lottery, living on an island, surviving a blackout).
+OUR VERSION (never copy their character, art, titles word for word or scripts):
+- Our own recurring stick MASCOT (one named stick guy who stars in every video), our own Piper voice.
+- Money Gone Wrong ladder series, grounded in REAL stories and real numbers at each level, e.g.
+  "Every Level of Getting Scammed (from a $5 gift card to $50,000 in a shoebox)",
+  "Every Level of Going Broke", "Every Level of Winning Money and Losing It All" (real lottery-winner cases),
+  "Every Level of Debt". Each level = one real, sourced case or real statistic.
+- Length: start at 8-12 min (8+ min allows mid-roll ads). Go longer only after retention holds 50%+.
+- Alternate: one ladder video, then one single true story, so we learn which one the audience wants.
