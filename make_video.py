@@ -53,6 +53,7 @@ class Style:
         self.fg = s.get("fg", "#F4F1EA")
         self.accent = s.get("accent", "#E8A33D")
         self.muted = s.get("muted", "#8D8A84")
+        self.look = s.get("look", "illustrated")   # "stick": white page, stick people act it out (Dec 14, 2026)
 
 
 def ease(t):
@@ -232,7 +233,56 @@ def draw_art(base, sc, st, t, p, short):
     base.paste(im, (int(cx - im.width / 2), int(cy - im.height / 2)), im)
 
 
+def stick_words(sc):
+    """The few bold words shown above the stick people."""
+    if sc["type"] == "number":
+        val = sc.get("prefix", "") + sc.get("format", "{:,.0f}").format(sc["value"]) + sc.get("suffix", "")
+        return val, sc.get("label", "")
+    if sc["type"] == "quote":
+        return "\u201c" + sc["text"] + "\u201d", sc.get("who", "")
+    return sc.get("text", ""), sc.get("kicker", "")
+
+
+def render_stick(sc, st, t, p, size, short, show_caption):
+    """Dec 14, 2026 (Andy: stick-figure story videos): the cast acts the beat on a white page, the scene's prop
+    next to them, the scene's words big at the top."""
+    import stick, art as artmod
+    w, h = size
+    if sc["type"] in ("bars", "timeline"):
+        img = Image.new("RGB", size, "#FFFFFF")
+        dark = Style({"bg": "#FFFFFF", "fg": "#111111", "accent": st.accent, "muted": "#555555"})
+        SCENES[sc["type"]](img, ImageDraw.Draw(img), sc, dark, t, p)
+    else:
+        cast_h = int(h * (0.66 if not short else 0.5))
+        cast, slots = stick.scene(stick.beat_of(sc), w, cast_h, t, p)
+        img = Image.new("RGB", size, "#FFFFFF")
+        top = h - cast_h
+        img.paste(cast, (0, top), cast)
+        if sc.get("art") and "prop" in slots:
+            cx, cy, ps = slots["prop"]
+            pop = ease(p / 0.2)
+            ps = max(8, int(ps * 2 * (0.7 + 0.3 * pop)))
+            im = artmod.art(sc["art"], ps)
+            img.paste(im, (int(cx - ps / 2), int(top + cy - ps / 2)), im)
+        d = ImageDraw.Draw(img)
+        big, small = stick_words(sc)
+        accent = sc["type"] == "number"
+        f = font(int(h * (0.075 if len(big) < 60 else 0.055)))
+        draw_wrapped(d, big, (w * 0.07, h * 0.05, w * 0.93, top + h * 0.06), f,
+                     st.accent if accent else "#111111", reveal=ease(p / 0.3))
+        if small:
+            draw_wrapped(d, small, (w * 0.12, top + h * 0.02, w * 0.88, top + h * 0.1), font(int(h * 0.034), False),
+                         "#555555", reveal=ease((p - 0.15) / 0.3))
+    # no burned-in captions in the stick look: the big words on top carry it, like the stick story channels
+    fade = min(1.0, p * 8, (1 - p) * 12)
+    if fade < 1:
+        img = Image.blend(Image.new("RGB", (w, h), "#FFFFFF"), img, max(0.0, fade))
+    return img
+
+
 def render_frame(sc, st, t, p, size, short, show_caption):
+    if st.look == "stick":
+        return render_stick(sc, st, t, p, size, short, show_caption)
     w, h = size
     zoom = 1.0 + 0.04 * p  # slow push-in
     base = Image.new("RGB", (int(w * zoom), int(h * zoom)), st.bg)
