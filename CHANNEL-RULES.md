@@ -139,3 +139,11 @@ OUR VERSION (never copy their character, art, titles word for word or scripts):
   "Every Level of Debt". Each level = one real, sourced case or real statistic.
 - Length: start at 8-12 min (8+ min allows mid-roll ads). Go longer only after retention holds 50%+.
 - Alternate: one ladder video, then one single true story, so we learn which one the audience wants.
+
+## ANIMATED SCENES (anim.py, Dec 14, 2026; Andy approved the test clip direction)
+Any scene can carry an "anim" key instead of a static stick beat:
+{"set": "room|street|bank", "time": "day|night", "camera": {"zoom": [1.0, 1.15], "pan": [0, 80]},
+ "actors": [{"who": "her|him|scammer|mascot", "x": 700 or [300, 760], "act": "walk|talk|phone|shock|sad|point|wave|idle",
+             "then": "<act after walking>", "flip": true}], "props": [{"art": "phone", "x": 840, "y": 560, "size": 160}]}
+Use it for most story scenes: characters walk in, talk, react; camera slowly pushes in. Vary sets and day/night.
+New sets get added to anim.SETS as stories need them (kitchen, car, office...).

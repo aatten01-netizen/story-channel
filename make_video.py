@@ -281,6 +281,18 @@ def render_stick(sc, st, t, p, size, short, show_caption):
 
 
 def render_frame(sc, st, t, p, size, short, show_caption):
+    if sc.get("anim"):  # Dec 14, 2026: animated scene (anim.py): set, moving actors, camera, depth
+        import anim
+        img = anim.frame(sc["anim"], t, p, 1.0, size)
+        if sc.get("text") and sc["anim"].get("words", True):
+            d = ImageDraw.Draw(img)
+            w, h = size
+            f = font(int(h * 0.06))
+            draw_wrapped(d, sc["text"], (w * 0.06, h * 0.04, w * 0.94, h * 0.2), f, "#FFFFFF", reveal=ease(p / 0.3))
+        fade = min(1.0, p * 8, (1 - p) * 12)
+        if fade < 1:
+            img = Image.blend(Image.new("RGB", size, "#000000"), img, max(0.0, fade))
+        return img
     if st.look == "stick":
         return render_stick(sc, st, t, p, size, short, show_caption)
     w, h = size

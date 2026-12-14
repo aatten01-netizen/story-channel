@@ -42,11 +42,11 @@ def _line(c, pts, lw):
     c.stroke()
 
 
-def figure(c, x, y, u, arms=(0.0, 0.0), legs=0.0, lean=0.0, hair=False, hat=False, face="flat", ink=INK):
+def figure(c, x, y, u, arms=(0.0, 0.0), legs=0.0, lean=0.0, hair=False, hat=False, face="flat", ink=INK, lw_scale=1.0):
     """A stick person standing on (x, y). u = head radius. arms: angle of each arm in radians from hanging down
     (positive lifts it outward). legs: walking swing. face: flat, smile, shock, sad."""
     c.set_source_rgb(*ink)
-    lw = u * 0.32
+    lw = u * 0.32 * lw_scale
     hip = (x + lean * u, y - u * 4.2)
     neck = (x + lean * u * 1.6, y - u * 7.2)
     head = (neck[0], neck[1] - u * 1.15)
