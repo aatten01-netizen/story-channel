@@ -108,3 +108,21 @@ Pipeline defaults (make_video.py): DejaVu Sans Bold, dark background, slow push-
 3. Check every number against the sources in upload.md.
 4. Mark "altered or synthetic content" if the voice is AI.
 5. Product link in description line 1 and the pinned comment.
+
+## WHAT WORKS FOR STICK-FIGURE STORY VIDEOS (research, Dec 14, 2026; every script must follow)
+1. HOOK IN 5-10 SECONDS. No intro, no "welcome back", no logo. Scene 1 says the most shocking true fact or the
+   payoff question. Most viewers who leave do it in the first 30 seconds.
+2. PROMISE MATCH. Scene 1 must say exactly what the title and thumbnail promised. A click-y title the opening
+   doesn't back up kills retention.
+3. CHANGE THE PICTURE EVERY 4-6 SECONDS. Keep each "say" to 1-2 short sentences and split long beats into more
+   scenes (video 1 averaged ~11 s a scene: too slow). No long static scenes.
+4. OPEN LOOPS + RE-HOOKS. Every ~60 s raise a new question ("but that wasn't the worst part") and answer it later.
+   Don't save every good moment for the end: few viewers are left there. Put a small payoff every minute.
+5. TARGET: 60-70% average view percentage on videos under 5 minutes. Andy/the bot checks the retention graph each
+   week; a cliff in the first 30 s = fix the hook, a dip mid-video = cut that part next time.
+6. THUMBNAILS: one clear emotion or object (shock, money, danger), high contrast, 2-4 big words. No horror bait,
+   no giant red arrows.
+7. TITLES: curiosity or a big number + plain words ("She Put $50,000 in a Shoebox for a Stranger").
+8. SHORTS FEED THE LONG VIDEOS: under 60 s, hook in the first 2 s, the end line points to the full story or the
+   series ("Full story on the channel"). Stay in the channel's lane so YouTube learns who to show it to.
+9. STORY OVER VISUALS: simple stick art is fine; what wins is a relatable, emotional true story told fast.
