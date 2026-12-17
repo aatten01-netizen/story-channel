@@ -172,6 +172,10 @@ Model to copy for structure and quality: scripts/every-level-scammed.json (117 s
 - Shorts (--short): keep people at x 760-1160, one or two at a time; "phone" at x 1250 or leave it out; put "words" at y -420 (above the heads).
 - Thumbnail: meta.thumb_toon (a toon scene, people at size 2.0, y 1370, words top and bottom, faces uncovered).
 - Until the printables store is live: "no_product": true in meta, and no product line. Never publish "STORE-LINK".
+- VOICE (Andy, Dec 17, "make it sound human"; he picked Voice A): Kokoro am_michael, free. Install: pip install kokoro-onnx; toon_video.py
+  downloads the model by itself. This replaces Piper ryan-medium everywhere. Recording takes about 8 minutes for a 10-minute
+  video, so run `python3 toon_video.py scripts/x.json --voice-only` first, then `python3 make_video.py scripts/x.json`.
+  Write like people talk: contractions, short and long sentences mixed, so the voice has something to act.
 - Say it out loud: if the voice gets a name wrong, add it to SAY in toon_video.py (Madoff -> Maydoff).
 - Check before shipping: render stills of every shot (python3 toon.py scripts/x.json <n> out.png) and LOOK at them.
 - A new story may need a new set or prop: add it to toon.py in the same flat style (that keeps videos from looking alike).

@@ -9,17 +9,17 @@ Buck falls for all ten so you don't have to.
 
 CHAPTERS
 0:00 Intro
-0:27 Level 1: The Tiny Fee
-1:00 Level 2: The Gift Card
-1:36 Level 3: The Shoebox
-2:15 Level 4: The Eiffel Tower
-3:07 Level 5: The Movie Star
-4:01 Level 6: The Video Call
-4:45 Level 7: The Bank Boss
-5:52 Level 8: The Fake Bill
-6:29 Level 9: The Airport
-7:15 Level 10: The Man Everyone Trusted
-8:34 The trick behind all ten
+0:30 Level 1: The Tiny Fee
+1:08 Level 2: The Gift Card
+1:48 Level 3: The Shoebox
+2:34 Level 4: The Eiffel Tower
+3:32 Level 5: The Movie Star
+4:33 Level 6: The Video Call
+5:24 Level 7: The Bank Boss
+6:39 Level 8: The Fake Bill
+7:21 Level 9: The Airport
+8:15 Level 10: The Man Everyone Trusted
+9:43 The trick behind all ten
 
 Sources are listed below. General information, not financial or legal advice. If a call or message about your money feels off, stop and contact the company yourself on a number you already had. In the US you can report fraud at ReportFraud.ftc.gov.
 
@@ -47,6 +47,6 @@ Sources:
 
 **Tags:** scams, every level of, scam stories, true story, bernie madoff, eiffel tower scam, deepfake video call, fake airport scam, pig butchering scam, gift card scam, stick figure story, money mistakes, how to spot a scam
 
-**Length:** 9:14
+**Length:** 10:28
 
 **Settings:** altered/synthetic content: YES (AI voice). Made for kids: NO. Upload captions.srt as English captions.

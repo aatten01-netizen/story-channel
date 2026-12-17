@@ -1,6 +1,6 @@
 """Builds a toon video (scripts with "style": {"look": "toon"}). Called by make_video.py, or directly:
     python3 toon_video.py scripts/<story>.json [--short]
-Voice: Piper ryan-medium (Andy's pick). Renders on every core, about 4-6 minutes for a 10-minute video.
+Voice: Kokoro (free, natural). Change it with VOICE=am_puck etc. Renders on every core, about 4-6 minutes for a 10-minute video.
 Writes out/<name>/video.mp4, thumbnail.png, captions.srt and upload.md (chapters filled in from the level cards).
 """
 import json
@@ -16,23 +16,43 @@ import toon
 
 ROOT = pathlib.Path(__file__).parent
 FPS = 24
-PACE = os.environ.get("PIPER_PACE", "1.14")                         # lower = faster. 1.14 is about 185 words a minute
 
 
 SAY = {"Madoff": "Maydoff"}                                         # words the voice gets wrong: spelling it reads right
+VOICE = os.environ.get("VOICE", "am_michael")                       # Kokoro voice (free, Apache license)
+SPEED = float(os.environ.get("VOICE_SPEED", "1.07"))
+GAP = .16                                                           # extra breath after every line
+KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 
 
-def speak(args):
-    text, path = args
-    for a, b in SAY.items():
-        text = text.replace(a, b)
-    txt = path.with_suffix(".txt")
-    if path.exists() and txt.exists() and txt.read_text() == text + PACE:
-        return
-    model = next((ROOT / "voices").glob("*.onnx"))
-    subprocess.run(["piper", "--model", str(model), "--length_scale", PACE, "--sentence_silence", "0.18",
-                    "--output_file", str(path)], input=text.encode(), check=True, capture_output=True)
-    txt.write_text(text + PACE)
+def speak_all(lines, paths):
+    """Every line in the Kokoro voice (Andy, Dec 17: "make it sound human"). Finished lines are kept and reused."""
+    import numpy as np
+    k = None
+    for i, (text, path) in enumerate(zip(lines, paths)):
+        for a, b in SAY.items():
+            text = text.replace(a, b)
+        # people don't hold one steady speed: short punch lines slow down, long ones move along
+        n = len(text.split())
+        speed = round(SPEED * (.93 if n <= 6 else 1.0 if n <= 22 else 1.03), 3)
+        key, txt = f"{text}|{VOICE}|{speed}", path.with_suffix(".txt")
+        if path.exists() and txt.exists() and txt.read_text() == key:
+            continue
+        if k is None:
+            from kokoro_onnx import Kokoro
+            vd = ROOT / "voices"
+            vd.mkdir(exist_ok=True)
+            for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+                if not (vd / f).exists():
+                    subprocess.run(["curl", "-fsSL", "-o", str(vd / f), KOKORO + f], check=True)
+            k = Kokoro(str(vd / "kokoro-v1.0.onnx"), str(vd / "voices-v1.0.bin"))
+        x, sr = k.create(text, voice=VOICE, speed=speed, lang="en-us")
+        with wave.open(str(path), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(sr)
+            w.writeframes((np.clip(x, -1, 1) * 32000).astype(np.int16).tobytes())
+        txt.write_text(key)
 
 
 def secs(p):
@@ -70,9 +90,10 @@ def build(path, short=False):
     size = (1080, 1920) if short else (1920, 1080)
     cores = os.cpu_count() or 2
     wavs = [vd / f"{i:03d}.wav" for i in range(len(scenes))]
-    with ProcessPoolExecutor(cores) as ex:
-        list(ex.map(speak, [(s["say"], p) for s, p in zip(scenes, wavs)]))
-    frames = [max(8, round((secs(p) + s.get("pause", .12)) * FPS)) for s, p in zip(scenes, wavs)]
+    speak_all([s["say"] for s in scenes], wavs)
+    if "--voice-only" in sys.argv:
+        return out
+    frames = [max(8, round((secs(p) + s.get("pause", .12) + GAP) * FPS)) for s, p in zip(scenes, wavs)]
     durs = [n / FPS for n in frames]
     total = sum(durs)
     # voice: each line padded to its exact frame count, so picture and sound never drift
@@ -93,7 +114,7 @@ def build(path, short=False):
     # the bed ducks under the voice, then the whole mix is set to YouTube loudness
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out / "voice.wav"), "-i", str(out / "sfx.wav"),
                     "-filter_complex",
-                    "[0:a]aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,"
+                    "[0:a]aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=2:attack=12:release=160:makeup=1.6,"
                     "asplit[v][k];[1:a]aresample=48000,volume=0.8[b];"
                     "[b][k]sidechaincompress=threshold=0.04:ratio=3:attack=15:release=250[d];"
                     "[v][d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000",
