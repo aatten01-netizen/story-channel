@@ -11,3 +11,4 @@
 - Missing before first dollar: videos 2-3 (step 8),
   the store live with real product links (Andy, shopify-store repo), Andy creates the channel and uploads.
 - Fastest next step: Andy creates the channel and uploads video 1; bot builds video 2 (Prime cancel maze -> $1.99 Subscription Audit). Idea 3 sell the $1.99 Subscription Audit and the $4.99 Home Maintenance Log.
+- Dec 17: channel is live with video 1; video 2 (9:14, long enough for mid-roll ads once monetized) is upload-ready. Missing before the first dollar: views, then 1,000 subs + 4,000 watch hours for ads; the store live for printables. Fastest next step: publish video 2 and keep one a week going.

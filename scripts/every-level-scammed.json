@@ -1,0 +1,5041 @@
+{
+ "meta": {
+  "title": "Every Level of Getting Scammed (Up to $65 Billion)",
+  "thumb_text": "LEVEL 10: $65 BILLION",
+  "description": "A bank paid $242 million for an airport that did not exist. A company wired $25 million after a video call where everyone else was fake. These are ten levels of getting scammed, from a tiny delivery fee to $65 billion, all from real cases and government fraud data.\n\nBuck falls for all ten so you don't have to.\n\nCHAPTERS\n@@CH@@\n\nSources are listed below. General information, not financial or legal advice. If a call or message about your money feels off, stop and contact the company yourself on a number you already had. In the US you can report fraud at ReportFraud.ftc.gov.",
+  "no_product": true,
+  "thumb_toon": {
+   "set": "burstred",
+   "cam": [
+    960,
+    540,
+    1.0,
+    960,
+    540,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "buck",
+     "x": 400,
+     "act": "shock",
+     "size": 2.0,
+     "y": 1370
+    },
+    {
+     "who": "crook",
+     "x": 1520,
+     "act": "give",
+     "size": 2.0,
+     "y": 1370,
+     "flip": true,
+     "face": "smug",
+     "item": "bag"
+    }
+   ],
+   "fx": [
+    {
+     "k": "words",
+     "at": 0,
+     "t": "LEVEL 10",
+     "x": 960,
+     "y": 185,
+     "size": 290,
+     "rot": -0.03,
+     "col": "#FFD84D"
+    },
+    {
+     "k": "words",
+     "at": 0,
+     "t": "$65 BILLION",
+     "x": 960,
+     "y": 930,
+     "size": 230,
+     "rot": -0.02
+    }
+   ]
+  },
+  "tags": [
+   "scams",
+   "every level of",
+   "scam stories",
+   "true story",
+   "bernie madoff",
+   "eiffel tower scam",
+   "deepfake video call",
+   "fake airport scam",
+   "pig butchering scam",
+   "gift card scam",
+   "stick figure story",
+   "money mistakes",
+   "how to spot a scam"
+  ]
+ },
+ "sources": [
+  "FTC, Top text scams of 2024 (fake package delivery most reported; $470M reported lost) - https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2025/04/top-text-scams-2024",
+  "FTC, Scammers prefer gift cards (median reported loss $1,000, first nine months of 2021) - https://ftc.gov/news-events/blogs/data-spotlight/2021/12/scammers-prefer-gift-cards-not-just-any-card-will-do",
+  "ABC7 New York, finance columnist scammed out of $50K - https://abc7ny.com/phone-scam-artists-nyc-crime-fraud/14445289",
+  "Deseret News, the shoebox scam explained - https://www.deseret.com/u-s-world/2024/2/16/24075114/charlotte-cowles-50000-shoebox-scam-amazon-ftc-cia",
+  "Smithsonian, The Smoothest Con Man That Ever Lived ($70,000; other accounts give different amounts) - https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/",
+  "Smithsonian, The Man Who Sold the Eiffel Tower. Twice. - https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/",
+  "Euronews, French woman duped by AI Brad Pitt scheme - https://www.euronews.com/2025/01/15/viral-scam-french-woman-duped-by-ai-brad-pitt-love-scheme-faces-cyberbullying",
+  "Global News, Brad Pitt scam - https://globalnews.ca/news/10959758/brad-pitt-scam",
+  "The Independent via AOL, customs fee, daughter's warning - https://www.aol.com/ai-brad-pitt-cons-woman-160839413.html",
+  "CNN via AOL, Arup revealed as $25 million deepfake victim - https://www.aol.com/british-engineering-giant-arup-revealed-030558591.html",
+  "SCMP, Arup confirmed as victim (15 transfers, 5 accounts) - https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe",
+  "U.S. Attorney, District of Kansas, former CEO of failed bank sentenced - https://www.justice.gov/usao-ks/pr/former-ceo-failed-bank-sentenced-prison",
+  "CNBC via AOL, the $12 million request and the $8 million wire the same day - https://www.aol.com/news/cryptocurrency-pig-butchering-scam-wrecks-202959513.html",
+  "AP via Fortune, church, club, college fund and the FBI recovery - https://fortune.com/2024/11/05/fbi-embezzled-kansas-banker-cryptocurrency-account-cayman-islands/",
+  "NPR, guilty plea in the Google and Facebook invoice scheme - https://www.npr.org/2019/03/25/706715377",
+  "CyberScoop, five years for the $120 million scheme ($99M and $23M) - https://cyberscoop.com/facebook-google-scam-man-sentenced/",
+  "The New Humanitarian (UN IRIN), the fictitious Abuja airport - https://www.thenewhumanitarian.org/news/2004/02/06",
+  "Wikipedia, Emmanuel Nwude (timeline and the Santander meeting) - https://en.wikipedia.org/wiki/Emmanuel_Nwude",
+  "U.S. Justice Department, Madoff Victim Fund final distribution (93.71%) - https://www.justice.gov/opa/pr/justice-departments-10th-distribution-brings-total-provided-over-43b-nearly-full-recovery",
+  "A&E, Bernie Madoff (confession, warnings, $65B on paper vs about $17.5B) - https://www.aetv.com/articles/bernie-madoff"
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false,
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "A bank once paid two hundred and forty two million dollars for an airport that did not exist.",
+   "pause": 0.12,
+   "toon": {
+    "set": "field",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 560,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "sign",
+      "at": 0,
+      "x": 1330,
+      "y": 800,
+      "t": "AIRPORT|COMING SOON"
+     },
+     {
+      "k": "plane",
+      "at": 0,
+      "ghost": true,
+      "y": 230
+     },
+     {
+      "k": "words",
+      "at": 0.35,
+      "t": "$242,000,000",
+      "y": 960
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A company sent twenty five million after a video call where every single face was fake.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 400,
+      "act": "idle",
+      "switch": [
+       0.6,
+       "shock"
+      ],
+      "flip": false
+     }
+    ],
+    "fx": [
+     {
+      "k": "callw",
+      "at": 0,
+      "mask": 0.6,
+      "box": [
+       640,
+       100,
+       1000,
+       560
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     480,
+     1.05,
+     1060,
+     440,
+     1.25
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And it all starts with a text message about a package.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 620,
+      "act": "hold",
+      "item": "phone",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "at": 0,
+      "x": 1400,
+      "name": "Delivery",
+      "msgs": [
+       [
+        "them",
+        "Your package is on hold. Pay a small fee to release it."
+       ]
+      ]
+     }
+    ],
+    "cam": [
+     760,
+     600,
+     1.1,
+     700,
+     620,
+     1.25
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "These are ten levels of getting scammed, and every one of them really happened.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "10 LEVELS. ALL REAL.",
+      "y": 170
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "This is Buck. Buck is going to fall for all ten, so you don't have to.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.1,
+      "x": 960,
+      "y": 948,
+      "t": "BUCK",
+      "size": 46
+     },
+     {
+      "k": "bubble",
+      "at": 0.6,
+      "t": "Wait, all ten?",
+      "x": 1300,
+      "y": 330
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Watch for one thing. The same trick shows up at every level, and it's the only part you need to remember.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "think",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.35,
+      "t": "THE SAME TRICK",
+      "y": 170
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     580,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level one. The tiny fee.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burst",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 1,
+      "t": "THE TINY FEE"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Your phone buzzes. It says your package couldn't be delivered.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": [
+       250,
+       760
+      ],
+      "act": "walk",
+      "then": "hold",
+      "item": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "at": 0.35,
+      "x": 1420,
+      "name": "Postal Service",
+      "msgs": [
+       [
+        "them",
+        "We could not deliver your package."
+       ],
+       [
+        "them",
+        "Pay a small redelivery fee here."
+       ]
+      ],
+      "gap": 0.25
+     }
+    ],
+    "cam": [
+     820,
+     600,
+     1.05,
+     820,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     ""
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the thing is, you really are waiting on a package. Almost everybody is.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.3,
+      "art": "parcel",
+      "x": 1290,
+      "y": 330,
+      "size": 80
+     },
+     {
+      "k": "prop",
+      "at": 0.45,
+      "art": "parcel",
+      "x": 1440,
+      "y": 300,
+      "size": 60
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.25,
+     960,
+     590,
+     1.4
+    ],
+    "hud": [
+     "LEVEL 1",
+     ""
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It only wants a small redelivery fee. So you type in your card.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "type"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.25,
+      "x": 1430,
+      "y": 520,
+      "title": "REDELIVERY",
+      "rows": [
+       [
+        "Fee",
+        "small"
+       ],
+       [
+        "Card number",
+        "**** ****"
+       ]
+      ],
+      "w": 520
+     }
+    ],
+    "cam": [
+     1000,
+     620,
+     1.2,
+     1020,
+     620,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 1",
+     ""
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But nobody wanted the fee. They wanted the card.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "hold",
+      "item": "cards",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "THEY WANTED THE CARD",
+      "y": 180,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.2,
+     960,
+     600,
+     1.45
+    ],
+    "hud": [
+     "LEVEL 1",
+     ""
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The Federal Trade Commission says fake deliveries were the most reported text scam of twenty twenty four.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0,
+      "x": 960,
+      "y": 540,
+      "w": 820,
+      "s": 1.5,
+      "title": "MOST REPORTED TEXT SCAMS, 2024",
+      "rows": [
+       "1.  Fake package delivery",
+       "2.  Fake job offers",
+       "3.  Fake bank fraud alerts"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 1",
+     ""
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Put every kind of text scam together, and people reported losing four hundred and seventy million dollars in one year.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 470000000,
+      "label": "reported lost to text scams in 2024"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 1",
+     ""
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level one costs you a new bank card and a bad afternoon. It goes up from here.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.6,
+      "t": "IT GETS WORSE",
+      "y": 200
+     }
+    ],
+    "cam": [
+     860,
+     620,
+     1.2,
+     840,
+     620,
+     1.4
+    ],
+    "hud": [
+     "LEVEL 1",
+     ""
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level two. The gift card.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 2,
+      "t": "THE GIFT CARD"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now the phone rings, and the voice on the other end says you owe money. Today.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 620,
+      "act": "phone",
+      "face": "worried"
+     },
+     {
+      "who": "crook",
+      "x": 1330,
+      "act": "phone",
+      "flip": true,
+      "face": "angry"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "You owe us. Pay today.",
+      "x": 1180,
+      "y": 280,
+      "w": 420,
+      "tail": 1
+     }
+    ],
+    "cam": [
+     960,
+     580,
+     1.1,
+     960,
+     580,
+     1.2
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 2",
+     "$1,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They might say they're the government. Or your power company. Or your own grandson.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 480,
+      "act": "point",
+      "mute": true
+     },
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "shrug"
+     },
+     {
+      "who": "son",
+      "x": 1440,
+      "act": "wave"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.1,
+      "x": 480,
+      "y": 360,
+      "t": "Government?"
+     },
+     {
+      "k": "tag",
+      "at": 0.4,
+      "x": 960,
+      "y": 360,
+      "t": "Power company?"
+     },
+     {
+      "k": "tag",
+      "at": 0.7,
+      "x": 1440,
+      "y": 330,
+      "t": "Grandson?"
+     }
+    ],
+    "cam": [
+     960,
+     620,
+     1.05,
+     960,
+     620,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$1,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then comes the strange part. They want to be paid in gift cards.",
+   "pause": 0.12,
+   "toon": {
+    "set": "store",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.5,
+      "t": "In what?",
+      "x": 960,
+      "y": 320
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     900,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$1,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So you stand at the register, reading the numbers off the back, out loud, to a stranger.",
+   "pause": 0.12,
+   "toon": {
+    "set": "store",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "phone",
+      "item": null
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "Four, nine, two, seven...",
+      "x": 1100,
+      "y": 300,
+      "w": 420
+     },
+     {
+      "k": "prop",
+      "at": 0.1,
+      "art": "cards",
+      "x": 700,
+      "y": 760,
+      "size": 56
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.25,
+     840,
+     600,
+     1.45
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$1,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That's as good as handing over cash. The moment they have the numbers, the money is gone.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 1380,
+      "act": "cheer",
+      "face": "happy"
+     },
+     {
+      "who": "buck",
+      "x": 520,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0,
+      "path": [
+       560,
+       640,
+       1330,
+       560
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$1,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In the government's numbers from twenty twenty one, the typical person who paid this way lost a thousand dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 1000,
+      "label": "typical reported loss, first nine months of 2021"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$1,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So here's a rule with no exceptions. No real bill in the world gets paid in gift cards.",
+   "pause": 0.3,
+   "toon": {
+    "set": "store",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "point",
+      "face": "angry"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.5,
+      "t": "NEVER",
+      "x": 1330,
+      "y": 520,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$1,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level three. The shoebox.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 3,
+      "t": "THE SHOEBOX"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In October of twenty twenty three, a woman in New York got a call that seemed to come from Amazon.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 760,
+      "act": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.1,
+      "top": "OCT 2023",
+      "t": "31",
+      "x": 330,
+      "y": 330
+     }
+    ],
+    "cam": [
+     900,
+     600,
+     1.05,
+     840,
+     610,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$50,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And here's what she did for a living. She wrote advice about money.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "type",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 940,
+      "w": 560
+     },
+     {
+      "k": "words",
+      "at": 0.5,
+      "t": "MONEY COLUMNIST",
+      "y": 940
+     }
+    ],
+    "cam": [
+     1020,
+     600,
+     1.15,
+     1020,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$50,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The call got passed along. To a man who said he was with the Federal Trade Commission. Then to another, who said he was C I A.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 560,
+      "act": "talk"
+     },
+     {
+      "who": "gov",
+      "x": 1360,
+      "act": "talk",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.2,
+      "x": 560,
+      "y": 340,
+      "t": "\"FTC\""
+     },
+     {
+      "k": "tag",
+      "at": 0.65,
+      "x": 1360,
+      "y": 340,
+      "t": "\"CIA\""
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$50,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They told her that her identity had been stolen, that her family could be in danger, and that she couldn't tell a soul.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 700,
+      "act": "phone",
+      "face": "worried"
+     },
+     {
+      "who": "crook",
+      "x": 1250,
+      "act": "think",
+      "face": "smug",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.6,
+      "t": "Don't tell anyone.",
+      "x": 1080,
+      "y": 290,
+      "w": 420,
+      "tail": 1
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.15,
+     960,
+     600,
+     1.35
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 3",
+     "$50,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That same day she went to the bank, took out fifty thousand dollars, and put it in a shoebox.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "her",
+      "x": [
+       300,
+       900
+      ],
+      "act": "walk",
+      "then": "hold",
+      "item": "box"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     820,
+     600,
+     1.1,
+     900,
+     620,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$50,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then she walked outside and handed it through the window of a car.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 700,
+      "act": "give",
+      "item": "box",
+      "face": "worried"
+     },
+     {
+      "who": "crook",
+      "x": 1180,
+      "act": "give",
+      "flip": true,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.55,
+      "t": "$50,000",
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     940,
+     600,
+     1.15,
+     960,
+     610,
+     1.35
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 3",
+     "$50,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "She told the story herself, so other people would recognize it. Because if it can happen to her, smart has nothing to do with it.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.6,
+      "t": "SMART DOESN'T|PROTECT YOU",
+      "y": 200
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     620,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$50,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level four. The Eiffel Tower.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 4,
+      "t": "THE EIFFEL TOWER"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Paris. Nineteen twenty five. The Eiffel Tower is rusting, and it costs a fortune to look after.",
+   "pause": 0.12,
+   "toon": {
+    "set": "paris",
+    "cast": [],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.2,
+      "top": "PARIS",
+      "t": "1925",
+      "x": 400,
+      "y": 330
+     }
+    ],
+    "cam": [
+     1100,
+     560,
+     1.0,
+     1200,
+     470,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A very well dressed man invites the city's biggest scrap metal dealers to one of its finest hotels.",
+   "pause": 0.12,
+   "toon": {
+    "set": "hotel",
+    "cast": [
+     {
+      "who": "count",
+      "x": 960,
+      "act": "wave"
+     },
+     {
+      "who": "buyer",
+      "x": 430,
+      "act": "idle"
+     },
+     {
+      "who": "man",
+      "x": 640,
+      "act": "idle"
+     },
+     {
+      "who": "buyer",
+      "x": 1290,
+      "act": "idle",
+      "flip": true
+     },
+     {
+      "who": "man",
+      "x": 1490,
+      "act": "idle",
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.0,
+     960,
+     580,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He says he works for the government, and he has a secret. They're tearing the tower down, and selling it for scrap.",
+   "pause": 0.12,
+   "toon": {
+    "set": "hotel",
+    "cast": [
+     {
+      "who": "count",
+      "x": 760,
+      "act": "talk"
+     },
+     {
+      "who": "buyer",
+      "x": 1220,
+      "act": "think",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.4,
+      "t": "Seven thousand tons of iron.",
+      "x": 1010,
+      "y": 270,
+      "w": 460
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.15,
+     920,
+     600,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He was not from the government. He was a con man named Victor Lustig, and the tower was not for sale.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "count",
+      "x": 960,
+      "act": "idle",
+      "switch": [
+       0.45,
+       "cheer"
+      ],
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.55,
+      "t": "CON MAN",
+      "x": 1390,
+      "y": 420,
+      "size": 120
+     },
+     {
+      "k": "tag",
+      "at": 0.1,
+      "x": 560,
+      "y": 560,
+      "t": "VICTOR LUSTIG",
+      "size": 50
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.15,
+     960,
+     600,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He picked one buyer. The one who was new in town, and wanted to be taken seriously.",
+   "pause": 0.12,
+   "toon": {
+    "set": "hotel",
+    "cast": [
+     {
+      "who": "buyer",
+      "x": 960,
+      "act": "think",
+      "face": "worried"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     620,
+     1.1,
+     960,
+     600,
+     1.6
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And then he did something brilliant. He hinted that he'd like a bribe.",
+   "pause": 0.12,
+   "toon": {
+    "set": "hotel",
+    "cast": [
+     {
+      "who": "count",
+      "x": 800,
+      "act": "think",
+      "face": "smug"
+     },
+     {
+      "who": "buyer",
+      "x": 1160,
+      "act": "idle",
+      "flip": true,
+      "switch": [
+       0.5,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.5,
+      "t": "HE ASKED FOR A BRIBE",
+      "y": 200
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.2,
+     960,
+     600,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Because who asks for a bribe, except a real official? That's what closed it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "hotel",
+    "cast": [
+     {
+      "who": "buyer",
+      "x": 760,
+      "act": "give",
+      "item": "cash"
+     },
+     {
+      "who": "count",
+      "x": 1180,
+      "act": "give",
+      "flip": true,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0.2,
+      "path": [
+       850,
+       640,
+       1110,
+       640
+      ],
+      "n": 6,
+      "arc": 90
+     }
+    ],
+    "cam": [
+     960,
+     620,
+     1.25,
+     970,
+     620,
+     1.4
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "According to Smithsonian magazine, he walked away with seventy thousand dollars, and was on his way out of the country within the hour.",
+   "pause": 0.12,
+   "toon": {
+    "set": "paris",
+    "cast": [
+     {
+      "who": "count",
+      "x": [
+       500,
+       1500
+      ],
+      "act": "run",
+      "item": "bag"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "$70,000",
+      "y": 200
+     }
+    ],
+    "cam": [
+     960,
+     580,
+     1.0,
+     1060,
+     580,
+     1.1
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The buyer was too embarrassed to call the police. So Lustig came back to Paris, and tried to sell it again.",
+   "pause": 0.3,
+   "toon": {
+    "set": "paris",
+    "cast": [
+     {
+      "who": "count",
+      "x": 1000,
+      "act": "wave",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "sign",
+      "at": 0.5,
+      "x": 500,
+      "y": 800,
+      "t": "FOR SALE|(AGAIN)"
+     }
+    ],
+    "cam": [
+     900,
+     600,
+     1.05,
+     860,
+     580,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$70,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level five. The movie star.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 5,
+      "t": "THE MOVIE STAR"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A woman in France gets a message on social media. It says it's from Brad Pitt's mother.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 760,
+      "act": "hold",
+      "item": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "at": 0.25,
+      "x": 1420,
+      "name": "New message",
+      "msgs": [
+       [
+        "them",
+        "Hello. I am Brad Pitt's mother."
+       ],
+       [
+        "them",
+        "My son needs a woman like you."
+       ]
+      ],
+      "gap": 0.3
+     }
+    ],
+    "cam": [
+     820,
+     600,
+     1.1,
+     800,
+     610,
+     1.25
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then he writes to her himself. She thinks it's fake. But he keeps writing, and it goes on for about a year.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 820,
+      "act": "hold",
+      "item": "phone",
+      "face": "worried",
+      "switch": [
+       0.7,
+       "think"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "at": 0,
+      "x": 1420,
+      "name": "Brad",
+      "msgs": [
+       [
+        "them",
+        "Good morning."
+       ],
+       [
+        "me",
+        "Is this really you?"
+       ],
+       [
+        "them",
+        "Ask me anything."
+       ],
+       [
+        "them",
+        "I think about you every day."
+       ]
+      ],
+      "gap": 0.2
+     }
+    ],
+    "cam": [
+     840,
+     600,
+     1.2,
+     820,
+     610,
+     1.4
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "First he wants to send her luxury gifts. There's just a customs fee. Nine thousand euros.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 760,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.1,
+      "art": "parcel",
+      "x": 1160,
+      "y": 480,
+      "size": 90
+     },
+     {
+      "k": "count",
+      "at": 0.4,
+      "to": 9000,
+      "pre": "€",
+      "x": 1280,
+      "y": 260,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     580,
+     1.1,
+     960,
+     580,
+     1.15
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then he's sick. He needs surgery, and he says his divorce has frozen all of his accounts.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 700,
+      "act": "idle",
+      "switch": [
+       0.3,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "at": 0,
+      "x": 1380,
+      "name": "Brad",
+      "msgs": [
+       [
+        "them",
+        "IMG"
+       ],
+       [
+        "them",
+        "I can't reach my money."
+       ],
+       [
+        "them",
+        "Please help me."
+       ]
+      ],
+      "gap": 0.25
+     }
+    ],
+    "cam": [
+     820,
+     600,
+     1.15,
+     800,
+     600,
+     1.3
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He even sends photos from the hospital bed. They were made with a computer.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "type",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 940,
+      "w": 560
+     },
+     {
+      "k": "stamp",
+      "at": 0.6,
+      "t": "FAKE PHOTOS",
+      "x": 960,
+      "y": 230,
+      "size": 120
+     }
+    ],
+    "cam": [
+     1060,
+     600,
+     1.15,
+     1060,
+     600,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Her own daughter tried to warn her. But by then, this was the person she talked to every morning.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 680,
+      "act": "sad"
+     },
+     {
+      "who": "her",
+      "x": 1180,
+      "act": "talk",
+      "flip": true,
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.15,
+      "t": "Mom. It's not him.",
+      "x": 960,
+      "y": 300,
+      "w": 430,
+      "tail": 1
+     }
+    ],
+    "cam": [
+     940,
+     600,
+     1.15,
+     940,
+     600,
+     1.3
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "She sent eight hundred and thirty thousand euros. About eight hundred and fifty thousand dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 850000,
+      "label": "€830,000, over about a year"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then one day she saw the real Brad Pitt in the news. With his real girlfriend.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 760,
+      "act": "hold",
+      "item": "phone",
+      "switch": [
+       0.5,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     780,
+     560,
+     1.6
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "When she went on television to warn people, strangers made so much fun of her that the channel took the interview down.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "HA HA",
+      "x": 480,
+      "y": 330,
+      "w": 300,
+      "tail": 1
+     },
+     {
+      "k": "bubble",
+      "at": 0.5,
+      "t": "HA HA HA",
+      "x": 1450,
+      "y": 300,
+      "w": 360
+     },
+     {
+      "k": "bubble",
+      "at": 0.65,
+      "t": "LOL",
+      "x": 1380,
+      "y": 600,
+      "w": 260
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     620,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And that's a big reason these scams keep working. The people who know the most are scared to talk.",
+   "pause": 0.35,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 960,
+      "act": "sad"
+     },
+     {
+      "who": "buck",
+      "x": [
+       200,
+       790
+      ],
+      "act": "walk",
+      "then": "give"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     620,
+     1.15,
+     900,
+     620,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$850,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level six. The video call.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burst",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 6,
+      "t": "THE VIDEO CALL"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "January, twenty twenty four. A man in the finance department in Hong Kong gets an email from his boss.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 900,
+      "act": "type"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 880,
+      "w": 580
+     },
+     {
+      "k": "date",
+      "at": 0.1,
+      "top": "JAN",
+      "t": "2024",
+      "x": 330,
+      "y": 330
+     }
+    ],
+    "cam": [
+     1000,
+     600,
+     1.1,
+     1000,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's about a secret transaction. And he does the right thing. He gets suspicious.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 800,
+      "act": "think",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.1,
+      "x": 1400,
+      "y": 500,
+      "title": "FROM: THE CFO",
+      "rows": [
+       "Confidential.",
+       "Tell no one.",
+       "We need a transfer."
+      ],
+      "w": 500
+     },
+     {
+      "k": "words",
+      "at": 0.65,
+      "t": "SMELLS FISHY",
+      "y": 960,
+      "x": 800,
+      "size": 100
+     }
+    ],
+    "cam": [
+     900,
+     600,
+     1.15,
+     880,
+     600,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So he gets on a video call. And there's his boss. And there are his coworkers. All of them talking.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 330,
+      "act": "idle",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "callw",
+      "at": 0,
+      "box": [
+       640,
+       100,
+       1060,
+       600
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     480,
+     1.0,
+     1120,
+     430,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He relaxes. You can fake an email. You can't fake a whole room full of people.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 960,
+      "act": "shrug",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     620,
+     1.2,
+     960,
+     600,
+     1.45
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They faked the whole room.",
+   "pause": 0.5,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "call",
+      "at": 0,
+      "mask": 0.35,
+      "box": [
+       360,
+       190,
+       1200,
+       700
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Hong Kong police said everyone else on that call was a computer generated copy. He was the only real person there.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.35,
+      "t": "EVERYONE ELSE WAS FAKE",
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.2,
+     960,
+     580,
+     1.6
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "By the time he checked with the head office, he had made fifteen transfers. Two hundred million Hong Kong dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son2",
+      "x": [
+       500,
+       900
+      ],
+      "act": "walk",
+      "then": "phone",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0,
+      "path": [
+       980,
+       600,
+       1900,
+       200
+      ],
+      "n": 10
+     }
+    ],
+    "cam": [
+     960,
+     580,
+     1.05,
+     980,
+     580,
+     1.15
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That's more than twenty five million, in U S money. From the engineering firm behind the Sydney Opera House.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 25600000,
+      "label": "15 transfers, 5 bank accounts"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$25 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level seven. The bank boss.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 7,
+      "t": "THE BANK BOSS"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "We're in a small town in Kansas. About two thousand people, one little bank, and the man who runs it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "wave"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     1000,
+     560,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Late in twenty twenty two, a stranger messages him about crypto. He puts in five thousand dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 780,
+      "act": "hold",
+      "item": "phone",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "at": 0.1,
+      "x": 1420,
+      "name": "New friend",
+      "msgs": [
+       [
+        "them",
+        "I can show you how I invest."
+       ],
+       [
+        "me",
+        "How much to start?"
+       ],
+       [
+        "them",
+        "$5,000 is fine."
+       ]
+      ],
+      "gap": 0.22
+     }
+    ],
+    "cam": [
+     840,
+     600,
+     1.1,
+     820,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "On the screen, it grows. So he puts in more. Over a million dollars of his own.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 420,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "at": 0,
+      "kind": "up",
+      "title": "YOUR BALANCE (TRUST US)",
+      "box": [
+       700,
+       170,
+       960,
+       600
+      ]
+     }
+    ],
+    "cam": [
+     800,
+     600,
+     1.1,
+     800,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But every time he tries to take it out, there's a problem. And the fix is always more money.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.15,
+      "x": 1380,
+      "y": 500,
+      "w": 600,
+      "title": "WITHDRAWAL",
+      "rows": [
+       [
+        "Status",
+        "LOCKED",
+        "#D9483B"
+       ],
+       [
+        "To unlock",
+        "send more"
+       ]
+      ]
+     },
+     {
+      "k": "stamp",
+      "at": 0.6,
+      "t": "DENIED",
+      "x": 1380,
+      "y": 560
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So he takes forty thousand dollars from his church.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "hold",
+      "item": "cash",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "CHURCH: $40,000",
+      "y": 200
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.15,
+     960,
+     600,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ten thousand from an investment club. Sixty thousand from his daughter's college fund.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "hold",
+      "item": "bag",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.02,
+      "t": "CLUB: $10,000",
+      "y": 150,
+      "size": 100
+     },
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "COLLEGE FUND: $60,000",
+      "y": 290,
+      "size": 100
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.25,
+     960,
+     600,
+     1.4
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And then he starts wiring the bank's money.",
+   "pause": 0.35,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "type",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 740,
+      "w": 560
+     },
+     {
+      "k": "fly",
+      "at": 0.2,
+      "path": [
+       1100,
+       560,
+       1900,
+       120
+      ],
+      "n": 10
+     }
+    ],
+    "cam": [
+     960,
+     580,
+     1.1,
+     960,
+     600,
+     1.35
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One day he visits his neighbor, and asks to borrow twelve million dollars. For ten days. He offers him a million for the favor.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 700,
+      "act": "talk",
+      "face": "worried"
+     },
+     {
+      "who": "farmer",
+      "x": 1200,
+      "act": "idle",
+      "flip": true,
+      "switch": [
+       0.45,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.15,
+      "t": "I need twelve million dollars.",
+      "x": 880,
+      "y": 270,
+      "w": 480
+     }
+    ],
+    "cam": [
+     960,
+     590,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The neighbor sees it right away, and tells him. You're in a scam. Get out.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 700,
+      "act": "sad"
+     },
+     {
+      "who": "farmer",
+      "x": 1200,
+      "act": "talk",
+      "flip": true,
+      "face": "angry"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "You're in a scam. Get out.",
+      "x": 1030,
+      "y": 270,
+      "w": 480,
+      "tail": 1
+     }
+    ],
+    "cam": [
+     980,
+     600,
+     1.15,
+     1040,
+     600,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That same day, he had the bank wire another eight million.",
+   "pause": 0.4,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 8000000,
+      "label": "sent the same day he was warned"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Eleven wires. Forty seven million dollars. The bank was shut down that July.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 420,
+      "act": "sad"
+     },
+     {
+      "who": "her",
+      "x": 600,
+      "act": "sad"
+     },
+     {
+      "who": "man",
+      "x": 780,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.55,
+      "t": "CLOSED",
+      "x": 1350,
+      "y": 600,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.05,
+     1000,
+     560,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He was the victim of the scam. He was also a thief. A judge gave him more than twenty four years.",
+   "pause": 0.12,
+   "toon": {
+    "set": "jail",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "cuffed"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bars",
+      "at": 0.45
+     },
+     {
+      "k": "words",
+      "at": 0.65,
+      "t": "24 YEARS",
+      "y": 930
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "There is one good part. The F B I tracked down about eight million of it, and the shareholders in that little town were told they'd be paid back.",
+   "pause": 0.3,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 420,
+      "act": "cheer"
+     },
+     {
+      "who": "her",
+      "x": 620,
+      "act": "cheer"
+     },
+     {
+      "who": "man",
+      "x": 820,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0.1,
+      "path": [
+       1900,
+       100,
+       620,
+       560
+      ],
+      "n": 8
+     }
+    ],
+    "cam": [
+     900,
+     570,
+     1.05,
+     800,
+     590,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 7",
+     "$47 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level eight. The fake bill.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 8,
+      "t": "THE FAKE BILL"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "What if you didn't have to trick a person at all? What if you could just send a bill?",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "hold",
+      "item": "paper",
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.15,
+     960,
+     600,
+     1.4
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A man in Lithuania notices that two huge companies buy their hardware from the same supplier in Taiwan.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 420,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.2,
+      "x": 1300,
+      "y": 300,
+      "t": "BIG COMPANY 1",
+      "size": 62,
+      "col": "#2F6DB5"
+     },
+     {
+      "k": "tag",
+      "at": 0.35,
+      "x": 1300,
+      "y": 480,
+      "t": "BIG COMPANY 2",
+      "size": 62,
+      "col": "#2FAE7B"
+     },
+     {
+      "k": "tag",
+      "at": 0.6,
+      "x": 1300,
+      "y": 700,
+      "t": "SAME SUPPLIER",
+      "size": 72,
+      "col": "#D9483B"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     560,
+     1.08
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So he registers his own company. With the exact same name.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 760,
+      "act": "wave",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.1,
+      "x": 1330,
+      "y": 430,
+      "w": 560,
+      "title": "COMPANY NAME",
+      "rows": [
+       [
+        "Real one",
+        "Same name"
+       ],
+       [
+        "His one",
+        "Same name",
+        "#D9483B"
+       ]
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     580,
+     1.1,
+     960,
+     580,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And he starts sending invoices. For millions.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 420,
+      "act": "give",
+      "item": "paper",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.05,
+      "x": 900,
+      "y": 430,
+      "w": 430,
+      "rot": -0.12,
+      "title": "INVOICE",
+      "rows": [
+       [
+        "Servers",
+        "$$$"
+       ]
+      ],
+      "total": "PAY NOW"
+     },
+     {
+      "k": "doc",
+      "at": 0.35,
+      "x": 1200,
+      "y": 520,
+      "w": 430,
+      "rot": 0.06,
+      "title": "INVOICE",
+      "rows": [
+       [
+        "Servers",
+        "$$$"
+       ]
+      ],
+      "total": "PAY NOW"
+     },
+     {
+      "k": "doc",
+      "at": 0.6,
+      "x": 1500,
+      "y": 430,
+      "w": 430,
+      "rot": -0.03,
+      "title": "INVOICE",
+      "rows": [
+       [
+        "Servers",
+        "$$$"
+       ]
+      ],
+      "total": "PAY NOW"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     560,
+     1.1
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And they paid. For about two years. The companies were Facebook and Google.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 560,
+      "act": "give",
+      "item": "cash",
+      "face": "happy"
+     },
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "give",
+      "item": "cash",
+      "face": "happy"
+     },
+     {
+      "who": "crook",
+      "x": 1480,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0,
+      "path": [
+       700,
+       600,
+       1420,
+       560
+      ],
+      "n": 9
+     },
+     {
+      "k": "words",
+      "at": 0.6,
+      "t": "FACEBOOK AND GOOGLE",
+      "y": 180
+     }
+    ],
+    "cam": [
+     960,
+     590,
+     1.0,
+     960,
+     590,
+     1.1
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ninety nine million dollars from one. Twenty three million from the other.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 99000000,
+      "y": 330,
+      "size": 170,
+      "label": "from Facebook"
+     },
+     {
+      "k": "count",
+      "at": 0.5,
+      "to": 23000000,
+      "y": 690,
+      "size": 170,
+      "label": "from Google"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.04
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He got five years in prison. And both companies say they got most or all of their money back.",
+   "pause": 0.12,
+   "toon": {
+    "set": "jail",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "cuffed"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bars",
+      "at": 0.15
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "You probably won't. Which is why you check every bill against something you actually bought.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "item": "paper",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.5,
+      "t": "DID I BUY THIS?",
+      "y": 200
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.15,
+     960,
+     610,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 8",
+     "$122 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level nine. The airport.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burst",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 9,
+      "t": "THE AIRPORT"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nineteen ninety five. A director at a bank in Brazil hears from the head of Nigeria's central bank.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 800,
+      "act": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.1,
+      "top": "BRAZIL",
+      "t": "1995",
+      "x": 330,
+      "y": 330
+     }
+    ],
+    "cam": [
+     900,
+     600,
+     1.1,
+     860,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "There's a new airport going up, and he can get in early. There's a ten million dollar commission in it, just for him.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 560,
+      "act": "think",
+      "face": "happy"
+     },
+     {
+      "who": "gov",
+      "x": 1300,
+      "act": "talk",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.5,
+      "t": "Ten million. For you.",
+      "x": 1090,
+      "y": 270,
+      "w": 440,
+      "tail": 1
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Except the man on the phone isn't the head of any central bank.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "phone",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.5,
+      "t": "NOT HIM",
+      "x": 1380,
+      "y": 420,
+      "size": 140
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.15,
+     960,
+     600,
+     1.4
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the airport is a field.",
+   "pause": 0.5,
+   "toon": {
+    "set": "field",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 700,
+      "act": "shrug",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "sign",
+      "at": 0,
+      "x": 1300,
+      "y": 800,
+      "t": "AIRPORT|COMING SOON"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     1000,
+     540,
+     1.12
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "For about three years, the money goes out. And apparently, nobody checks that there's an airport.",
+   "pause": 0.12,
+   "toon": {
+    "set": "field",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 1480,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0,
+      "path": [
+       -100,
+       150,
+       1400,
+       620
+      ],
+      "n": 12,
+      "arc": 60
+     },
+     {
+      "k": "plane",
+      "at": 0.5,
+      "y": 200,
+      "x0": -900,
+      "x1": 1500
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     1000,
+     560,
+     1.1
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then a Spanish bank offers to buy them. And in a meeting, somebody asks a very simple question.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 1350,
+      "act": "sit",
+      "y": 900,
+      "face": "worried",
+      "flip": true
+     },
+     {
+      "who": "wolf",
+      "x": 560,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "table",
+      "at": 0
+     },
+     {
+      "k": "bubble",
+      "at": 0.6,
+      "t": "Where is all your money?",
+      "x": 820,
+      "y": 250,
+      "w": 460
+     }
+    ],
+    "cam": [
+     960,
+     590,
+     1.05,
+     960,
+     590,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two fifths of everything the bank was worth was supposedly sitting in an account in the Cayman Islands. With no one watching it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "idle",
+      "face": "worried",
+      "switch": [
+       0.6,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.65,
+      "t": "WHERE IS IT?",
+      "y": 200
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.2,
+     960,
+     570,
+     1.6
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two hundred and forty two million dollars. The families who owned the bank had to cover it themselves.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 242000000,
+      "label": "paid for an airport that was never built"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The sale went through. But by two thousand and one, the bank was gone too.",
+   "pause": 0.35,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.5,
+      "t": "GONE",
+      "x": 1420,
+      "y": 470,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 9",
+     "$242 MILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level ten. The man everyone trusted.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 10,
+      "t": "THE MAN EVERYONE TRUSTED"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "At level ten, there's no strange phone call. No rush. Nobody even asks you for money.",
+   "pause": 0.12,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "wolf",
+      "x": 960,
+      "act": "idle",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     570,
+     1.3
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "You have to ask him. Because Bernie Madoff used to be the chairman of the Nasdaq stock market.",
+   "pause": 0.12,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "wolf",
+      "x": 1180,
+      "act": "think",
+      "face": "smug"
+     },
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "give",
+      "item": "bag",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.45,
+      "x": 1180,
+      "y": 370,
+      "t": "BERNIE MADOFF"
+     }
+    ],
+    "cam": [
+     960,
+     590,
+     1.15,
+     980,
+     590,
+     1.3
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He didn't promise to make you rich. He promised something better. Boring.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "wolf",
+      "x": 380,
+      "act": "shrug",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "at": 0,
+      "kind": "steady",
+      "title": "A LITTLE MORE, EVERY YEAR",
+      "box": [
+       680,
+       180,
+       960,
+       600
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     560,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Good years, bad years, your account went up a little. Every month, a statement came in the mail.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 800,
+      "act": "hold",
+      "item": "paper",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.3,
+      "x": 1400,
+      "y": 500,
+      "w": 520,
+      "title": "STATEMENT",
+      "rows": [
+       [
+        "January",
+        "up"
+       ],
+       [
+        "February",
+        "up"
+       ],
+       [
+        "March",
+        "up"
+       ]
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     590,
+     1.1,
+     940,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The statements came off a printer. The trades on them never happened.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "wolf",
+      "x": 960,
+      "act": "type",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 940,
+      "w": 560,
+      "screen": "#F3EFE6"
+     },
+     {
+      "k": "stamp",
+      "at": 0.55,
+      "t": "NEVER HAPPENED",
+      "x": 960,
+      "y": 230,
+      "size": 120
+     }
+    ],
+    "cam": [
+     1040,
+     600,
+     1.1,
+     1040,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "When somebody wanted their money back, he paid them with the next person's money. That's a Ponzi scheme.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 420,
+      "act": "give",
+      "item": "cash"
+     },
+     {
+      "who": "wolf",
+      "x": 960,
+      "act": "give",
+      "face": "smug"
+     },
+     {
+      "who": "her",
+      "x": 1480,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0,
+      "path": [
+       520,
+       600,
+       920,
+       600
+      ],
+      "n": 5,
+      "arc": 90
+     },
+     {
+      "k": "fly",
+      "at": 0.35,
+      "path": [
+       1040,
+       600,
+       1420,
+       580
+      ],
+      "n": 5,
+      "arc": 90
+     }
+    ],
+    "cam": [
+     960,
+     590,
+     1,
+     960,
+     590,
+     1.1
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One man did the math, and worked out it was impossible. He warned the government again and again, for eight years.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son",
+      "x": 700,
+      "act": "talk",
+      "face": "angry"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.15,
+      "x": 1200,
+      "y": 420,
+      "w": 420,
+      "rot": -0.1,
+      "title": "WARNING",
+      "rows": [
+       "The math",
+       "doesn't work."
+      ]
+     },
+     {
+      "k": "doc",
+      "at": 0.45,
+      "x": 1390,
+      "y": 520,
+      "w": 420,
+      "rot": 0.05,
+      "title": "WARNING",
+      "rows": [
+       "Please look",
+       "at this."
+      ]
+     },
+     {
+      "k": "doc",
+      "at": 0.7,
+      "x": 1560,
+      "y": 410,
+      "w": 420,
+      "rot": -0.03,
+      "title": "WARNING",
+      "rows": [
+       "AGAIN."
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     580,
+     1.05,
+     960,
+     580,
+     1.12
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They checked on Madoff more than once. And they missed it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "cop",
+      "x": [
+       300,
+       860
+      ],
+      "act": "walk",
+      "then": "shrug"
+     },
+     {
+      "who": "wolf",
+      "x": 1200,
+      "act": "wave",
+      "flip": true,
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     590,
+     1.1,
+     1000,
+     590,
+     1.25
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then the two thousand eight crash hits, and everybody wants their money at the same time. Seven billion dollars of it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "her",
+      "x": 300,
+      "act": "run"
+     },
+     {
+      "who": "buck",
+      "x": 520,
+      "act": "point"
+     },
+     {
+      "who": "man",
+      "x": 740,
+      "act": "point"
+     },
+     {
+      "who": "farmer",
+      "x": 960,
+      "act": "point"
+     },
+     {
+      "who": "wolf",
+      "x": 1540,
+      "act": "idle",
+      "face": "worried",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "chartw",
+      "at": 0,
+      "kind": "crash",
+      "box": [
+       680,
+       60,
+       640,
+       330
+      ],
+      "title": "2008"
+     },
+     {
+      "k": "words",
+      "at": 0.6,
+      "t": "$7 BILLION. NOW.",
+      "y": 980
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1,
+     960,
+     600,
+     1.08
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "On December tenth, he told his two sons the truth.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "wolf",
+      "x": 700,
+      "act": "sad"
+     },
+     {
+      "who": "son",
+      "x": 1150,
+      "act": "idle",
+      "flip": true,
+      "switch": [
+       0.6,
+       "shock"
+      ]
+     },
+     {
+      "who": "son2",
+      "x": 1350,
+      "act": "idle",
+      "flip": true,
+      "switch": [
+       0.7,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.45,
+      "t": "It's all just one big lie.",
+      "x": 880,
+      "y": 280,
+      "w": 470
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.3
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "His own sons turned him in. He was arrested the next day.",
+   "pause": 0.35,
+   "toon": {
+    "set": "jail",
+    "cast": [
+     {
+      "who": "wolf",
+      "x": 960,
+      "act": "cuffed"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bars",
+      "at": 0.5
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "On paper, people thought they had sixty five billion dollars. Most of it had never existed.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 65,
+      "suf": " BILLION",
+      "label": "what the fake statements added up to"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The real money they had put in, and couldn't get back, was about seventeen and a half billion.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 17.5,
+      "dec": 1,
+      "suf": " BILLION",
+      "label": "real money people had put in"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He got a hundred and fifty years, and died in prison. And investigators spent sixteen years chasing that money down.",
+   "pause": 0.12,
+   "toon": {
+    "set": "jail",
+    "cast": [
+     {
+      "who": "wolf",
+      "x": 960,
+      "act": "sit",
+      "y": 900
+     }
+    ],
+    "fx": [
+     {
+      "k": "bars",
+      "at": 0
+     },
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "150 YEARS",
+      "y": 930
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     620,
+     1.3
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And they found a lot of it. A Justice Department fund has paid forty thousand victims back about ninety four cents on the dollar.",
+   "pause": 0.4,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "her",
+      "x": 560,
+      "act": "cheer"
+     },
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "cheer"
+     },
+     {
+      "who": "farmer",
+      "x": 1360,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain",
+      "at": 0
+     },
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "94% PAID BACK",
+      "y": 200
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1,
+     960,
+     600,
+     1.12
+    ],
+    "hud": [
+     "LEVEL 10",
+     "$65 BILLION"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So. Ten levels. Did you catch the trick?",
+   "pause": 0.5,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "DID YOU CATCH IT?",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ]
+   },
+   "chapter": "The trick behind all ten"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The package text. The C I A man. The hotel in Paris. The boss on the video call.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 360,
+      "act": "idle",
+      "face": "smug"
+     },
+     {
+      "who": "gov",
+      "x": 760,
+      "act": "idle",
+      "face": "smug"
+     },
+     {
+      "who": "count",
+      "x": 1160,
+      "act": "idle",
+      "face": "smug"
+     },
+     {
+      "who": "wolf",
+      "x": 1560,
+      "act": "idle",
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Every one of them borrowed a name you already trusted. And then they counted on you not to check.",
+   "pause": 0.35,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 360,
+      "act": "wave",
+      "face": "smug"
+     },
+     {
+      "who": "gov",
+      "x": 760,
+      "act": "wave",
+      "face": "smug"
+     },
+     {
+      "who": "count",
+      "x": 1160,
+      "act": "wave",
+      "face": "smug"
+     },
+     {
+      "who": "wolf",
+      "x": 1560,
+      "act": "wave",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "A NAME YOU TRUST|+ NOBODY CHECKS",
+      "y": 220,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     580,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So check. Hang up. Close the message. Then call them back yourself, on a number you already had.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 420,
+      "act": "phone",
+      "mute": true,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.1,
+      "gap": 0.26,
+      "rows": [
+       "Stop and hang up",
+       "Find the real number yourself",
+       "Call them back"
+      ],
+      "x": 1200
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And if anyone tells you to keep it a secret, that's the moment to go tell somebody.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "talk"
+     },
+     {
+      "who": "her",
+      "x": 1180,
+      "act": "think",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "Hey. Does this sound weird to you?",
+      "x": 960,
+      "y": 260,
+      "w": 560
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One phone call would have stopped the shoebox. It would have stopped the video call. It would have stopped the airport.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "phone",
+      "mute": true,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.12,
+      "t": "STOPPED",
+      "x": 400,
+      "y": 330,
+      "size": 100
+     },
+     {
+      "k": "stamp",
+      "at": 0.42,
+      "t": "STOPPED",
+      "x": 1500,
+      "y": 330,
+      "size": 100,
+      "rot": 0.15
+     },
+     {
+      "k": "stamp",
+      "at": 0.75,
+      "t": "STOPPED",
+      "x": 960,
+      "y": 170,
+      "size": 100,
+      "rot": -0.05
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So which level would have got you? Be honest. Buck says six.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.5,
+      "t": "The video call would've got me.",
+      "x": 1330,
+      "y": 290,
+      "w": 480
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And if you want the whole story of the shoebox, all fifty thousand dollars of it, it's right here on the channel.",
+   "pause": 1.2,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "hold",
+      "item": "box",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "WATCH NEXT",
+      "y": 180
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ]
+   }
+  }
+ ]
+}

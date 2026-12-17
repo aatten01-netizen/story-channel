@@ -6,3 +6,6 @@ voices/*.onnx.json
 voices/MODEL_CARD
 # finished copies live in ready/<story>/
 out/shoebox-scam/video.mp4
+out/every-level-scammed/
+out/*/sfx.wav
+out/*/voice.wav

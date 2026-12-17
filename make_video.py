@@ -383,6 +383,9 @@ def thumbnail(meta, st, path, size=(1280, 720)):
 
 def build(script_path, short=False):
     spec = json.loads(pathlib.Path(script_path).read_text())
+    if spec.get("style", {}).get("look") == "toon":   # Dec 17, 2026: new cartoon engine
+        import toon_video
+        return toon_video.build(script_path, short)
     name = pathlib.Path(script_path).stem + ("-short" if short else "")
     out = ROOT / "out" / name
     vdir = out / "voice"

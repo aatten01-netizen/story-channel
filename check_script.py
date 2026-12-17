@@ -50,7 +50,7 @@ def check(spec, short=False):
         err.append(f"{len(srcs)} linked sources (need at least 2)")
 
     # product
-    if not sample:
+    if not sample and not meta.get("no_product"):   # no_product: store not live yet, so no dead link
         prod = meta.get("product") or {}
         if not prod.get("name") or not prod.get("url"):
             err.append("meta.product needs name and url (use \"url\": \"STORE-LINK\" until the store is live)")
@@ -84,14 +84,14 @@ def check(spec, short=False):
         if t in ("title", "text", "quote") and words(sc.get("text", "")) > limit:
             err.append(f"{tag}: on-screen text is {words(sc['text'])} words (max {limit})")
         run = run + 1 if t == prev else 1
-        if run == 3:
+        if run == 3 and not sc.get("toon"):
             warn.append(f"{tag}: 3 '{t}' scenes in a row")
         prev = t
     if scenes and words(scenes[0].get("say", "")) > 35:
         err.append(f"hook (scene 1) is {words(scenes[0]['say'])} words (max 35)")
 
     if not sample:
-        lo, hi = (75, 140) if short else (900, 1600)
+        lo, hi = (75, 140) if short else (900, 2200)
         if not lo <= total <= hi:
             warn.append(f"{total} narration words (aim {lo}-{hi} for a {'Short' if short else 'long video'})")
 

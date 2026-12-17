@@ -154,3 +154,24 @@ New sets get added to anim.SETS as stories need them (kitchen, car, office...).
 - Thumbnails: put "thumb_anim" (an anim scene, zoomed in 1.4-1.6 on the key moment, one clear emotion like shock)
   and "thumb_text" (2-4 huge words, e.g. "$50,000 GONE") in meta. Optional "thumb_color". Every video and Short
   gets one.
+
+## TOON LOOK (Dec 17, 2026; USE THIS FOR EVERY NEW VIDEO AND SHORT. Replaces stick.py, anim.py and the "stick" look)
+Engine: toon.py (sets, people, props), toon_video.py (voice, sound, fast render), sfx.toon_track (sound + music).
+Model to copy for structure and quality: scripts/every-level-scammed.json (117 shots, 9:14). Read it before writing.
+- Script: "style": {"look": "toon"}, "captions": false. Each scene: "type": "text", "text": "", "say", "pause", "toon".
+  toon = {"set", "night", "cam": [x, y, zoom, x2, y2, zoom2], "cast": [...], "fx": [...], "hud": ["LEVEL 4", "$70,000"]}.
+  All sets, acts, faces, items and fx are listed at the top and in SETS / POSE / ITEMS / FX in toon.py.
+- ONE SHOT = ONE IDEA, 1-2 short sentences, about 4-5 seconds. 100+ shots for a 9-minute video. Never the same set and
+  framing twice in a row. Show the line being said (he sends money -> money flies), don't just park a person there.
+- BUCK (green beanie) is our mascot. He opens the video, plays the everyday victim, and comes back at the end.
+- Cold open, first 15 seconds: the two wildest true facts in the video, then the promise. No intro.
+- A level card ("level" fx) for every chapter in ladder videos. Chapters go into upload.md by themselves.
+- Punch words ("words", "stamp", "count") on the key number or twist only, about one shot in three.
+- Sound is automatic: pops, dings, stamps, cash, footsteps, music that drops out on level cards. Don't add your own.
+- People in dark sets get a light outline by themselves. Standing people: x 300-1600, ground is automatic.
+- Shorts (--short): keep people at x 760-1160, one or two at a time; "phone" at x 1250 or leave it out; put "words" at y -420 (above the heads).
+- Thumbnail: meta.thumb_toon (a toon scene, people at size 2.0, y 1370, words top and bottom, faces uncovered).
+- Until the printables store is live: "no_product": true in meta, and no product line. Never publish "STORE-LINK".
+- Say it out loud: if the voice gets a name wrong, add it to SAY in toon_video.py (Madoff -> Maydoff).
+- Check before shipping: render stills of every shot (python3 toon.py scripts/x.json <n> out.png) and LOOK at them.
+- A new story may need a new set or prop: add it to toon.py in the same flat style (that keeps videos from looking alike).

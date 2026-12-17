@@ -1,5 +1,6 @@
 # Log
-ANDY MUST DO: create the YouTube channel and tell Claude it may upload.
+- 2026-12-17 (chat with Andy): FORMAT THAT RAN: ladder. Built the new toon engine (toon.py, toon_video.py, sound in sfx.py) and video 2, "Every Level of Getting Scammed (Up to $65 Billion)": 9:14, 10 real cases, 117 shots, 20 sources, thumbnail, captions, chapters, in ready/every-level-scammed/. Not uploaded yet. Next full video: a single true story, in the toon look.
+ANDY MUST DO: watch ready/every-level-scammed/video.mp4 and upload it (or say upload). Video 1 is public.
 - 2026-12-14 (Andy, later): CHANGED: Shorts DO go on this same channel (Money Gone Wrong is his AI money channel). Weekly: 1 full video (money/scam stories) + 7 Shorts (wild true stories, different subjects). Made by the Sunday-night bot.
 - 2026-12-14 (chat with Andy): new STICK look (stick.py): white page, stick people act each beat (call, badge, whisper, money, box...), prop beside them, big words on top, no burned-in captions. Turn on with "look": "stick" in a script style. Voice stays Piper ryan-medium (Andy picked it from 4 samples). Video 1 re-rendered as ready/shoebox-scam-stick/ (5:34). New scripts should use the stick look.
 - 2026-12-14 (Andy): this channel posts FULL videos only. Shorts are a separate thing (not this channel); do not make or queue Shorts here.
