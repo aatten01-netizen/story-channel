@@ -1,0 +1,614 @@
+{
+ "meta": {
+  "title": "He Threw Away a Hard Drive Worth $900 Million",
+  "post": "2026-12-20",
+  "description": "In 2013 a computer engineer in Wales threw out the wrong hard drive. It held the key to 8,000 bitcoin, worth over $900 million at 2025 prices. He's been trying to get it back ever since.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "lost bitcoin",
+   "bitcoin landfill",
+   "8000 bitcoin",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Esquire via AOL (two drives in a drawer, the only copy of the key) - https://www.aol.com/articles/inside-bitcoin-billionaires-nothing-hunt-170600975.html",
+  "The Block, Aug 2025 (8,000 BTC worth about $915 million that day) - https://www.theblock.co/post/365551/uk-man-denies-giving-up-lost-bitcoin",
+  "Fortune (offered the council 25%) - https://dc.fortune.com/2024/11/21/james-howells-bitcoin-hard-drive-lost-millions-newport-city-council",
+  "Yahoo News (High Court dismissed the case, January 2025; wants to buy the dump) - https://www.yahoo.com/news/man-lost-800-million-bitcoin-152200614.html",
+  "The Citizen (council turned down his offer to buy the site) - https://www.citizen.co.za/business/uk-mans-12-year-quest-to-recover-900m-bitcoin-lost-in-landfill-site"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "Somewhere under this garbage dump should be a hard drive that's been worth nine hundred million dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 900,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.5,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Somewhere under this garbage dump should be a hard drive that's been worth $900 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the guy who threw it out knows it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.15,
+     960,
+     480,
+     1.4
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He's a computer engineer in Wales.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "man",
+      "x": 860,
+      "act": "type",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 890,
+      "w": 330,
+      "screen": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Back when bitcoin was worth almost nothing, he made eight thousand of them.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 8000,
+      "pre": "",
+      "suf": " BITCOIN",
+      "at": 0.5,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   },
+   "cap": "Back when bitcoin was worth almost nothing, he made 8,000 of them."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2013, he's cleaning out his desk. Two old hard drives.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "think",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "drive",
+      "x": 790,
+      "y": 600,
+      "size": 62,
+      "at": 0.6
+     },
+     {
+      "k": "prop",
+      "art": "drive",
+      "x": 1130,
+      "y": 600,
+      "size": 62,
+      "at": 0.72
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One's junk. The other one has the only key to all that money.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "drive",
+      "x": 820,
+      "y": 680,
+      "size": 88,
+      "at": 0
+     },
+     {
+      "k": "prop",
+      "art": "drive",
+      "x": 1110,
+      "y": 680,
+      "size": 88,
+      "at": 0
+     },
+     {
+      "k": "tag",
+      "t": "JUNK",
+      "x": 820,
+      "y": 500,
+      "size": 52,
+      "at": 0.06
+     },
+     {
+      "k": "tag",
+      "t": "THE MONEY",
+      "x": 1110,
+      "y": 500,
+      "size": 36,
+      "at": 0.42,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Guess which one went in the trash.",
+   "pause": 0.15,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 840,
+      "act": "give",
+      "size": 1.15,
+      "item": "trash"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "drive",
+      "x": 1090,
+      "y": 660,
+      "size": 52,
+      "at": 0.4,
+      "until": 0.75
+     },
+     {
+      "k": "stamp",
+      "t": "WRONG ONE",
+      "x": 960,
+      "y": -380,
+      "at": 0.72,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "By the time he figured it out, it was buried.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "man",
+      "x": [
+       700,
+       940
+      ],
+      "act": "run",
+      "size": 1.15,
+      "then": "shock"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So he asks the city, can I dig? They say no.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "talk",
+      "size": 1.15
+     },
+     {
+      "who": "gov",
+      "x": 1130,
+      "act": "idle",
+      "size": 1.15,
+      "flip": true,
+      "face": "angry"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NO",
+      "at": 0.72,
+      "y": -400,
+      "size": 330,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He offers them a quarter of the money. No.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "give",
+      "size": 1.15,
+      "item": "bag"
+     },
+     {
+      "who": "gov",
+      "x": 1130,
+      "act": "shrug",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "25%",
+      "at": 0.25,
+      "y": -400,
+      "size": 250,
+      "col": "#FFD84D",
+      "until": 0.74
+     },
+     {
+      "k": "words",
+      "t": "STILL NO",
+      "at": 0.75,
+      "y": -400,
+      "size": 260,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He takes them to court. The judge throws it out.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "idle",
+      "size": 1.3,
+      "switch": [
+       0.55,
+       "sad"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "DISMISSED",
+      "x": 960,
+      "y": -380,
+      "at": 0.6,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So he tried to buy the entire dump.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "point",
+      "size": 1.15,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "bag",
+      "x": 780,
+      "y": 800,
+      "size": 60,
+      "at": 0.3
+     },
+     {
+      "k": "words",
+      "t": "I'LL TAKE IT",
+      "at": 0.5,
+      "y": -400,
+      "size": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They turned that down too.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NOPE",
+      "at": 0.4,
+      "y": -400,
+      "size": 300,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.1,
+     960,
+     520,
+     1.25
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The coins are still sitting there. Without that key, nobody can touch them.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "8,000 BITCOIN",
+      "at": 0.1,
+      "y": -400,
+      "size": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So maybe check the drawer twice.",
+   "pause": 0.05,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "drive",
+      "face": "worried"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

@@ -234,7 +234,10 @@ def toon_track(scenes, durs, path):
         for f in z.get("fx", []):
             at = pos + f.get("at", 0) * d
             k = f["k"]
-            if k in ("bubble", "tag", "date"):
+            if k == "tv":
+                for i in range(len(f["t"].strip()) - f.get("pre", 0)):
+                    put(at + f.get("gap", .2) * i * d, s_ding(), .8)
+            elif k in ("bubble", "tag", "date", "bigcap"):
                 put(at, s_pop(), .8)
             elif k == "words":
                 put(at, s_thud(), .45)

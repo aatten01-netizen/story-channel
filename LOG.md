@@ -1,4 +1,5 @@
 # Log
+- 2026-12-18 (chat with Andy): SHORTS rebuilt for phones: word-by-word captions, raised ground, no dead air, new sets (dump, court, shop) and props (vacuum, bottle cap, TV, crowd, hard drive, ticket). First 3 Shorts (Dec 18-20) in ready/shorts/, not uploaded. Rules: CHANNEL-RULES.md, last section. The Sunday bot makes the next 7.
 - 2026-12-17: PUBLISHED video 2, "Every Level of Getting Scammed (Up to $65 Billion)": https://youtu.be/LWvZX71jCkY (public, custom thumbnail, AI use disclosed). Channel phone is verified: custom thumbnails work.
 - 2026-12-17 (chat with Andy, later): new human-sounding voice, Kokoro am_michael (his pick, Voice A), replaces Piper. Video 2 re-recorded and re-rendered.
 - 2026-12-17 (chat with Andy): FORMAT THAT RAN: ladder. Built the new toon engine (toon.py, toon_video.py, sound in sfx.py) and video 2, "Every Level of Getting Scammed (Up to $65 Billion)": 9:14, 10 real cases, 117 shots, 20 sources, thumbnail, captions, chapters, in ready/every-level-scammed/. Not uploaded yet. Next full video: a single true story, in the toon look.

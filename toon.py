@@ -254,6 +254,15 @@ def store(c, t, n, far):
         rect(c, 1794, 200, 16, 680, "#8A8F98", line=4)
 
 
+def shop(c, t, n, far):
+    """the same shop without the gift card sign"""
+    store(c, t, n, far)
+    if far:
+        rect(c, -900, 90, W + 1800, 70, "#1FA37A")
+        for x in range(-840, W + 900, 300):
+            text(c, "BIG SALE", x, 126, 52)
+
+
 def eiffel(c, x, base, h, col="#8A5A3C"):
     s = h / 600
     for sg in (-1, 1):
@@ -449,7 +458,53 @@ def burst(c, t, n, far, a="#F4B942", b="#F7C95F"):
                      (960 + math.cos(an + TAU / 32) * 1900, 540 + math.sin(an + TAU / 32) * 1900)], b)
 
 
-SETS = {f.__name__: f for f in (living, bedroom, store, paris, hotel, office, prairie, bankfront, bankin, field, board,
+def dump(c, t, n, far):
+    """landfill: hills of trash"""
+    if far:
+        grad(c, "#E9B872", "#F6DFB4")
+        circ(c, 1120, 250, 80, "#FFF1D0")
+        for x, r, col in ((300, 420, "#A58A5E"), (820, 330, "#B59A6A"), (1180, 380, "#9C8156"), (1800, 460, "#A58A5E")):
+            circ(c, x, 1000, r, col)
+        for i in range(5):                                           # gulls
+            x, y = (i * 190 + t * 40) % 1500 + 250, 330 + (i * 67) % 150
+            f = math.sin(t * 7 + i) * 12
+            line(c, [(x - 24, y - f), (x, y), (x + 24, y - f)], 6, "#FFFFFF")
+    else:
+        rect(c, -900, 830, W + 1800, 900, "#7D6644")
+        cols = ["#2B2F3A", "#4F93CC", "#FFFFFF", "#E4604E", "#2B2F3A", "#2FAE7B", "#F4B942", "#8A949E"]
+        for i in range(70):
+            x, y = -300 + (i * 1543 + i * i * 37) % 2500, 915 + i * 4
+            col, r = cols[i % 8], 22 + (i * 13) % 26
+            if i % 3 == 0:                                           # tied bag
+                circ(c, x, y, r, "#2B2F3A", 4)
+                line(c, [(x - 8, y - r - 8), (x, y - r + 2), (x + 8, y - r - 8)], 6)
+            else:
+                c.save()
+                c.translate(x, y)
+                c.rotate((i * 1.7) % 3)
+                rect(c, -r, -r * .6, 2 * r, 1.2 * r, col, r=5, line=4)
+                c.restore()
+
+
+def court(c, t, n, far):
+    if far:
+        grad(c, "#7A4B2E", "#936040")
+        for x in range(-800, W + 900, 150):
+            rect(c, x, 60, 110, 640, "#6B3F26", r=8, line=4)
+        circ(c, 960, 270, 92, "#E8C268", 7)
+        line(c, [(960, 215), (960, 325)], 9)
+        line(c, [(905, 240), (1015, 240)], 9)
+        for sg in (-1, 1):
+            c.new_path()
+            c.arc(960 + sg * 52, 272, 24, 0, math.pi)
+            c.close_path()
+            c.set_source_rgb(*rgb(INK))
+            c.fill()
+    else:
+        floor(c, "#4B2C1C")
+
+
+SETS = {f.__name__: f for f in (dump, court, shop, living, bedroom, store, paris, hotel, office, prairie, bankfront, bankin, field, board,
                                 wallst, jail, burst)}
 SETS["burstred"] = lambda c, t, n, far: burst(c, t, n, far, "#D9483B", "#E25C4F")
 SETS["burstblue"] = lambda c, t, n, far: burst(c, t, n, far, "#2F6DB5", "#3F7FC8")
@@ -751,7 +806,55 @@ def i_bag(c, x, y, u):
     c.restore()
 
 
-ITEMS = dict(phone=i_phone, cash=i_cash, box=i_box, paper=i_paper, cards=i_cards, parcel=i_parcel, bag=i_bag)
+def i_vacuum(c, x, y, u):
+    """upright vacuum, the base stands at y"""
+    line(c, [(x - u * 1.1, y - u * 4.6), (x - u * .2, y - u * .5)], u * .22, "#8A949E")
+    line(c, [(x - u * 1.45, y - u * 4.75), (x - u * 1.0, y - u * 4.55)], u * .3)
+    c.save()
+    c.translate(x - u * .62, y - u * 2.3)
+    c.rotate(-.21)
+    rect(c, -u * .62, -u * 1.35, u * 1.24, u * 2.6, "#D9483B", r=u * .5, line=6)
+    rect(c, -u * .34, -u * .95, u * .68, u * 1.1, "#F7C6BE", r=u * .2, line=4)
+    c.restore()
+    rect(c, x - u * .95, y - u * .75, u * 2.3, u * .75, "#2B2F3A", r=u * .28, line=5)
+    rect(c, x + u * .75, y - u * .55, u * .4, u * .2, "#FFE08A", r=4)
+
+
+def i_drive(c, x, y, u):
+    rect(c, x - u * .8, y - u * 1.05, u * 1.6, u * 2.1, "#AEB8C2", r=u * .14, line=5)
+    circ(c, x, y - u * .2, u * .6, "#E5EAEE", 4)
+    circ(c, x, y - u * .2, u * .16, "#8A949E", 3)
+    line(c, [(x + u * .5, y + u * .75), (x + u * .1, y - u * .05)], u * .13)
+    rect(c, x - u * .62, y + u * .58, u * .55, u * .3, "#2FAE7B", r=3, line=3)
+
+
+def i_cola(c, x, y, u):
+    rect(c, x - u * .16, y - u * 1.7, u * .32, u * .8, "#6B3F26", line=4)
+    rect(c, x - u * .36, y - u * 1.05, u * .72, u * 1.6, "#6B3F26", r=u * .16, line=4)
+    rect(c, x - u * .36, y - u * .6, u * .72, u * .6, "#FFFFFF", line=3)
+    rect(c, x - u * .24, y - u * 1.84, u * .48, u * .2, "#F4B942", r=3, line=3)
+
+
+def i_trash(c, x, y, u):
+    circ(c, x, y, u, "#2B2F3A", 5)
+    poly(c, [(x - u * .3, y - u * .9), (x + u * .3, y - u * .9), (x + u * .5, y - u * 1.4), (x - u * .5, y - u * 1.4)], "#2B2F3A", 5)
+    line(c, [(x - u * .5, y - u * .3), (x - u * .2, y + u * .4)], u * .1, "#59616E")
+
+
+def i_ticket(c, x, y, u):
+    for i in (1, 0):
+        c.save()
+        c.translate(x + i * u * .25, y - i * u * .35)
+        c.rotate(-.12)
+        rect(c, -u * 1.2, -u * .6, u * 2.4, u * 1.2, "#FFFFFF", r=8, line=4)
+        rect(c, -u * 1.2, -u * .6, u * 2.4, u * .34, "#2F6DB5", r=8, line=4)
+        line(c, [(-u * .9, u * .02), (u * .3, u * .02)], 5, "#9AA7B2")
+        line(c, [(-u * .9, u * .3), (u * .05, u * .3)], 5, "#9AA7B2")
+        line(c, [(u * .65, -u * .2), (u * .65, u * .55)], 3)
+        c.restore()
+
+
+ITEMS = dict(vacuum=i_vacuum, drive=i_drive, cola=i_cola, trash=i_trash, ticket=i_ticket, phone=i_phone, cash=i_cash, box=i_box, paper=i_paper, cards=i_cards, parcel=i_parcel, bag=i_bag)
 
 
 # ---------- effects. world=True ones move with the camera ----------
@@ -891,7 +994,7 @@ def f_words(c, f, t, k, p):
         return
     size = f.get("size", 120)
     lines = f["t"].split("|")
-    while max(width(c, ln, size, DISPLAY) for ln in lines) > 1700:
+    while max(width(c, ln, size, DISPLAY) for ln in lines) > MAXW[0]:
         size -= 4
     c.save()
     c.translate(f.get("x", 960), f.get("y", 910))
@@ -906,12 +1009,12 @@ def f_count(c, f, t, k, p):
     """Number that counts up. {"to": 70000, "pre": "$", "suf": "", "label": "..."}"""
     if k <= 0:
         return
-    q = 1 - (1 - min(1, k * .22)) ** 3
+    q = 1 - (1 - min(1, k * f.get("rate", .22))) ** 3
     v = f.get("from", 0) + (f["to"] - f.get("from", 0)) * q
     s = f.get("pre", "$") + f"{v:,.{f.get('dec', 0)}f}" + f.get("suf", "")
     y = f.get("y", 470)
     size = f.get("size", 230)
-    while width(c, s, size, DISPLAY) > 1700:
+    while width(c, s, size, DISPLAY) > MAXW[0]:
         size -= 5
     z = 1 + .06 * max(0, math.sin(min(1, max(0, (k - 4.5) / 1.2)) * math.pi))
     c.save()
@@ -1153,12 +1256,108 @@ def f_level(c, f, t, k, p):
         circ(c, 960 + (i - 4.5) * 92, 950, 30 if i == n - 1 else 21, "#FFD84D" if on else "#FFFFFF", 6, a=1 if on else .45)
 
 
-FX = {"prop": (f_prop, 1), "desk": (f_desk, 1), "table": (f_table, 1), "bubble": (f_bubble, 1), "fly": (f_fly, 1),
+def f_bigcap(c, f, t, k, p):
+    """Inside of a bottle cap with a number. {"t": "349", "x","y","size"}"""
+    s = pop(k) * f.get("size", 1)
+    if s <= .01:
+        return
+    c.save()
+    c.translate(f.get("x", 960), f.get("y", 560))
+    c.scale(s, s)
+    c.rotate(math.sin(t * 1.6) * .06)
+    pts = [(math.cos(i * TAU / 84) * (292 if i % 4 < 2 else 262), math.sin(i * TAU / 84) * (292 if i % 4 < 2 else 262)) for i in range(84)]
+    poly(c, pts, f.get("col", "#2F6DB5"), 8)
+    circ(c, 0, 0, 222, "#E5EAEE", 7)
+    circ(c, 0, 0, 190, "#FFFFFF")
+    text(c, f["t"], 0, 0, 190 if len(f["t"]) < 4 else 120, "#D9483B")
+    c.restore()
+
+
+def f_tv(c, f, t, k, p):
+    """Old TV showing a number, one digit at a time. {"t": "349"}"""
+    x, y = f.get("x", 960), f.get("y", 600)
+    for sg in (-1, 1):
+        line(c, [(x, y - 190), (x + sg * 90, y - 310)], 8)
+    rect(c, x - 270, y - 200, 540, 400, "#8A5A3C", r=36, line=8)
+    rect(c, x - 236, y - 168, 390, 336, "#14203F", r=40, line=6)
+    for i in range(2):
+        circ(c, x + 212, y - 90 + i * 90, 26, "#E8C268", 5)
+    n = len(f["t"])
+    for i, ch in enumerate(f["t"]):
+        a = (p - f.get("at", 0) - f.get("gap", .2) * i) * f["_dur"] / .2
+        if i < f.get("pre", 0):                                      # digits already up there
+            a = 1
+        if a > 0:
+            c.save()
+            c.translate(x - 41 + (i - (n - 1) / 2) * 112, y)
+            z = pop(min(1, a))
+            c.scale(z, z)
+            text(c, ch, 0, 0, 200, "#FFD84D", stroke=16)
+            c.restore()
+
+
+def f_crowd(c, f, t, k, p):
+    """Rows of people. {"act": "cheer"|"angry", "y": 930}"""
+    cols = ["#E4604E", "#4F93CC", "#F4B942", "#2FAE7B", "#7C5CBF", "#F28AA5"]
+    for r in range(3):
+        for i in range(13):
+            x = 960 + (i - 6) * 108 + (r % 2) * 54
+            j = abs(math.sin(t * (7 + i % 3) + i * 1.9 + r)) * 22
+            y = f.get("y", 790) + r * 92 - j
+            for sg in (-1, 1):
+                line(c, [(x, y + 62), (x + sg * 40, y + 8), (x + sg * (34 + 8 * math.sin(t * 9 + i)), y - 62)], 13)
+            line(c, [(x, y + 30), (x, y + 200)], 15)
+            circ(c, x, y, 34, "#FFFFFF", 9)
+            if (i + r) % 2:
+                c.new_path()
+                c.arc(x, y - 10, 35, math.pi, TAU)
+                c.close_path()
+                c.set_source_rgb(*rgb(cols[(i * 5 + r) % 6]))
+                c.fill()
+            for sg in (-1, 1):
+                circ(c, x + sg * 11, y - 1, 4, INK)
+                if f.get("act") == "angry":
+                    line(c, [(x + sg * 5, y - 10), (x + sg * 18, y - 17)], 5)
+            c.new_path()
+            c.arc(x, y + 14, 9, 0, TAU if f.get("act") == "angry" else math.pi)
+            c.set_source_rgb(*rgb(INK))
+            c.fill()
+
+
+def captions(c, w, h, caps, t):
+    """Shorts: 1-3 big words at a time, the one being said is yellow. caps = [[(word, start, end), ...], ...]"""
+    for i, ch in enumerate(caps):
+        end = caps[i + 1][0][1] if i + 1 < len(caps) else 1e9
+        if not ch[0][1] <= t < end and not (i == 0 and t < ch[0][1]):
+            continue
+        size = 104
+        ws = [x[0].upper() for x in ch]
+        while width(c, " ".join(ws), size, DISPLAY) > w * .84:
+            size -= 4
+        gap = size * .26
+        tot = sum(width(c, x, size, DISPLAY) for x in ws) + gap * (len(ws) - 1)
+        z = .86 + .14 * pop(min(1, (t - ch[0][1]) / .12)) if t > ch[0][1] else .86
+        c.save()
+        c.translate(w / 2, CAP_Y)
+        c.scale(z, z)
+        x = -tot / 2
+        for word, (_, a, b) in zip(ws, ch):
+            on = a <= t < b or (word is ws[-1] and t >= b)
+            ww = width(c, word, size, DISPLAY)
+            text(c, word, x + ww / 2, 0, size, "#FFD84D" if on else "#FFFFFF", stroke=size * .2)
+            x += ww + gap
+        c.restore()
+        return
+
+
+CAP_Y, LIFT = 1330, 130                                              # Shorts: caption line, and how far the ground is raised
+MAXW = [1700]
+FX = {"bigcap": (f_bigcap, 1), "tv": (f_tv, 1), "crowd": (f_crowd, 1), "prop": (f_prop, 1), "desk": (f_desk, 1), "table": (f_table, 1), "bubble": (f_bubble, 1), "fly": (f_fly, 1),
       "tag": (f_tag, 1), "sign": (f_sign, 1), "plane": (f_plane, 1), "chartw": (f_chart, 1), "callw": (f_call, 1),
       "rain": (f_rain, 1), "phone": (f_phone, 0), "words": (f_words, 0), "count": (f_count, 0), "stamp": (f_stamp, 0),
       "doc": (f_doc, 0), "list": (f_list, 0), "call": (f_call, 0), "chart": (f_chart, 0), "date": (f_date, 0),
       "bars": (f_bars, 0), "level": (f_level, 0)}
-BACK = {"rain", "desk", "table", "sign", "plane", "chartw", "callw"}         # drawn behind the people
+BACK = {"tv", "crowd", "rain", "desk", "table", "sign", "plane", "chartw", "callw"}         # drawn behind the people
 
 
 def hud(c, h, t):
@@ -1182,6 +1381,7 @@ def frame(sc, t, dur, size=(W, H)):
     p = t / dur
     vertical = h > w
     base = h / H if vertical else w / W
+    MAXW[0] = 1330 if vertical else 1700
     name, night = sc.get("set", "living"), bool(sc.get("night"))
     cam = list(sc.get("cam", [960, 540, 1.0, 960, 530, 1.07]))
     if len(cam) == 3:
@@ -1195,6 +1395,8 @@ def frame(sc, t, dur, size=(W, H)):
 
     def run(f, fn):
         k = (p - f.get("at", 0)) * dur / .3
+        if not f.get("at"):                                          # no empty first frame; shot 1 opens fully drawn
+            k = max(k, 1.6 if sc.get("_open") and f["k"] != "count" else .01)
         if k > 0 and p <= f.get("until", 9):
             fn(c, f, t, k if f["k"] in ("count", "chart", "chartw") else min(1.6, k), p)
 
@@ -1202,7 +1404,7 @@ def frame(sc, t, dur, size=(W, H)):
         d = .45 if far else 1
         zz = 1 + (z - 1) * (.7 if far else 1)
         c.save()
-        c.translate(w / 2, h / 2)
+        c.translate(w / 2, h / 2 - (LIFT if vertical else 0))
         c.scale(base * zz, base * zz)
         c.translate(-960 - (cx - 960) * d, -540 - (cy - 540) * d)
         SETS[name](c, t, night, far)
@@ -1227,6 +1429,8 @@ def frame(sc, t, dur, size=(W, H)):
     if sc.get("hud") and not vertical:
         hud(c, sc["hud"], t)
     c.restore()
+    if vertical and sc.get("_cap"):
+        captions(c, w, h, sc["_cap"], t)
     s.flush()
     return s
 
@@ -1235,4 +1439,4 @@ if __name__ == "__main__":
     spec = json.load(open(sys.argv[1]))
     sc = spec["scenes"][int(sys.argv[2]) - 1]
     q = float(sys.argv[4]) if len(sys.argv) > 4 else .7
-    frame(sc["toon"], 5 * q, 5).write_to_png(sys.argv[3])
+    frame(sc["toon"], 5 * q, 5, (1080, 1920) if "--short" in sys.argv else (W, H)).write_to_png(sys.argv[3])

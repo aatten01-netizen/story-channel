@@ -179,3 +179,18 @@ Model to copy for structure and quality: scripts/every-level-scammed.json (117 s
 - Say it out loud: if the voice gets a name wrong, add it to SAY in toon_video.py (Madoff -> Maydoff).
 - Check before shipping: render stills of every shot (python3 toon.py scripts/x.json <n> out.png) and LOOK at them.
 - A new story may need a new set or prop: add it to toon.py in the same flat style (that keeps videos from looking alike).
+
+## SHORTS (Dec 18, 2026; Andy: one a day, high quality, something people would watch). THESE WIN OVER OLDER SHORTS RULES
+Models to copy: scripts/shorts/make_scripts.py (three finished Shorts). Build: python3 toon_video.py scripts/shorts/<x>.json --short
+- SUBJECT: wild TRUE stories where money goes wrong (company blunders, lost fortunes, contests that backfired, strange bets).
+  Not the same scams as the full videos. Same lane as the channel, so a Short viewer has a reason to watch a full video.
+- LENGTH 35-50 s, 110-150 words, 14-18 shots, about 3 s each. Shot 1 is the wildest fact, said in under 5 s. No intro.
+  Something new every 3 s. The last line loops back to the first. No "follow for more", no pitch.
+- Captions are automatic (1-3 big words, the spoken one in yellow) at leg height. Use "cap" when the voice needs numbers
+  spelled out ("say": "eighteen dollars", "cap": "$18"). "words", "count" and "stamp" go at y -380 to -440 (the top of the screen).
+- Counts need "rate": .5 so they reach the real number before the cut. Never let a wrong number be the last one seen.
+- The punchline must not show before the voice says it: give the reveal its own shot.
+- People at x 760-1160, size 1.15 (two people) or 1.3 (one). Tags above props (y 440-500), never at leg height.
+- Every Short needs at least one new prop, set or gag drawn for that story in toon.py. No two Shorts in a row in the same sets.
+- If people were hurt, say it plainly and drop the jokes for that shot. Living people: only public, reported facts, no names needed.
+- Check EVERY shot in the finished video, not 3 frames. Fix covered faces, cut-off words, empty shots, then ship.

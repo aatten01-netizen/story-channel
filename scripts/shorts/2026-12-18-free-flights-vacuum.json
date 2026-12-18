@@ -1,0 +1,685 @@
+{
+ "meta": {
+  "title": "The Vacuum That Came With Two Free Flights",
+  "post": "2026-12-18",
+  "description": "In 1992, Hoover's British arm gave two free flights to America to anyone who spent £100. It expected about 50,000 people. Around 300,000 applied, and it cost the company close to £50 million.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "hoover free flights",
+   "business fails",
+   "money mistakes",
+   "true story",
+   "marketing fail",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Wikipedia, Hoover free flights promotion (flights worth about £600, 50,000 expected, about 300,000 applied) - https://en.wikipedia.org/wiki/Hoover_free_flights_promotion",
+  "Marketing Week (about 300,000 vouchers, 220,000 people flew) - https://www.marketingweek.com/hoover-fails-to-shake-off-free-flights-horror/",
+  "Oxford University Press law resource (about £50 million lost, small claims suits for over six years, company sold) - https://learninglink.oup.com/access/content/arvind-student/arvind-videos-part-1-forming-contracts-video-3-giving-away-international-flight-tickets",
+  "Today I Found Out (flights worth several times the products) - https://www.todayifoundout.com/?p=50253"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 1992, this vacuum came with two free flights to America.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 830,
+      "act": "shock",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "vacuum",
+      "x": 1130,
+      "y": 900,
+      "size": 78,
+      "at": 0
+     },
+     {
+      "k": "plane",
+      "y": 330,
+      "x0": 500,
+      "x1": 1500,
+      "at": 0.3
+     },
+     {
+      "k": "words",
+      "t": "2 FREE FLIGHTS",
+      "at": 0.5,
+      "y": -400,
+      "size": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Not a contest. Not a raffle.",
+   "pause": 0.06,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NO CATCH",
+      "x": 960,
+      "y": -380,
+      "at": 0.35,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.12,
+     960,
+     530,
+     1.18
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Spend a hundred pounds with Hoover in Britain, and you were going.",
+   "pause": 0.06,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 750,
+      "act": "give",
+      "size": 1.15,
+      "item": "cash"
+     },
+     {
+      "who": "ceo",
+      "x": 1170,
+      "act": "give",
+      "size": 1.15,
+      "item": "ticket",
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The flights were worth about six hundred.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "vacuum",
+      "x": 830,
+      "y": 780,
+      "size": 62,
+      "at": 0
+     },
+     {
+      "k": "prop",
+      "art": "ticket",
+      "x": 1100,
+      "y": 690,
+      "size": 72,
+      "at": 0.3
+     },
+     {
+      "k": "tag",
+      "t": "£100",
+      "x": 810,
+      "y": 440,
+      "size": 58,
+      "at": 0.1,
+      "col": "#D9483B"
+     },
+     {
+      "k": "tag",
+      "t": "£600",
+      "x": 1100,
+      "y": 440,
+      "size": 58,
+      "at": 0.5,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The flights were worth about 600."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So people did the math.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think",
+      "size": 1.15,
+      "switch": [
+       0.6,
+       "cheer"
+      ]
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.15,
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They weren't buying a vacuum. They were buying plane tickets, and the vacuum was free.",
+   "pause": 0.06,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": [
+       700,
+       860
+      ],
+      "act": "walk",
+      "size": 1.15,
+      "then": "wave",
+      "item": "ticket"
+     },
+     {
+      "who": "her",
+      "x": 1140,
+      "act": "cheer",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "plane",
+      "y": 420,
+      "x0": 300,
+      "x1": 1700
+     },
+     {
+      "k": "prop",
+      "art": "vacuum",
+      "x": 1000,
+      "y": 910,
+      "size": 44,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Hoover figured fifty thousand people would want in.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "talk",
+      "size": 1.15,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 50000,
+      "pre": "",
+      "suf": "",
+      "at": 0.25,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "label": "expected"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Hoover figured 50,000 people would want in."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They got around three hundred thousand.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "idle",
+      "size": 1.3,
+      "switch": [
+       0.35,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 300000,
+      "pre": "",
+      "suf": "",
+      "at": 0.2,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "label": "applied",
+      "from": 50000,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "They got around 300,000."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The company was buried.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 760,
+      "y": 850,
+      "size": 60,
+      "at": 0.05
+     },
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 826,
+      "y": 813,
+      "size": 60,
+      "at": 0.12000000000000001
+     },
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 892,
+      "y": 836,
+      "size": 60,
+      "at": 0.19
+     },
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 958,
+      "y": 799,
+      "size": 60,
+      "at": 0.26
+     },
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 1024,
+      "y": 822,
+      "size": 60,
+      "at": 0.33
+     },
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 1090,
+      "y": 845,
+      "size": 60,
+      "at": 0.4
+     },
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 1156,
+      "y": 808,
+      "size": 60,
+      "at": 0.47000000000000003
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     560,
+     1.25
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Customers waited, complained, and took Hoover to court.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "her",
+      "x": 800,
+      "act": "point",
+      "size": 1.15,
+      "face": "angry"
+     },
+     {
+      "who": "boss",
+      "x": 1130,
+      "act": "shrug",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The lawsuits went on for six years.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "STILL IN COURT|IN 1998",
+      "at": 0.3,
+      "y": -440,
+      "size": 135,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     540,
+     1.2
+    ]
+   },
+   "cap": "The lawsuits went on for 6 years."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two hundred and twenty thousand people really did get to fly.",
+   "pause": 0.06,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 860,
+      "act": "cheer",
+      "size": 1.15
+     },
+     {
+      "who": "girl",
+      "x": 1080,
+      "act": "wave",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "plane",
+      "y": 400,
+      "x0": 350,
+      "x1": 1650
+     },
+     {
+      "k": "count",
+      "to": 220000,
+      "pre": "",
+      "suf": "",
+      "at": 0.1,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "220,000 people really did get to fly."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the bill? Close to fifty million pounds.",
+   "pause": 0.2,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     },
+     {
+      "k": "count",
+      "to": 50,
+      "pre": "£",
+      "suf": " MILLION",
+      "at": 0.35,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "And the bill? Close to 50 million pounds."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Hoover's whole British business got sold off.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "SOLD",
+      "x": 960,
+      "y": -380,
+      "at": 0.5,
+      "size": 230
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All because somebody had a great idea for selling a vacuum.",
+   "pause": 0.0,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 840,
+      "act": "cheer",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "vacuum",
+      "x": 1130,
+      "y": 900,
+      "size": 78,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

@@ -60,6 +60,30 @@ def secs(p):
         return w.getnframes() / w.getframerate()
 
 
+def trim(path):
+    """Shorts: cut the dead air before and after the line, return the samples and the rate."""
+    import numpy as np
+    with wave.open(str(path)) as w:
+        sr, x = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), np.int16)
+    loud = np.flatnonzero(np.abs(x.astype(int)) > 500)
+    return x[max(0, loud[0] - int(.03 * sr)):loud[-1] + int(.07 * sr)], sr
+
+
+def word_times(say, sec):
+    """Split a line into caption groups of 1-3 words, timed by word length (pauses go after punctuation)."""
+    ws = say.split()
+    cost = [len(w.strip(".,?!")) + 2.2 + (5 if w[-1] in ".?!" else 3 if w[-1] in ",:" else 0) for w in ws]
+    cost[-1] -= 5 if ws[-1][-1] in ".?!" else 0
+    k, t, out, cur = (sec - .08) / sum(cost), .03, [], []
+    for w, q in zip(ws, cost):
+        cur.append((w.strip(".,:"), t, t + q * k))
+        t += q * k
+        if len(cur) == 3 or w[-1] in ".,?!:" or sum(len(a[0]) for a in cur) > 13:
+            out.append(cur)
+            cur = []
+    return out + ([cur] if cur else [])
+
+
 def render(args):
     part, scenes, frames, size = args
     w, h = size
@@ -93,16 +117,27 @@ def build(path, short=False):
     speak_all([s["say"] for s in scenes], wavs)
     if "--voice-only" in sys.argv:
         return out
-    frames = [max(8, round((secs(p) + s.get("pause", .12) + GAP) * FPS)) for s, p in zip(scenes, wavs)]
+    if short:
+        scenes[0]["toon"]["_open"] = True
+        # no dead air, word captions
+        cut = [trim(p) for p in wavs]
+        frames = [max(8, round((len(x) / r + s.get("pause", .06)) * FPS)) for s, (x, r) in zip(scenes, cut)]
+        for s, (x, r) in zip(scenes, cut):
+            s["toon"]["_cap"] = word_times(s.get("cap", s["say"]), len(x) / r)
+    else:
+        frames = [max(8, round((secs(p) + s.get("pause", .12) + GAP) * FPS)) for s, p in zip(scenes, wavs)]
     durs = [n / FPS for n in frames]
     total = sum(durs)
     # voice: each line padded to its exact frame count, so picture and sound never drift
     import numpy as np
     sr, parts = None, []
-    for p, d in zip(wavs, durs):
-        with wave.open(str(p)) as w:
-            sr = w.getframerate()
-            x = np.frombuffer(w.readframes(w.getnframes()), np.int16)
+    for i, (p, d) in enumerate(zip(wavs, durs)):
+        if short:
+            x, sr = cut[i]
+        else:
+            with wave.open(str(p)) as w:
+                sr = w.getframerate()
+                x = np.frombuffer(w.readframes(w.getnframes()), np.int16)
         n = round(d * sr)
         parts.append(np.pad(x, (0, max(0, n - len(x))))[:n])
     with wave.open(str(out / "voice.wav"), "wb") as w:
@@ -124,7 +159,7 @@ def build(path, short=False):
     for i, n in enumerate(frames):
         cur.append(i)
         acc += n
-        if acc > 1100 or i == len(frames) - 1:
+        if acc > (300 if short else 1100) or i == len(frames) - 1:
             jobs.append((out / f"part{len(jobs):03d}.mp4", [scenes[j] for j in cur], [frames[j] for j in cur], size))
             cur, acc = [], 0
     with ProcessPoolExecutor(cores) as ex:
