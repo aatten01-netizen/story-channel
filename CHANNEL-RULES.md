@@ -197,3 +197,8 @@ Models to copy: scripts/shorts/make_scripts.py (three finished Shorts). Build: p
 
 ## PACE (Andy, Dec 18, 2026; wins over older pace notes)
 One Short every day plus two long videos a week (Tuesday and Friday). He liked the first three Shorts: keep that quality.
+
+## UPLOADING SHORTS (how it worked, Dec 18, 2026; only from a chat with Andy, after his OK)
+YouTube Studio in his Chrome. Files must be under 3.8 MB for that uploader: re-encode a copy with libx265 two-pass, about
+400-550 kb/s plus 112k AAC (looks the same). List sources by name in the description: links are not clickable yet and flag red.
+Settings: not made for kids, AI use Yes, tags, schedule 5:00 PM Central.
