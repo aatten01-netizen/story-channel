@@ -194,3 +194,6 @@ Models to copy: scripts/shorts/make_scripts.py (three finished Shorts). Build: p
 - Every Short needs at least one new prop, set or gag drawn for that story in toon.py. No two Shorts in a row in the same sets.
 - If people were hurt, say it plainly and drop the jokes for that shot. Living people: only public, reported facts, no names needed.
 - Check EVERY shot in the finished video, not 3 frames. Fix covered faces, cut-off words, empty shots, then ship.
+
+## PACE (Andy, Dec 18, 2026; wins over older pace notes)
+One Short every day plus two long videos a week (Tuesday and Friday). He liked the first three Shorts: keep that quality.

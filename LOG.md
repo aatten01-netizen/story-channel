@@ -1,4 +1,5 @@
 # Log
+- 2026-12-18 (Andy): likes the Shorts. Pace: 1 Short a day + 2 long videos a week. The bot now runs Sunday and Wednesday nights. First 3 Shorts are still not uploaded.
 - 2026-12-18 (chat with Andy): SHORTS rebuilt for phones: word-by-word captions, raised ground, no dead air, new sets (dump, court, shop) and props (vacuum, bottle cap, TV, crowd, hard drive, ticket). First 3 Shorts (Dec 18-20) in ready/shorts/, not uploaded. Rules: CHANNEL-RULES.md, last section. The Sunday bot makes the next 7.
 - 2026-12-17: PUBLISHED video 2, "Every Level of Getting Scammed (Up to $65 Billion)": https://youtu.be/LWvZX71jCkY (public, custom thumbnail, AI use disclosed). Channel phone is verified: custom thumbnails work.
 - 2026-12-17 (chat with Andy, later): new human-sounding voice, Kokoro am_michael (his pick, Voice A), replaces Piper. Video 2 re-recorded and re-rendered.
