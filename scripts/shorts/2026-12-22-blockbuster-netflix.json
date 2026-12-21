@@ -1,0 +1,568 @@
+{
+ "meta": {
+  "title": "Blockbuster Could Have Bought Netflix for $50 Million",
+  "post": "2026-12-22",
+  "description": "In 2000 Netflix's founders flew to Dallas and offered to sell the whole company to Blockbuster for $50 million. Blockbuster passed. Ten years later Blockbuster was bankrupt.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "blockbuster netflix",
+   "blockbuster bankruptcy",
+   "business fails",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Fortune, Netflix cofounder Marc Randolph recalls Blockbuster rejecting the chance to buy it ($50 million, 2000) - https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+  "Newsweek fact check, did Blockbuster turn down a chance to buy Netflix for $50 million (true) - https://newsweek.com/fact-check-did-blockbuster-turn-downchance-buy-netflix-50-million-1575557",
+  "Marketplace, Reed Hastings on how Netflix beat Blockbuster - https://www.marketplace.org/story/2020/09/08/ceo-reed-hastings-on-how-netflix-beat-blockbuster",
+  "Yahoo Finance, Blockbuster refused to buy Netflix and went broke a decade later (bankruptcy 2010, one store left in Oregon) - https://au.finance.yahoo.com/news/blockbuster-refused-buy-netflix-went-broke-decade-later-001954645.html"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2000, you could have bought Netflix for fifty million dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "shock",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 50,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.35,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "In 2000, you could have bought Netflix for $50 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Blockbuster got that offer. And said no.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "talk",
+      "size": 1.15,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NO THANKS",
+      "x": 960,
+      "y": -380,
+      "at": 0.55,
+      "size": 160
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Back then, Blockbuster was huge. Friday night meant a trip to the video store.",
+   "pause": 0.06,
+   "toon": {
+    "set": "videostore",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "hold",
+      "size": 1.15,
+      "item": "tape",
+      "face": "happy"
+     },
+     {
+      "who": "girl",
+      "x": 1120,
+      "act": "wave",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "tape",
+      "x": 1300,
+      "y": 420,
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Netflix was a tiny company mailing DVDs in envelopes. And losing money.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "parcel",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "LOSING MONEY",
+      "at": 0.55,
+      "y": -400,
+      "size": 160,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Netflix was a tiny company mailing DVDs in envelopes. And losing money."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So its founders flew to Dallas to pitch Blockbuster's boss.",
+   "pause": 0.06,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "wave",
+      "size": 1.15
+     },
+     {
+      "who": "ceo",
+      "x": 1110,
+      "act": "wave",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "plane",
+      "y": 380,
+      "x0": 300,
+      "x1": 1700
+     },
+     {
+      "k": "tag",
+      "t": "DALLAS",
+      "x": 960,
+      "y": 480,
+      "size": 52,
+      "at": 0.5,
+      "col": "#15151A"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Their price for the whole company? Fifty million.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "give",
+      "size": 1.15,
+      "item": "paper"
+     },
+     {
+      "who": "boss",
+      "x": 1130,
+      "act": "idle",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$50,000,000",
+      "at": 0.45,
+      "y": -400,
+      "size": 170,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Their price for the whole company? $50 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One founder later wrote that the Blockbuster boss was trying not to laugh.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "HA",
+      "at": 0.45,
+      "y": -400,
+      "size": 300,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They flew home with nothing.",
+   "pause": 0.06,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "man",
+      "x": [
+       1150,
+       900
+      ],
+      "act": "walk",
+      "size": 1.15,
+      "then": "sad",
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then Netflix figured out streaming.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 790,
+      "act": "sit",
+      "size": 1.15,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tv",
+      "t": "▶",
+      "y": 560,
+      "x": 1180
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And people stopped driving to the video store.",
+   "pause": 0.06,
+   "toon": {
+    "set": "videostore",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "tape",
+      "x": 760,
+      "y": 880,
+      "size": 50,
+      "at": 0
+     },
+     {
+      "k": "prop",
+      "art": "tape",
+      "x": 1160,
+      "y": 880,
+      "size": 50,
+      "at": 0.2
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2010, Blockbuster went bankrupt.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "shock",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "BANKRUPT",
+      "x": 960,
+      "y": -380,
+      "at": 0.45,
+      "size": 190
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Netflix? Today it's worth hundreds of billions.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$100s OF|BILLIONS",
+      "at": 0.3,
+      "y": -400,
+      "size": 170,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Out of thousands of Blockbusters, one store is left. In Bend, Oregon.",
+   "pause": 0.06,
+   "toon": {
+    "set": "videostore",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "wave",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 1,
+      "pre": "",
+      "suf": " STORE LEFT",
+      "at": 0.6,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Out of thousands of Blockbusters, 1 store is left. In Bend, Oregon."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All because fifty million sounded like too much.",
+   "pause": 0.0,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "tape",
+      "x": 1180,
+      "y": 560,
+      "size": 60,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "All because $50 million sounded like too much."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

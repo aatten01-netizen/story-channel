@@ -1,0 +1,3292 @@
+{
+ "meta": {
+  "title": "Texas Froze, Then the $9,000 Power Bills Came",
+  "thumb_text": "$9,000 POWER BILL",
+  "no_product": true,
+  "description": "In February 2021 a winter storm knocked out power to more than 4.5 million Texas homes and businesses. The grid came within 4 minutes and 37 seconds of total collapse. Then some families got power bills of $5,000 to $10,000 for a single week.\n\nThis is the true story of the week Texas froze, told with Buck.\n\nCHAPTERS\n@@CH@@\n\nSources are listed below. General information, not financial, legal or insurance advice. Never run a grill or generator indoors.",
+  "tags": [
+   "texas freeze 2021",
+   "winter storm uri",
+   "griddy",
+   "ercot",
+   "texas power outage",
+   "power bill",
+   "frozen pipes",
+   "money mistakes",
+   "true story",
+   "stick figure story"
+  ],
+  "thumb_toon": {
+   "set": "burstred",
+   "cam": [
+    960,
+    540,
+    1.0,
+    960,
+    540,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "buck",
+     "x": 560,
+     "act": "hold",
+     "item": "bill",
+     "face": "shock",
+     "size": 2.0,
+     "y": 1370
+    }
+   ],
+   "fx": [
+    {
+     "k": "snow"
+    },
+    {
+     "k": "prop",
+     "art": "bill",
+     "x": 1420,
+     "y": 700,
+     "size": 230,
+     "at": 0
+    },
+    {
+     "k": "words",
+     "at": 0,
+     "t": "$9,000",
+     "x": 960,
+     "y": 185,
+     "size": 290,
+     "rot": -0.03,
+     "col": "#FFD84D"
+    },
+    {
+     "k": "words",
+     "at": 0,
+     "t": "POWER BILL",
+     "x": 960,
+     "y": 930,
+     "size": 220,
+     "rot": -0.02
+    }
+   ]
+  }
+ },
+ "sources": [
+  "NBC DFW, ERCOT: Texas was 4 minutes and 37 seconds away from a blackout that could have lasted months - https://www.nbcdfw.com/investigations/ercot-texas-was-4-minutes-and-37-seconds-away-from-a-blackout-that-could-have-lasted-months/2562592/",
+  "ABC13, Texas power grid was 4 minutes from catastrophic failure - https://abc13.com/power-grid-was-4-minutes-from-catastrophic-failure-ercot-says/10367289/",
+  "NPR, after days of outages some Texas residents face huge electric bills (prices allowed to $9 a kWh vs about 12 cents) - https://www.npr.org/sections/live-updates-winter-storms-2021/2021/02/21/969912613/after-days-of-mass-outages-some-texas-residents-now-face-huge-electric-bills",
+  "Dallas Morning News, Griddy customers face $5,000 bills for 5 freezing days - https://www.dallasnews.com/business/2021/02/20/griddy-customers-face-5000-bills-for-5-freezing-days-in-texas",
+  "AOL / AP, some households face electricity bills as high as $10,000 - https://www.aol.com/news/deep-freeze-subsides-texans-now-205224279.html",
+  "CBS Austin, ERCOT overcharged power companies $16 billion, market monitor says - https://cbsaustin.com/newsletter-daily/ercot-overcharged-power-companies-16-billion-during-winter-freeze-firm-says",
+  "NPR, Texas puts final storm death toll at 246 - https://www.npr.org/2022/01/03/1069974416/texas-winter-storm-final-death-toll",
+  "Texas DSHS, February 2021 winter storm mortality report - https://www.dshs.texas.gov/sites/default/files/news/updates/SMOC_FebWinterStorm_MortalitySurvReport_12-30-21.pdf",
+  "Insurance Journal, more than 456.5K claims filed in Texas after winter storm - https://www.insurancejournal.com/news/southcentral/2021/09/24/633569.htm",
+  "Wikipedia, 2021 Texas power crisis (4.5M+ homes and businesses, 12M boil-water, $195B+, 2011 FERC report, SB 3, $9,000 cap, Chambers County $9,000 bill) - https://en.wikipedia.org/wiki/2021_Texas_power_crisis",
+  "Texas Tribune, Griddy files for bankruptcy (March 2021) - https://www.texastribune.org/2021/03/16/griddy-bankruptcy-electricity-bills",
+  "Bloomberg Law, Texas set to ban Griddy-like electricity plans after blackouts - https://news.bloomberglaw.com/environment-and-energy/texas-set-to-ban-griddy-like-electricity-plans-after-blackouts",
+  "Texas Tribune, Texas pauses electric bills and disconnections - https://www.texastribune.org/2021/02/22/texas-pauses-electric-bills"
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false,
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "In February 2021, a family in Texas got an electric bill for nine thousand dollars. Their normal bill was about two hundred.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 620,
+      "act": "hold",
+      "item": "bill",
+      "face": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 9000,
+      "pre": "$",
+      "suf": "",
+      "at": 0.4,
+      "rate": 0.45,
+      "y": 230
+     },
+     {
+      "k": "prop",
+      "art": "bill",
+      "x": 1350,
+      "y": 760,
+      "size": 200,
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That same week, the power grid for most of the state came within four minutes and thirty seven seconds of a total collapse.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 520,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "4:37",
+      "at": 0.3,
+      "y": 260,
+      "col": "#FF6A5C",
+      "size": 300
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the people who lived through it found out that the cold was only the first bill.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "sit",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "This is the true story of the week Texas froze, and what it cost.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "idle",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     },
+     {
+      "k": "words",
+      "t": "THE WEEK TEXAS FROZE",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Texas is not a cold place. Most winters, a freeze lasts a night and then it's gone.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   },
+   "chapter": "A State Built for Heat"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Houses are built for heat. Pipes often run through outside walls and attics with little or no insulation.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 1300,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 760,
+      "y": 360,
+      "size": 120,
+      "at": 0
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the power grid that runs most of the state is its own island.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 600,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "ITS OWN GRID",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's run by a group called ERCOT. It mostly isn't hooked up to the grids in other states.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "talk"
+     },
+     {
+      "who": "man",
+      "x": 1200,
+      "act": "type",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "ERCOT",
+      "x": 760,
+      "y": 380,
+      "size": 50,
+      "at": 0.2
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That keeps it out from under federal rules. It also means when things go wrong, Texas can't borrow much power from its neighbors.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NO BACKUP",
+      "at": 0.55,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "There had been a warning. In 2011, a winter storm caused rolling blackouts across Texas.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "man",
+      "x": 900,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     },
+     {
+      "k": "date",
+      "top": "WINTER",
+      "t": "2011",
+      "at": 0.2,
+      "x": 1500,
+      "y": 300
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A federal report afterward said power plants and gas wells needed to be ready for the cold.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 900,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.2,
+      "x": 1350,
+      "y": 540,
+      "w": 600,
+      "s": 1.2,
+      "title": "2011 REPORT",
+      "rows": [
+       "Winterize power plants",
+       "Winterize gas wells",
+       "Plan for the cold"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Most of that advice was voluntary. A lot of it never got done.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "IGNORED",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ten years later, the bill for that came due.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "idle",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Mid February 2021. A storm called Uri pushes Arctic air all the way down to the Gulf.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 800,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     },
+     {
+      "k": "words",
+      "t": "WINTER STORM URI",
+      "at": 0.3,
+      "y": 200,
+      "col": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   },
+   "chapter": "The Storm"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Snow falls in places that almost never see it. Roads turn to ice.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": [
+       500,
+       900
+      ],
+      "act": "walk",
+      "then": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Buck does what everybody does. He cranks the heat.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 800,
+      "act": "hold",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     },
+     {
+      "k": "words",
+      "t": "HEAT ON",
+      "at": 0.5,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So does everyone else in Texas. All at once.",
+   "pause": 0.12,
+   "toon": {
+    "set": "field",
+    "cast": [],
+    "fx": [
+     {
+      "k": "crowd",
+      "act": "idle"
+     },
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Demand for power shoots up to a winter record.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "at": 0.1,
+      "kind": "up",
+      "title": "DEMAND FOR POWER"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And at the exact same time, the supply starts to freeze.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Gas wells ice up. Pipelines lose pressure. Equipment at power plants freezes solid.",
+   "pause": 0.12,
+   "toon": {
+    "set": "field",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 600,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     },
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 1250,
+      "y": 700,
+      "size": 120,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Wind turbines freeze too. Even a nuclear plant loses a unit when a sensor line freezes.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "man",
+      "x": 900,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But the biggest drop comes from gas, coal and nuclear plants that weren't ready for the cold.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NOT READY",
+      "at": 0.5,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now the grid has a problem. People want way more power than it can make.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "shock"
+     },
+     {
+      "who": "ceo",
+      "x": 1200,
+      "act": "shock",
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A power grid has to stay balanced every second. Power in has to match power out.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "IN = OUT",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   },
+   "chapter": "Four Minutes and 37 Seconds"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "If it gets too far off, the whole system starts shutting itself down to protect the equipment.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "SHUTDOWN",
+      "at": 0.4,
+      "y": 540,
+      "col": "#FF6A5C",
+      "size": 220
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Early on Monday, February fifteenth, it gets too far off.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "top": "FEB 2021",
+      "t": "15",
+      "at": 0.1,
+      "x": 1500,
+      "y": 300
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The grid's frequency drops below the danger line.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "at": 0.05,
+      "kind": "crash",
+      "title": "GRID FREQUENCY"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "If it stays there too long, plants start tripping off on their own.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "TICK TOCK",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Later, ERCOT said the grid was four minutes and thirty seven seconds from total failure.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "4 MINUTES|37 SECONDS",
+      "at": 0.2,
+      "y": 540,
+      "col": "#FFFFFF",
+      "size": 200
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Total failure means a black start. The whole grid goes dark and gets rebuilt from scratch.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     540,
+     1.3
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Officials said that could have left Texas without power for weeks. Maybe months.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "WEEKS. MAYBE MONTHS.",
+      "at": 0.45,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "To stop it, ERCOT orders power companies to cut people off. Fast.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "CUT POWER",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "These were supposed to be rolling blackouts. An hour off, then back on.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "1 HOUR",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They didn't roll.",
+   "pause": 0.4,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "shock"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     900,
+     560,
+     1.3,
+     900,
+     560,
+     1.45
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Over four and a half million homes and businesses lose power.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 4500000,
+      "pre": "",
+      "suf": "",
+      "at": 0.1,
+      "rate": 0.45,
+      "label": "homes and businesses in the dark"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   },
+   "chapter": "In the Dark"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "At the worst point, more than five million people are in the dark. Many for three days or more.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "sad"
+     },
+     {
+      "who": "her",
+      "x": 1150,
+      "act": "sad",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Inside Buck's house, the temperature keeps falling.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 41,
+      "pre": "",
+      "suf": "°F",
+      "at": 0.2,
+      "label": "inside the house",
+      "rate": 0.3,
+      "y": 210
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "People sleep in their coats. They sit in running cars to warm up.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some bring grills and generators inside. That's deadly. Carbon monoxide.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NEVER RUN THEM INSIDE",
+      "at": 0.5,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Hospitals later counted more than three hundred carbon monoxide poisoning cases.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 300,
+      "pre": "",
+      "suf": "+",
+      "at": 0.2,
+      "rate": 0.45,
+      "label": "carbon monoxide cases"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then the water goes too.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Water plants lose power. Pressure drops. Nearly twelve million people are told to boil their water.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 12,
+      "pre": "",
+      "suf": " MILLION",
+      "at": 0.3,
+      "rate": 0.45,
+      "label": "told to boil water"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But boiling water takes power. Which a lot of people don't have.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Grocery store shelves go bare. Lines wrap around the building.",
+   "pause": 0.12,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "sad"
+     },
+     {
+      "who": "girl",
+      "x": 1100,
+      "act": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And then, the pipes.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 1300,
+      "y": 380,
+      "size": 130,
+      "at": 0
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Water expands when it freezes. A pipe in an outside wall freezes, and splits.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 960,
+      "y": 540,
+      "size": 220,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "CRACK",
+      "at": 0.5,
+      "y": 200,
+      "col": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "You might not even know. The ice plugs the crack.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 1300,
+      "y": 380,
+      "size": 130,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then it thaws, and water pours into the walls and ceilings.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 1300,
+      "y": 380,
+      "size": 130,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Texans filed more than four hundred fifty six thousand insurance claims after the storm.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 456500,
+      "pre": "",
+      "suf": "",
+      "at": 0.2,
+      "rate": 0.45,
+      "label": "insurance claims"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Plumbers were booked for weeks. Some people waited a long time just to get the water turned back on.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "hold",
+      "item": "phone"
+     },
+     {
+      "who": "buck",
+      "x": 1200,
+      "act": "sad",
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now for the part this channel is about. The money.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "THE MONEY",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   },
+   "chapter": "The $9,000 Megawatt"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Texas sells electricity in a market. Prices go up and down with supply and demand.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "at": 0.1,
+      "kind": "up",
+      "title": "POWER PRICES"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "On a normal day, wholesale power costs somewhere around twenty five to fifty dollars a megawatt hour.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$25-$50",
+      "at": 0.3,
+      "y": 540,
+      "col": "#2FAE7B",
+      "size": 260
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The highest price the market allows is nine thousand dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 9000,
+      "pre": "$",
+      "suf": "",
+      "at": 0.3,
+      "rate": 0.45
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "During the storm, regulators ordered prices set right at that cap. Nine thousand.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "$9,000",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The idea was to get every possible plant running.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "MAKE MORE POWER",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Most Texans pay a fixed rate. Their bills didn't change much that week.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "hold",
+      "item": "bill",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But some people were on a different kind of plan. They paid the wholesale price, whatever it was.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "item": "phone",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "WHOLESALE PLAN",
+      "at": 0.5,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Most of the year, that was a good deal. The pitch was simple. Pay what the market pays, and save.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 9,
+      "path": [
+       700,
+       300,
+       1250,
+       700
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One of the best known companies selling it was called Griddy.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "GRIDDY",
+      "x": 960,
+      "y": 380,
+      "size": 60,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And then the market price went from about fifty dollars to nine thousand.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 9000,
+      "pre": "$",
+      "suf": "",
+      "at": 0.2,
+      "rate": 0.45,
+      "from": 50,
+      "y": 210
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Griddy saw it coming. It told its own customers to switch to another company, fast.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "item": "phone",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "at": 0.2,
+      "x": 1400,
+      "name": "Griddy",
+      "msgs": [
+       [
+        "them",
+        "Prices are spiking. Please consider switching providers."
+       ]
+      ]
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But switching takes days. And a lot of people were sitting in the dark with dying phones.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Their bank accounts were hooked up to autopay.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 10,
+      "path": [
+       900,
+       500,
+       1600,
+       300
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some customers had five thousand dollars pulled for five days of power.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 5000,
+      "pre": "$",
+      "suf": "",
+      "at": 0.2,
+      "rate": 0.45,
+      "label": "for five days",
+      "y": 210
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One family's bill hit about nine thousand dollars. Their usual bill was two hundred.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "hold",
+      "item": "bill",
+      "face": "shock"
+     },
+     {
+      "who": "her",
+      "x": 1150,
+      "act": "shock",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$200 → $9,000",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Others got bills over ten thousand. For a house. For one week.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "bill",
+      "x": 960,
+      "y": 600,
+      "size": 260,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "$10,000+",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some of those people still had no heat, a broken pipe, and a soaked ceiling.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 1300,
+      "y": 380,
+      "size": 120,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then it came out that the high prices lasted longer than they needed to.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   },
+   "chapter": "The $16 Billion Mistake"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Late on Wednesday, the rolling outages ended. Enough power was back.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "cheer"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "POWER'S BACK",
+      "at": 0.4,
+      "y": 200,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But the price stayed pinned at nine thousand dollars for about two more days.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "STILL $9,000",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The state's independent market watchdog said that extra time overcharged the market by about sixteen billion dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 16000000000,
+      "pre": "$",
+      "suf": "",
+      "at": 0.3,
+      "rate": 0.45,
+      "label": "overcharged",
+      "y": 210
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Regulators decided not to fix it. They said reversing it would cause even more problems.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "count",
+      "x": 960,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NOT FIXED",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 170
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Those costs flowed through power companies and co-ops. Some couldn't pay.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The biggest power co-op in Texas, Brazos Electric, filed for bankruptcy within weeks.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "BANKRUPT",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 190
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the bills for that week kept showing up in people's power rates for years.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "item": "bill",
+      "face": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now the hardest number in this story.",
+   "pause": 0.4,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "THE HARDEST NUMBER",
+      "at": 0.3,
+      "y": 540,
+      "col": "#FFFFFF",
+      "size": 150
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   },
+   "chapter": "The Cost"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Texas health officials counted two hundred and forty six deaths from the storm.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 246,
+      "pre": "",
+      "suf": "",
+      "at": 0.2,
+      "rate": 0.45,
+      "label": "deaths, official count"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "About two out of three died of hypothermia. Many of them in their own homes.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some researchers believe the real number was higher than that.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "LIKELY HIGHER",
+      "at": 0.3,
+      "y": 540,
+      "col": "#FF6A5C",
+      "size": 180
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Damage and losses across the state were estimated at one hundred ninety five billion dollars or more.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 195,
+      "pre": "$",
+      "suf": " BILLION",
+      "at": 0.2,
+      "rate": 0.45,
+      "label": "estimated damage and losses"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That likely made it the most expensive disaster in Texas history.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The governor and state regulators replaced most of ERCOT's leaders. The grid's chief was fired.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": [
+       960,
+       1500
+      ],
+      "act": "walk",
+      "then": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "FIRED",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Lawmakers passed new rules. Power plants and some gas facilities now have to get ready for winter.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 960,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "WINTERIZE",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The kind of plan that tied home bills straight to the wholesale price was banned for homes.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "count",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "BANNED",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 190
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And Griddy? The company went bankrupt about a month after the storm.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "BANKRUPT",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 190
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So what do you actually take from a story like this? A few plain things, not advice.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   },
+   "chapter": "What Buck Would Do Now"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One. Know what kind of power plan you're on. Read the part about how the price can change.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "1. KNOW YOUR PLAN",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "If your bill can jump with the market, ask what happens in an emergency.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "phone"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two. Find your main water shut off today. Not during the flood.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pipe",
+      "x": 1300,
+      "y": 760,
+      "size": 90,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "2. FIND THE SHUT OFF",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "On a hard freeze night, open the cabinet doors under sinks and let a faucet drip.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Three. Wrap pipes in outside walls, crawl spaces and garages before winter, not after.",
+   "pause": 0.12,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "item": "pipe"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "3. WRAP THE PIPES",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Four. Never run a grill or a generator inside, or in a closed garage. Not even for a minute.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "4. NEVER INSIDE",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Five. Check what your home insurance covers for water damage before you need it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "5. CHECK YOUR POLICY",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "None of that would have fixed the grid. But it can shrink your own bill when the next storm hits.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The cold lasted about a week.",
+   "pause": 0.3,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "k": "snow"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The pipes took months. The lawsuits took years. And the bills are still being paid off.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "item": "bill",
+      "face": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All because a grid built for summer was never made ready for winter.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And because, for four minutes and thirty seven seconds, nobody knew if the lights would ever come back.",
+   "pause": 0.5,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "4:37",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D",
+      "size": 280
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ],
+    "night": true
+   }
+  }
+ ]
+}

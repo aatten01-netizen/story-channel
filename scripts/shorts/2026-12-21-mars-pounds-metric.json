@@ -1,0 +1,620 @@
+{
+ "meta": {
+  "title": "NASA Lost a $125 Million Spacecraft Over Pounds vs Metric",
+  "post": "2026-12-21",
+  "description": "In 1999 one team sent thruster numbers in pounds. The other team read them as metric. Nine months later the Mars Climate Orbiter flew too low into Mars and was never heard from again.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "mars climate orbiter",
+   "nasa mistake",
+   "metric vs imperial",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "IEEE Spectrum, why the Mars probe went off course (pound-force vs newtons, about 57 km) - https://spectrum.ieee.org/why-the-mars-probe-went-off-course",
+  "Reuters via University of Illinois, NASA says human error caused loss of Mars craft (Oct 1, 1999) - https://mste.illinois.edu/dildine/tcd_files/metric/hook.htm",
+  "Physics Today, Mars Climate Orbiter lost - https://physicstoday.aip.org/news/mars-climate-orbiter-lost",
+  "AOL, NASA lost a $125 million spacecraft over metric - https://www.aol.com/articles/oops-nasa-lost-125-million-133000893.html"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "NASA once lost a hundred and twenty five million dollar spacecraft because of pounds and metric.",
+   "pause": 0.06,
+   "toon": {
+    "set": "space",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "probe",
+      "x": 960,
+      "y": 640,
+      "size": 110,
+      "at": 0
+     },
+     {
+      "k": "count",
+      "to": 125,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "NASA once lost a $125 million spacecraft because of pounds and metric."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's 1999. The Mars Climate Orbiter has been flying for nine months.",
+   "pause": 0.06,
+   "toon": {
+    "set": "space",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "probe",
+      "x": 900,
+      "y": 560,
+      "size": 90,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "1999",
+      "at": 0,
+      "y": -400,
+      "size": 230,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     700,
+     560,
+     1.1,
+     1000,
+     520,
+     1.2
+    ]
+   },
+   "cap": "It's 1999. The Mars Climate Orbiter has been flying for 9 months."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two teams run it. One built it. One flies it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 790,
+      "act": "talk",
+      "size": 1.15
+     },
+     {
+      "who": "man",
+      "x": 1140,
+      "act": "type",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "BUILDERS",
+      "x": 790,
+      "y": 290,
+      "size": 52,
+      "at": 0.1,
+      "col": "#15151A"
+     },
+     {
+      "k": "tag",
+      "t": "FLIERS",
+      "x": 1140,
+      "y": 290,
+      "size": 52,
+      "at": 0.4,
+      "col": "#15151A"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The builders send the thruster numbers in pounds.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "give",
+      "size": 1.15,
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "POUNDS",
+      "at": 0.4,
+      "y": -400,
+      "size": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The fliers read them as metric.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "paper",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "METRIC",
+      "at": 0.35,
+      "y": -400,
+      "size": 190,
+      "col": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nobody catches it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 800,
+      "act": "shrug",
+      "size": 1.15
+     },
+     {
+      "who": "man",
+      "x": 1120,
+      "act": "shrug",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NOBODY CHECKED",
+      "x": 960,
+      "y": -380,
+      "at": 0.3,
+      "size": 130
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So every little push is off by more than four times.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "probe",
+      "x": 960,
+      "y": 640,
+      "size": 120,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "x 4.45",
+      "at": 0.3,
+      "y": -400,
+      "size": 260,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "So every little push is off by more than 4 times."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "For months, the error just quietly adds up.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.15,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 990,
+      "w": 330,
+      "screen": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "September 23rd. Time to swing into orbit around Mars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "space",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "probe",
+      "x": 760,
+      "y": 420,
+      "size": 80,
+      "at": 0
+     },
+     {
+      "k": "tag",
+      "t": "SEPT 23",
+      "x": 960,
+      "y": -380,
+      "size": 70,
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     760,
+     500,
+     1.0,
+     1300,
+     420,
+     1.15
+    ]
+   },
+   "cap": "September 23rd. Time to swing into orbit around Mars."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But it comes in way too low. About fifty seven kilometers up.",
+   "pause": 0.06,
+   "toon": {
+    "set": "space",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "probe",
+      "x": 1300,
+      "y": 560,
+      "size": 70,
+      "at": 0
+     },
+     {
+      "k": "count",
+      "to": 57,
+      "pre": "",
+      "suf": " KM",
+      "at": 0.4,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "label": "up from the surface",
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     1400,
+     420,
+     1.2,
+     1460,
+     450,
+     1.35
+    ]
+   },
+   "cap": "But it comes in way too low. About 57 km up."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then the signal stops.",
+   "pause": 0.25,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "idle",
+      "size": 1.3,
+      "switch": [
+       0.4,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NO SIGNAL",
+      "at": 0.45,
+      "y": -400,
+      "size": 190,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It never calls home again.",
+   "pause": 0.2,
+   "toon": {
+    "set": "space",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "probe",
+      "x": 1500,
+      "y": 600,
+      "size": 40,
+      "at": 0,
+      "until": 0.5
+     }
+    ],
+    "cam": [
+     1500,
+     420,
+     1.0,
+     1500,
+     420,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The review found it. One team used pounds. The other used metric.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 800,
+      "act": "sad",
+      "size": 1.15
+     },
+     {
+      "who": "man",
+      "x": 1120,
+      "act": "facepalm",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "POUNDS",
+      "x": 800,
+      "y": 290,
+      "size": 52,
+      "at": 0.3,
+      "col": "#D9483B"
+     },
+     {
+      "k": "tag",
+      "t": "METRIC",
+      "x": 1120,
+      "y": 290,
+      "size": 52,
+      "at": 0.55,
+      "col": "#2F6DB5"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A hundred and twenty five million dollars. Gone.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     },
+     {
+      "k": "count",
+      "to": 125,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.1,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "$125 million. Gone."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All because nobody asked which one they meant. Pounds or metric.",
+   "pause": 0.0,
+   "toon": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "probe",
+      "x": 1200,
+      "y": 300,
+      "size": 70,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

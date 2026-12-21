@@ -1,0 +1,594 @@
+{
+ "meta": {
+  "title": "One Typo Cost a Bank $225 Million",
+  "post": "2026-12-23",
+  "description": "In 2005 a trader at Japan's Mizuho Securities meant to sell 1 share for 610,000 yen. He typed 610,000 shares for 1 yen. The mistake cost about $225 million.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "fat finger trade",
+   "mizuho typo",
+   "stock market mistake",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Al Jazeera, $224m typo shakes Tokyo exchange - https://www.aljazeera.com/news/2005/12/9/224m-typo-shakes-tokyo-exchange",
+  "CBS News, stock trade typo costs firm $225M - https://www.cbsnews.com/news/stock-trade-typo-costs-firm-225m",
+  "NBC News, botched stock trade costs Japan firm $225M (610,000 shares at 1 yen, company had about 14,500 shares) - https://www.nbcnews.com/news/amp/wbna10394551"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "One typo cost a bank two hundred and twenty five million dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.15,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "keyboard",
+      "x": 1000,
+      "y": 760,
+      "size": 70,
+      "at": 0
+     },
+     {
+      "k": "count",
+      "to": 225,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   },
+   "cap": "One typo cost a bank $225 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Tokyo, 2005. A brand new company's stock goes on sale.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "point",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "TOKYO|2005",
+      "at": 0,
+      "y": -430,
+      "size": 150,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A trader at Mizuho is told to sell one share. At six hundred ten thousand yen.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "1 SHARE|¥610,000",
+      "at": 0.3,
+      "y": -400,
+      "size": 150,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "A trader is told to sell 1 share. At 610,000 yen."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He types it backwards.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.3,
+      "face": "flat"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "keyboard",
+      "x": 1010,
+      "y": 780,
+      "size": 80,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     640,
+     1.2,
+     1000,
+     720,
+     1.45
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Six hundred ten thousand shares. At one yen each.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "keyboard",
+      "x": 960,
+      "y": 640,
+      "size": 120,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "610,000 SHARES|AT ¥1",
+      "at": 0.2,
+      "y": -400,
+      "size": 150,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "610,000 shares. At 1 yen each."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The company only had about fourteen thousand shares in the whole world.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 14500,
+      "pre": "",
+      "suf": "",
+      "at": 0.4,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "label": "shares that existed",
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The company only had about 14,500 shares in the whole world."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The computer flashes a warning. He clicks right past it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 990,
+      "w": 330,
+      "screen": "#FF6A5C"
+     },
+     {
+      "k": "words",
+      "t": "WARNING",
+      "at": 0.15,
+      "y": -400,
+      "size": 190,
+      "col": "#FF6A5C",
+      "until": 0.6
+     },
+     {
+      "k": "words",
+      "t": "OK",
+      "at": 0.62,
+      "y": -400,
+      "size": 260,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Buyers jump on it in seconds.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [],
+    "fx": [
+     {
+      "k": "crowd",
+      "act": "cheer"
+     },
+     {
+      "k": "words",
+      "t": "SOLD",
+      "at": 0.35,
+      "y": -400,
+      "size": 260,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He tries to cancel. Again. And again. The system won't let him.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.3,
+      "face": "angry"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "CANCEL",
+      "at": 0.1,
+      "y": -470,
+      "size": 150,
+      "col": "#FFFFFF"
+     },
+     {
+      "k": "words",
+      "t": "CANCEL",
+      "at": 0.35,
+      "y": -330,
+      "size": 150,
+      "col": "#FFFFFF"
+     },
+     {
+      "k": "words",
+      "t": "CANCEL",
+      "at": 0.6,
+      "y": -190,
+      "size": 150,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now Mizuho has sold way more stock than exists. And it has to buy it back.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 760,
+      "y": 600,
+      "size": 70,
+      "at": 0.5
+     },
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 1170,
+      "y": 600,
+      "size": 70,
+      "at": 0.6
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The final bill? About two hundred and twenty five million dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     },
+     {
+      "k": "count",
+      "to": 225,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The final bill? About $225 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some traders who grabbed the cheap shares made a fortune in a single day.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "buyer",
+      "x": 820,
+      "act": "cheer",
+      "size": 1.15
+     },
+     {
+      "who": "son",
+      "x": 1120,
+      "act": "cheer",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 10,
+      "path": [
+       700,
+       200,
+       1250,
+       760
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Mizuho sued the stock exchange, and later won part of it back.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 800,
+      "act": "point",
+      "size": 1.15
+     },
+     {
+      "who": "gov",
+      "x": 1130,
+      "act": "shrug",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All from one order typed in the wrong boxes.",
+   "pause": 0.0,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "keyboard",
+      "x": 1000,
+      "y": 620,
+      "size": 80,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

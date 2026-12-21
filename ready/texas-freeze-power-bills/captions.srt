@@ -1,0 +1,771 @@
+1
+00:00:00,000 --> 00:00:03,848
+In February 2021, a family in Texas got an
+
+2
+00:00:03,848 --> 00:00:07,697
+electric bill for nine thousand dollars. Their normal bill
+
+3
+00:00:07,697 --> 00:00:09,407
+was about two hundred.
+
+4
+00:00:09,708 --> 00:00:12,396
+That same week, the power grid for most of
+
+5
+00:00:12,396 --> 00:00:15,084
+the state came within four minutes and thirty seven
+
+6
+00:00:15,084 --> 00:00:16,577
+seconds of a total collapse.
+
+7
+00:00:16,875 --> 00:00:19,337
+And the people who lived through it found out
+
+8
+00:00:19,337 --> 00:00:21,525
+that the cold was only the first bill.
+
+9
+00:00:21,791 --> 00:00:24,342
+This is the true story of the week Texas
+
+10
+00:00:24,342 --> 00:00:25,759
+froze, and what it cost.
+
+11
+00:00:26,041 --> 00:00:28,910
+Texas is not a cold place. Most winters, a
+
+12
+00:00:28,910 --> 00:00:31,460
+freeze lasts a night and then it's gone.
+
+13
+00:00:31,750 --> 00:00:35,120
+Houses are built for heat. Pipes often run through
+
+14
+00:00:35,120 --> 00:00:38,491
+outside walls and attics with little or no insulation.
+
+15
+00:00:38,791 --> 00:00:41,452
+And the power grid that runs most of the
+
+16
+00:00:41,452 --> 00:00:42,930
+state is its own island.
+
+17
+00:00:43,208 --> 00:00:45,821
+It's run by a group called ERCOT. It mostly
+
+18
+00:00:45,821 --> 00:00:48,434
+isn't hooked up to the grids in other states.
+
+19
+00:00:48,708 --> 00:00:51,763
+That keeps it out from under federal rules. It
+
+20
+00:00:51,763 --> 00:00:54,818
+also means when things go wrong, Texas can't borrow
+
+21
+00:00:54,818 --> 00:00:56,516
+much power from its neighbors.
+
+22
+00:00:56,791 --> 00:01:00,708
+There had been a warning. In 2011, a winter
+
+23
+00:01:00,708 --> 00:01:03,319
+storm caused rolling blackouts across Texas.
+
+24
+00:01:03,583 --> 00:01:06,610
+A federal report afterward said power plants and gas
+
+25
+00:01:06,610 --> 00:01:09,300
+wells needed to be ready for the cold.
+
+26
+00:01:09,583 --> 00:01:12,419
+Most of that advice was voluntary. A lot of
+
+27
+00:01:12,419 --> 00:01:13,679
+it never got done.
+
+28
+00:01:13,958 --> 00:01:16,411
+Ten years later, the bill for that came due.
+
+29
+00:01:16,875 --> 00:01:20,613
+Mid February 2021. A storm called Uri pushes Arctic
+
+30
+00:01:20,613 --> 00:01:23,936
+air all the way down to the Gulf.
+
+31
+00:01:24,208 --> 00:01:27,221
+Snow falls in places that almost never see it.
+
+32
+00:01:27,221 --> 00:01:28,560
+Roads turn to ice.
+
+33
+00:01:28,833 --> 00:01:31,734
+Buck does what everybody does. He cranks the heat.
+
+34
+00:01:32,000 --> 00:01:34,901
+So does everyone else in Texas. All at once.
+
+35
+00:01:35,166 --> 00:01:37,961
+Demand for power shoots up to a winter record.
+
+36
+00:01:38,250 --> 00:01:41,147
+And at the exact same time, the supply starts
+
+37
+00:01:41,147 --> 00:01:41,791
+to freeze.
+
+38
+00:01:42,083 --> 00:01:46,041
+Gas wells ice up. Pipelines lose pressure. Equipment at
+
+39
+00:01:46,041 --> 00:01:47,800
+power plants freezes solid.
+
+40
+00:01:48,083 --> 00:01:51,419
+Wind turbines freeze too. Even a nuclear plant loses
+
+41
+00:01:51,419 --> 00:01:54,013
+a unit when a sensor line freezes.
+
+42
+00:01:54,291 --> 00:01:57,047
+But the biggest drop comes from gas, coal and
+
+43
+00:01:57,047 --> 00:01:59,496
+nuclear plants that weren't ready for the cold.
+
+44
+00:01:59,791 --> 00:02:02,415
+Now the grid has a problem. People want way
+
+45
+00:02:02,415 --> 00:02:04,164
+more power than it can make.
+
+46
+00:02:04,458 --> 00:02:07,434
+A power grid has to stay balanced every second.
+
+47
+00:02:07,434 --> 00:02:09,748
+Power in has to match power out.
+
+48
+00:02:10,041 --> 00:02:12,842
+If it gets too far off, the whole system
+
+49
+00:02:12,842 --> 00:02:15,332
+starts shutting itself down to protect the equipment.
+
+50
+00:02:15,625 --> 00:02:18,831
+Early on Monday, February fifteenth, it gets too far
+
+51
+00:02:18,831 --> 00:02:19,187
+off.
+
+52
+00:02:19,458 --> 00:02:22,509
+The grid's frequency drops below the danger line.
+
+53
+00:02:22,791 --> 00:02:25,376
+If it stays there too long, plants start tripping
+
+54
+00:02:25,376 --> 00:02:26,525
+off on their own.
+
+55
+00:02:26,791 --> 00:02:30,004
+Later, ERCOT said the grid was four minutes and
+
+56
+00:02:30,004 --> 00:02:32,146
+thirty seven seconds from total failure.
+
+57
+00:02:32,416 --> 00:02:35,548
+Total failure means a black start. The whole grid
+
+58
+00:02:35,548 --> 00:02:37,984
+goes dark and gets rebuilt from scratch.
+
+59
+00:02:38,250 --> 00:02:41,366
+Officials said that could have left Texas without power
+
+60
+00:02:41,366 --> 00:02:42,751
+for weeks. Maybe months.
+
+61
+00:02:43,041 --> 00:02:46,289
+To stop it, ERCOT orders power companies to cut
+
+62
+00:02:46,289 --> 00:02:47,372
+people off. Fast.
+
+63
+00:02:47,666 --> 00:02:50,664
+These were supposed to be rolling blackouts. An hour
+
+64
+00:02:50,664 --> 00:02:51,997
+off, then back on.
+
+65
+00:02:52,291 --> 00:02:53,507
+They didn't roll.
+
+66
+00:02:54,083 --> 00:02:57,137
+Over four and a half million homes and businesses
+
+67
+00:02:57,137 --> 00:02:57,816
+lose power.
+
+68
+00:02:58,083 --> 00:03:00,791
+At the worst point, more than five million people
+
+69
+00:03:00,791 --> 00:03:03,499
+are in the dark. Many for three days or
+
+70
+00:03:03,499 --> 00:03:03,800
+more.
+
+71
+00:03:04,083 --> 00:03:07,155
+Inside Buck's house, the temperature keeps falling.
+
+72
+00:03:07,416 --> 00:03:10,148
+People sleep in their coats. They sit in running
+
+73
+00:03:10,148 --> 00:03:11,363
+cars to warm up.
+
+74
+00:03:11,625 --> 00:03:16,041
+Some bring grills and generators inside. That's deadly. Carbon
+
+75
+00:03:16,041 --> 00:03:16,531
+monoxide.
+
+76
+00:03:16,791 --> 00:03:20,841
+Hospitals later counted more than three hundred carbon monoxide
+
+77
+00:03:20,841 --> 00:03:21,741
+poisoning cases.
+
+78
+00:03:22,041 --> 00:03:23,471
+Then the water goes too.
+
+79
+00:03:23,916 --> 00:03:27,504
+Water plants lose power. Pressure drops. Nearly twelve million
+
+80
+00:03:27,504 --> 00:03:30,295
+people are told to boil their water.
+
+81
+00:03:30,583 --> 00:03:33,431
+But boiling water takes power. Which a lot of
+
+82
+00:03:33,431 --> 00:03:34,380
+people don't have.
+
+83
+00:03:34,666 --> 00:03:38,084
+Grocery store shelves go bare. Lines wrap around the
+
+84
+00:03:38,084 --> 00:03:38,464
+building.
+
+85
+00:03:38,750 --> 00:03:40,094
+And then, the pipes.
+
+86
+00:03:40,541 --> 00:03:43,737
+Water expands when it freezes. A pipe in an
+
+87
+00:03:43,737 --> 00:03:45,512
+outside wall freezes, and splits.
+
+88
+00:03:45,791 --> 00:03:48,518
+You might not even know. The ice plugs the
+
+89
+00:03:48,518 --> 00:03:48,821
+crack.
+
+90
+00:03:49,083 --> 00:03:51,806
+Then it thaws, and water pours into the walls
+
+91
+00:03:51,806 --> 00:03:52,411
+and ceilings.
+
+92
+00:03:52,708 --> 00:03:56,328
+Texans filed more than four hundred fifty six thousand
+
+93
+00:03:56,328 --> 00:03:58,340
+insurance claims after the storm.
+
+94
+00:03:58,625 --> 00:04:01,393
+Plumbers were booked for weeks. Some people waited a
+
+95
+00:04:01,393 --> 00:04:04,162
+long time just to get the water turned back
+
+96
+00:04:04,162 --> 00:04:04,470
+on.
+
+97
+00:04:04,750 --> 00:04:07,514
+Now for the part this channel is about. The
+
+98
+00:04:07,514 --> 00:04:07,822
+money.
+
+99
+00:04:08,083 --> 00:04:11,398
+Texas sells electricity in a market. Prices go up
+
+100
+00:04:11,398 --> 00:04:13,608
+and down with supply and demand.
+
+101
+00:04:13,875 --> 00:04:17,398
+On a normal day, wholesale power costs somewhere around
+
+102
+00:04:17,398 --> 00:04:20,531
+twenty five to fifty dollars a megawatt hour.
+
+103
+00:04:20,791 --> 00:04:24,190
+The highest price the market allows is nine thousand
+
+104
+00:04:24,190 --> 00:04:24,567
+dollars.
+
+105
+00:04:24,833 --> 00:04:28,510
+During the storm, regulators ordered prices set right at
+
+106
+00:04:28,510 --> 00:04:30,145
+that cap. Nine thousand.
+
+107
+00:04:30,416 --> 00:04:33,509
+The idea was to get every possible plant running.
+
+108
+00:04:33,791 --> 00:04:36,730
+Most Texans pay a fixed rate. Their bills didn't
+
+109
+00:04:36,730 --> 00:04:38,037
+change much that week.
+
+110
+00:04:38,333 --> 00:04:41,213
+But some people were on a different kind of
+
+111
+00:04:41,213 --> 00:04:44,093
+plan. They paid the wholesale price, whatever it was.
+
+112
+00:04:44,375 --> 00:04:46,880
+Most of the year, that was a good deal.
+
+113
+00:04:46,880 --> 00:04:49,386
+The pitch was simple. Pay what the market pays,
+
+114
+00:04:49,386 --> 00:04:49,943
+and save.
+
+115
+00:04:50,208 --> 00:04:52,809
+One of the best known companies selling it was
+
+116
+00:04:52,809 --> 00:04:53,387
+called Griddy.
+
+117
+00:04:53,666 --> 00:04:56,531
+And then the market price went from about fifty
+
+118
+00:04:56,531 --> 00:04:57,805
+dollars to nine thousand.
+
+119
+00:04:58,083 --> 00:05:01,193
+Griddy saw it coming. It told its own customers
+
+120
+00:05:01,193 --> 00:05:03,267
+to switch to another company, fast.
+
+121
+00:05:03,541 --> 00:05:06,195
+But switching takes days. And a lot of people
+
+122
+00:05:06,195 --> 00:05:08,555
+were sitting in the dark with dying phones.
+
+123
+00:05:08,833 --> 00:05:11,308
+Their bank accounts were hooked up to autopay.
+
+124
+00:05:11,583 --> 00:05:14,943
+Some customers had five thousand dollars pulled for five
+
+125
+00:05:14,943 --> 00:05:16,063
+days of power.
+
+126
+00:05:16,333 --> 00:05:19,844
+One family's bill hit about nine thousand dollars. Their
+
+127
+00:05:19,844 --> 00:05:21,794
+usual bill was two hundred.
+
+128
+00:05:22,083 --> 00:05:25,267
+Others got bills over ten thousand. For a house.
+
+129
+00:05:25,267 --> 00:05:26,328
+For one week.
+
+130
+00:05:26,625 --> 00:05:29,415
+Some of those people still had no heat, a
+
+131
+00:05:29,415 --> 00:05:31,275
+broken pipe, and a soaked ceiling.
+
+132
+00:05:31,541 --> 00:05:34,325
+Then it came out that the high prices lasted
+
+133
+00:05:34,325 --> 00:05:35,872
+longer than they needed to.
+
+134
+00:05:36,166 --> 00:05:39,657
+Late on Wednesday, the rolling outages ended. Enough power
+
+135
+00:05:39,657 --> 00:05:40,433
+was back.
+
+136
+00:05:40,708 --> 00:05:43,396
+But the price stayed pinned at nine thousand dollars
+
+137
+00:05:43,396 --> 00:05:44,889
+for about two more days.
+
+138
+00:05:45,166 --> 00:05:49,232
+The state's independent market watchdog said that extra time
+
+139
+00:05:49,232 --> 00:05:52,846
+overcharged the market by about sixteen billion dollars.
+
+140
+00:05:53,125 --> 00:05:56,645
+Regulators decided not to fix it. They said reversing
+
+141
+00:05:56,645 --> 00:05:58,991
+it would cause even more problems.
+
+142
+00:05:59,291 --> 00:06:02,817
+Those costs flowed through power companies and co-ops. Some
+
+143
+00:06:02,817 --> 00:06:03,601
+couldn't pay.
+
+144
+00:06:03,875 --> 00:06:07,995
+The biggest power co-op in Texas, Brazos Electric, filed
+
+145
+00:06:07,995 --> 00:06:09,827
+for bankruptcy within weeks.
+
+146
+00:06:10,125 --> 00:06:12,736
+And the bills for that week kept showing up
+
+147
+00:06:12,736 --> 00:06:14,477
+in people's power rates for years.
+
+148
+00:06:14,750 --> 00:06:17,032
+Now the hardest number in this story.
+
+149
+00:06:17,583 --> 00:06:20,773
+Texas health officials counted two hundred and forty six
+
+150
+00:06:20,773 --> 00:06:22,191
+deaths from the storm.
+
+151
+00:06:22,458 --> 00:06:25,274
+About two out of three died of hypothermia. Many
+
+152
+00:06:25,274 --> 00:06:27,151
+of them in their own homes.
+
+153
+00:06:27,625 --> 00:06:30,773
+Some researchers believe the real number was higher than
+
+154
+00:06:30,773 --> 00:06:31,123
+that.
+
+155
+00:06:31,416 --> 00:06:34,838
+Damage and losses across the state were estimated at
+
+156
+00:06:34,838 --> 00:06:37,880
+one hundred ninety five billion dollars or more.
+
+157
+00:06:38,166 --> 00:06:41,395
+That likely made it the most expensive disaster in
+
+158
+00:06:41,395 --> 00:06:42,113
+Texas history.
+
+159
+00:06:42,375 --> 00:06:45,882
+The governor and state regulators replaced most of ERCOT's
+
+160
+00:06:45,882 --> 00:06:48,220
+leaders. The grid's chief was fired.
+
+161
+00:06:48,500 --> 00:06:51,967
+Lawmakers passed new rules. Power plants and some gas
+
+162
+00:06:51,967 --> 00:06:55,049
+facilities now have to get ready for winter.
+
+163
+00:06:55,333 --> 00:06:58,111
+The kind of plan that tied home bills straight
+
+164
+00:06:58,111 --> 00:07:00,581
+to the wholesale price was banned for homes.
+
+165
+00:07:00,875 --> 00:07:03,819
+And Griddy? The company went bankrupt about a month
+
+166
+00:07:03,819 --> 00:07:04,800
+after the storm.
+
+167
+00:07:05,083 --> 00:07:07,748
+So what do you actually take from a story
+
+168
+00:07:07,748 --> 00:07:10,118
+like this? A few plain things, not advice.
+
+169
+00:07:10,416 --> 00:07:12,998
+One. Know what kind of power plan you're on.
+
+170
+00:07:12,998 --> 00:07:15,579
+Read the part about how the price can change.
+
+171
+00:07:15,875 --> 00:07:18,535
+If your bill can jump with the market, ask
+
+172
+00:07:18,535 --> 00:07:20,013
+what happens in an emergency.
+
+173
+00:07:20,291 --> 00:07:23,139
+Two. Find your main water shut off today. Not
+
+174
+00:07:23,139 --> 00:07:24,088
+during the flood.
+
+175
+00:07:24,375 --> 00:07:27,218
+On a hard freeze night, open the cabinet doors
+
+176
+00:07:27,218 --> 00:07:29,430
+under sinks and let a faucet drip.
+
+177
+00:07:29,708 --> 00:07:33,685
+Three. Wrap pipes in outside walls, crawl spaces and
+
+178
+00:07:33,685 --> 00:07:35,894
+garages before winter, not after.
+
+179
+00:07:36,166 --> 00:07:39,167
+Four. Never run a grill or a generator inside,
+
+180
+00:07:39,167 --> 00:07:42,169
+or in a closed garage. Not even for a
+
+181
+00:07:42,169 --> 00:07:42,502
+minute.
+
+182
+00:07:42,791 --> 00:07:45,685
+Five. Check what your home insurance covers for water
+
+183
+00:07:45,685 --> 00:07:47,292
+damage before you need it.
+
+184
+00:07:47,583 --> 00:07:49,839
+None of that would have fixed the grid. But
+
+185
+00:07:49,839 --> 00:07:52,095
+it can shrink your own bill when the next
+
+186
+00:07:52,095 --> 00:07:52,596
+storm hits.
+
+187
+00:07:52,875 --> 00:07:54,795
+The cold lasted about a week.
+
+188
+00:07:55,250 --> 00:07:58,081
+The pipes took months. The lawsuits took years. And
+
+189
+00:07:58,081 --> 00:08:00,284
+the bills are still being paid off.
+
+190
+00:08:00,583 --> 00:08:03,433
+All because a grid built for summer was never
+
+191
+00:08:03,433 --> 00:08:04,700
+made ready for winter.
+
+192
+00:08:05,000 --> 00:08:07,954
+And because, for four minutes and thirty seven seconds,
+
+193
+00:08:07,954 --> 00:08:10,909
+nobody knew if the lights would ever come back.

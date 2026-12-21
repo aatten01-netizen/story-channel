@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:03,119
+One typo cost a bank two hundred and twenty
+
+2
+00:00:03,119 --> 00:00:04,160
+five million dollars.
+
+3
+00:00:04,125 --> 00:00:08,253
+Tokyo, 2005. A brand new company's stock goes on
+
+4
+00:00:08,253 --> 00:00:08,711
+sale.
+
+5
+00:00:08,666 --> 00:00:11,702
+A trader at Mizuho is told to sell one
+
+6
+00:00:11,702 --> 00:00:14,064
+share. At six hundred ten thousand yen.
+
+7
+00:00:13,916 --> 00:00:15,495
+He types it backwards.
+
+8
+00:00:15,333 --> 00:00:18,725
+Six hundred ten thousand shares. At one yen each.
+
+9
+00:00:18,750 --> 00:00:21,789
+The company only had about fourteen thousand shares in
+
+10
+00:00:21,789 --> 00:00:22,803
+the whole world.
+
+11
+00:00:22,875 --> 00:00:25,946
+The computer flashes a warning. He clicks right past
+
+12
+00:00:25,946 --> 00:00:26,288
+it.
+
+13
+00:00:26,250 --> 00:00:28,148
+Buyers jump on it in seconds.
+
+14
+00:00:28,125 --> 00:00:31,245
+He tries to cancel. Again. And again. The system
+
+15
+00:00:31,245 --> 00:00:32,284
+won't let him.
+
+16
+00:00:32,125 --> 00:00:34,945
+Now Mizuho has sold way more stock than exists.
+
+17
+00:00:34,945 --> 00:00:37,138
+And it has to buy it back.
+
+18
+00:00:37,000 --> 00:00:40,333
+The final bill? About two hundred and twenty five
+
+19
+00:00:40,333 --> 00:00:41,074
+million dollars.
+
+20
+00:00:41,125 --> 00:00:43,703
+Some traders who grabbed the cheap shares made a
+
+21
+00:00:43,703 --> 00:00:45,135
+fortune in a single day.
+
+22
+00:00:45,083 --> 00:00:48,107
+Mizuho sued the stock exchange, and later won part
+
+23
+00:00:48,107 --> 00:00:49,115
+of it back.
+
+24
+00:00:49,041 --> 00:00:51,708
+All from one order typed in the wrong boxes.

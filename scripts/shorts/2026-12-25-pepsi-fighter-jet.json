@@ -1,0 +1,551 @@
+{
+ "meta": {
+  "title": "He Tried to Get a Fighter Jet From Pepsi",
+  "post": "2026-12-25",
+  "description": "A 1996 Pepsi ad showed a Harrier jet for 7 million Pepsi Points. One man found a way to buy the points and mailed Pepsi a check for $700,008.50. Pepsi said it was a joke, and a court agreed.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "pepsi harrier jet",
+   "leonard v pepsico",
+   "pepsi points",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Wikipedia, Leonard v. Pepsico, Inc. (7,000,000 points, 10 cents a point, $700,008.50 check, ruling 1999) - https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc.",
+  "CBS News, flashback 1996: man sues Pepsi for not giving him a Harrier jet - https://www.cbsnews.com/amp/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet",
+  "Snopes, Pepsi jet (jet worth about $33 million, ad changed to 700 million points) - https://www.snopes.com/business/deals/pepsijet.asp"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "A guy once mailed Pepsi a check for seven hundred thousand dollars. He wanted a fighter jet.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 800,
+      "act": "cheer",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "jet",
+      "x0": 1150,
+      "x1": 1150,
+      "y": 330,
+      "size": 0.55
+     },
+     {
+      "k": "words",
+      "t": "$700,008",
+      "at": 0.55,
+      "y": -400,
+      "size": 180,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "A guy once mailed Pepsi a check for $700,000. He wanted a fighter jet."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "1996. Pepsi runs a TV ad. Drink Pepsi, collect points, get free stuff.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [],
+    "fx": [
+     {
+      "k": "tv",
+      "t": "PTS",
+      "y": 600,
+      "x": 1000
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A T-shirt, seventy five points. A jacket, fourteen hundred.",
+   "pause": 0.06,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "cola",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "SHIRT 75",
+      "x": 800,
+      "y": 290,
+      "size": 40,
+      "at": 0.1,
+      "col": "#15151A"
+     },
+     {
+      "k": "tag",
+      "t": "JACKET 1,400",
+      "x": 1120,
+      "y": 200,
+      "size": 40,
+      "at": 0.45,
+      "col": "#15151A"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "A T-shirt, 75 points. A jacket, 1,400."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then the ad ends with a fighter jet. Seven million points.",
+   "pause": 0.06,
+   "toon": {
+    "set": "prairie",
+    "cast": [],
+    "fx": [
+     {
+      "k": "jet",
+      "x0": 1600,
+      "x1": 960,
+      "y": 420,
+      "size": 0.8
+     },
+     {
+      "k": "count",
+      "to": 7000000,
+      "pre": "",
+      "suf": " POINTS",
+      "at": 0.4,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Then the ad ends with a fighter jet. 7 million points."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But one man read the fine print.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "paper",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "FINE PRINT",
+      "at": 0.5,
+      "y": -400,
+      "size": 170,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "You could buy extra points. Ten cents each.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "point",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "10¢",
+      "at": 0.3,
+      "y": -400,
+      "size": 300,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "You could buy extra points. 10 cents each."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So seven million points was just seven hundred thousand dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "think",
+      "size": 1.15,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 700000,
+      "pre": "$",
+      "at": 0.3,
+      "y": -420,
+      "size": 220,
+      "rate": 0.5,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "So 7 million points was just $700,000."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A real Harrier jet costs about thirty three million.",
+   "pause": 0.06,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "shock",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "jet",
+      "x0": 1150,
+      "x1": 1150,
+      "y": 520,
+      "size": 0.65
+     },
+     {
+      "k": "words",
+      "t": "$33 MILLION",
+      "at": 0.4,
+      "y": -400,
+      "size": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "A real Harrier jet costs about $33 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He raises the money and mails Pepsi a check. Seven hundred thousand and eight dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "give",
+      "size": 1.15,
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 760,
+      "y": 560,
+      "size": 60,
+      "at": 0.3
+     },
+     {
+      "k": "words",
+      "t": "$700,008.50",
+      "at": 0.6,
+      "y": -400,
+      "size": 170,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "He raises the money and mails Pepsi a check. $700,008.50."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Pepsi sends the check back. The jet was a joke.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "RETURNED",
+      "x": 960,
+      "y": -380,
+      "at": 0.3,
+      "size": 180
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So he sues.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "point",
+      "size": 1.15,
+      "face": "angry"
+     },
+     {
+      "who": "ceo",
+      "x": 1130,
+      "act": "idle",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 1999 a judge says no one could seriously think Pepsi was giving away a jet.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "count",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NO JET",
+      "x": 960,
+      "y": -380,
+      "at": 0.7,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Pepsi still changed the ad. The jet now cost seven hundred million points.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [],
+    "fx": [
+     {
+      "k": "tv",
+      "t": "700M",
+      "y": 600,
+      "x": 1000
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   },
+   "cap": "Pepsi still changed the ad. The jet now cost 700 million points."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "No jet. Not even for seven hundred grand.",
+   "pause": 0.0,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "jet",
+      "x0": 600,
+      "x1": 1800,
+      "y": 250,
+      "size": 0.5
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "No jet. Not even for $700,000."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

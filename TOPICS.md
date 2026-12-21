@@ -57,6 +57,7 @@ Order = suggested upload order (series and hook patterns rotate). Ideas 1-3 are 
 - Add the FTC press release as a third source.
 
 ## 3. One Cold Week Broke Pipes in Thousands of Texas Homes
+**USED Dec 20, 2026:** long video "Texas Froze, Then the $9,000 Power Bills Came" (ready/texas-freeze-power-bills/).
 **Series:** Home disasters | **Hook type:** ordinary | **Thumbnail:** 456,000 INSURANCE CLAIMS | **Printable:** Home Maintenance Log (kit: shopify-store/traffic/home-maintenance-log.md)
 
 > It started with a cold snap in a state that rarely freezes. A few days later, Texans had filed more than four hundred fifty thousand insurance claims. Most of it began with one pipe.

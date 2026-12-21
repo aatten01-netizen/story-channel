@@ -1,0 +1,573 @@
+{
+ "meta": {
+  "title": "He Sold 10% of Apple for $800",
+  "post": "2026-12-24",
+  "description": "In 1976 Ronald Wayne helped start Apple with Steve Jobs and Steve Wozniak and got 10% of the company. Twelve days later he sold it back for $800. He says he doesn't regret it.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "ronald wayne",
+   "apple cofounder",
+   "apple 800 dollars",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Fortune, Apple cofounder Ronald Wayne sold his 10% stake for $800 in 1976 (Dec 2025: up to $400 billion today) - https://fortune.com/2025/12/12/apple-cofounder-ronald-wayne-sold-10-percent-stake-early-today-worth-400-billion-steve-jobs-steve-wozniak/",
+  "Wikipedia, Ronald Wayne (drew the first logo, wrote the partnership agreement, sold after 12 days, later $1,500) - https://en.wikipedia.org/wiki/Ronald_Wayne",
+  "Yahoo Finance, Apple cofounder says he doesn't regret selling his stake for $800 - https://finance.yahoo.com/markets/stocks/articles/apple-co-founder-says-doesn-165500440.html"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "This man owned ten percent of Apple. He sold it for eight hundred dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "give",
+      "size": 1.15,
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "10%",
+      "at": 0.1,
+      "y": -400,
+      "size": 260,
+      "col": "#FFD84D",
+      "until": 0.55
+     },
+     {
+      "k": "count",
+      "to": 800,
+      "pre": "$",
+      "suf": "",
+      "at": 0.55,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "This man owned 10% of Apple. He sold it for $800."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "1976. Three guys start a computer company.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son",
+      "x": 760,
+      "act": "type",
+      "size": 1.15
+     },
+     {
+      "who": "son2",
+      "x": 960,
+      "act": "talk",
+      "size": 1.15
+     },
+     {
+      "who": "man",
+      "x": 1160,
+      "act": "think",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "oldpc",
+      "x": 760,
+      "y": 640,
+      "size": 60,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "1976",
+      "at": 0,
+      "y": -400,
+      "size": 220,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two are young. The third is the grown up. He's forty one.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "wave",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "AGE 41",
+      "x": 960,
+      "y": 290,
+      "size": 52,
+      "at": 0.5,
+      "col": "#15151A"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Two are young. The third is the grown up. He's 41."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He draws their very first logo and writes up the partnership deal.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 990,
+      "w": 330
+     },
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 1150,
+      "y": 560,
+      "size": 60,
+      "at": 0.5
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "For that, he gets ten percent of the company.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "10%",
+      "at": 0.3,
+      "y": -400,
+      "size": 300,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "For that, he gets 10% of the company."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But there's a catch. If the company runs up debts, he could be on the hook.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "think",
+      "size": 1.15,
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "bill",
+      "x": 1180,
+      "y": 600,
+      "size": 80,
+      "at": 0.5
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And he's the one with a house and savings to lose.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "bag",
+      "face": "worried"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So twelve days in, he walks away.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "man",
+      "x": [
+       900,
+       1160
+      ],
+      "act": "walk",
+      "size": 1.15,
+      "then": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "12 DAYS",
+      "at": 0.2,
+      "y": -400,
+      "size": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "So 12 days in, he walks away."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "His ten percent? Sold back for eight hundred dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "give",
+      "size": 1.15,
+      "item": "paper"
+     },
+     {
+      "who": "son2",
+      "x": 1130,
+      "act": "give",
+      "size": 1.15,
+      "item": "cash",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$800",
+      "at": 0.5,
+      "y": -400,
+      "size": 280,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "His 10%? Sold back for $800."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A little later he signs away any claim for fifteen hundred more.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "cash"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 1500,
+      "pre": "$",
+      "suf": "",
+      "at": 0.4,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "A little later he signs away any claim for $1,500 more."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then Apple becomes one of the biggest companies on Earth.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 12,
+      "path": [
+       1250,
+       200,
+       700,
+       760
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ten percent of it today? Hundreds of billions of dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$100s OF|BILLIONS",
+      "at": 0.3,
+      "y": -400,
+      "size": 170,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "10% of it today? Hundreds of billions of dollars."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And he says he doesn't regret it. He made the best call he could with what he knew.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Eight hundred bucks. For ten percent of Apple.",
+   "pause": 0.0,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "oldpc",
+      "x": 1200,
+      "y": 600,
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "$800. For 10% of Apple."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

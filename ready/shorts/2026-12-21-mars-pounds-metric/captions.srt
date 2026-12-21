@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:03,432
+NASA once lost a hundred and twenty five million
+
+2
+00:00:03,432 --> 00:00:06,101
+dollar spacecraft because of pounds and metric.
+
+3
+00:00:06,041 --> 00:00:10,313
+It's 1999. The Mars Climate Orbiter has been flying
+
+4
+00:00:10,313 --> 00:00:11,737
+for nine months.
+
+5
+00:00:11,791 --> 00:00:14,402
+Two teams run it. One built it. One flies
+
+6
+00:00:14,402 --> 00:00:14,693
+it.
+
+7
+00:00:14,666 --> 00:00:17,226
+The builders send the thruster numbers in pounds.
+
+8
+00:00:17,291 --> 00:00:19,297
+The fliers read them as metric.
+
+9
+00:00:19,208 --> 00:00:20,573
+Nobody catches it.
+
+10
+00:00:20,458 --> 00:00:23,006
+So every little push is off by more than
+
+11
+00:00:23,006 --> 00:00:23,573
+four times.
+
+12
+00:00:23,583 --> 00:00:25,994
+For months, the error just quietly adds up.
+
+13
+00:00:25,875 --> 00:00:29,907
+September 23rd. Time to swing into orbit around Mars.
+
+14
+00:00:29,875 --> 00:00:32,803
+But it comes in way too low. About fifty
+
+15
+00:00:32,803 --> 00:00:33,779
+seven kilometers up.
+
+16
+00:00:33,833 --> 00:00:35,433
+Then the signal stops.
+
+17
+00:00:35,541 --> 00:00:37,269
+It never calls home again.
+
+18
+00:00:37,208 --> 00:00:40,408
+The review found it. One team used pounds. The
+
+19
+00:00:40,408 --> 00:00:41,475
+other used metric.
+
+20
+00:00:41,500 --> 00:00:44,678
+A hundred and twenty five million dollars. Gone.
+
+21
+00:00:44,458 --> 00:00:47,844
+All because nobody asked which one they meant. Pounds
+
+22
+00:00:47,844 --> 00:00:48,597
+or metric.

@@ -1,0 +1,544 @@
+{
+ "meta": {
+  "title": "Kodak Invented the Digital Camera. Then Hid It.",
+  "post": "2026-12-27",
+  "description": "In 1975 a young Kodak engineer built the first digital camera. His bosses told him not to tell anyone about it. In 2012 Kodak filed for bankruptcy.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "kodak digital camera",
+   "steve sasson",
+   "kodak bankruptcy",
+   "business fails",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Business Insider via Yahoo, this man invented the digital camera in 1975 and his bosses at Kodak never let it see the light of day (8 pounds, 23 seconds, 'don't tell anyone') - https://www.yahoo.com/travel/s/man-invented-digital-camera-1975-210632789.html",
+  "IEEE Spectrum, the first digital camera (0.01 megapixel, cassette tape) - https://spectrum.ieee.org/first-digital-camera-history",
+  "IPWatchdog, the rise and fall of the company that invented digital cameras (bankruptcy January 2012) - https://ipwatchdog.com/2014/11/01/the-rise-and-fall-of-the-company-that-invented-digital-cameras/"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "Kodak invented the digital camera. Then it told the guy to keep it quiet.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "camera",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "SHH",
+      "x": 960,
+      "y": -380,
+      "at": 0.65,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "1975. Kodak sells most of the film in America.",
+   "pause": 0.06,
+   "toon": {
+    "set": "filmshop",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "film",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "film",
+      "x": 760,
+      "y": 560,
+      "size": 50,
+      "at": 0.2
+     },
+     {
+      "k": "prop",
+      "art": "film",
+      "x": 1170,
+      "y": 560,
+      "size": 50,
+      "at": 0.3
+     },
+     {
+      "k": "words",
+      "t": "1975",
+      "at": 0,
+      "y": -400,
+      "size": 220,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Every photo you take means a roll of film and a trip to get it printed.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "film"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "paper",
+      "x": 1170,
+      "y": 580,
+      "size": 50,
+      "at": 0.5
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A young engineer gets a side project. Can you take a picture with no film?",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "think",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 990,
+      "w": 330
+     },
+     {
+      "k": "words",
+      "t": "NO FILM?",
+      "at": 0.5,
+      "y": -400,
+      "size": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He builds this. It's the size of a toaster and weighs about eight pounds.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "camera",
+      "x": 960,
+      "y": 600,
+      "size": 170,
+      "at": 0
+     },
+     {
+      "k": "tag",
+      "t": "8 LBS",
+      "x": 960,
+      "y": 360,
+      "size": 70,
+      "at": 0.5,
+      "col": "#15151A"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "He builds this. It's the size of a toaster and weighs about 8 pounds."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It takes twenty three seconds to save one black and white photo. To a cassette tape.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "camera"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 23,
+      "pre": "",
+      "suf": " SECONDS",
+      "at": 0.2,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "It takes 23 seconds to save one black and white photo. To a cassette tape."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But it works.",
+   "pause": 0.15,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He shows it to the bosses.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 800,
+      "act": "hold",
+      "size": 1.15,
+      "item": "camera"
+     },
+     {
+      "who": "boss",
+      "x": 1130,
+      "act": "idle",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He said they told him, that's cute. But don't tell anyone about it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "DON'T TELL|ANYONE",
+      "at": 0.5,
+      "y": -400,
+      "size": 170,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Why kill it? Because Kodak made its money selling film.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "film"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 780,
+      "y": 560,
+      "size": 60,
+      "at": 0.4
+     },
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 1150,
+      "y": 560,
+      "size": 60,
+      "at": 0.5
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Years later, everybody else sells digital cameras. Then phones.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "phone",
+      "size": 1.15,
+      "face": "happy"
+     },
+     {
+      "who": "girl",
+      "x": 1120,
+      "act": "phone",
+      "size": 1.15,
+      "flip": true,
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nobody needs film anymore.",
+   "pause": 0.1,
+   "toon": {
+    "set": "filmshop",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "film",
+      "x": 960,
+      "y": 900,
+      "size": 60,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2012, Kodak files for bankruptcy.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "BANKRUPT",
+      "x": 960,
+      "y": -380,
+      "at": 0.4,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Taken down by the thing it invented first. And kept quiet.",
+   "pause": 0.0,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "camera",
+      "face": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

@@ -504,13 +504,58 @@ def court(c, t, n, far):
         floor(c, "#4B2C1C")
 
 
+def space(c, t, n, far):
+    """deep space with a red planet"""
+    if far:
+        grad(c, "#070B1F", "#18204A")
+        for i in range(90):
+            x, y = (i * 977) % 3400 - 700, (i * 571) % 1100 - 200
+            circ(c, x, y, 3 + i % 4, "#FFFFFF", a=.5 + .5 * math.sin(t * 2 + i))
+        circ(c, 1500, 380, 260, "#C1502E")
+        for dx, dy, r in ((-80, -60, 50), (90, 40, 38), (-20, 120, 30), (130, -110, 26)):
+            circ(c, 1500 + dx, 380 + dy, r, "#9E3D22")
+    else:
+        glow(c, 1500, 380, 420, "#FF8A5C", .12)
+
+
+def garage(c, t, n, far):
+    """a 1970s garage workshop"""
+    if far:
+        grad(c, "#B7A48A", "#CDBDA4")
+        for x in range(-900, W + 900, 120):
+            line(c, [(x, -300), (x, G)], 4, "#A6937A")
+        rect(c, 1230, 120, 520, 640, "#8E99A3", line=8)
+        for y in range(180, 760, 80):
+            line(c, [(1230, y), (1750, y)], 5, "#6F7A84")
+        rect(c, 120, 260, 420, 300, "#6B4B2E", line=6)
+        for i, col in enumerate(("#D9483B", "#2F6DB5", "#F4B942", "#2FAE7B")):
+            rect(c, 160 + i * 95, 300, 60, 120, col, r=6, line=4)
+        circ(c, 960, 60, 40, "#FFF1C2", 5)
+        line(c, [(960, -300), (960, 20)], 5)
+    else:
+        floor(c, "#8D8D86")
+
+
 SETS = {f.__name__: f for f in (dump, court, shop, living, bedroom, store, paris, hotel, office, prairie, bankfront, bankin, field, board,
-                                wallst, jail, burst)}
+                                wallst, jail, burst, space, garage)}
+def _signstore(label, col):
+    def f(c, t, n, far):
+        store(c, t, n, far)
+        if far:
+            rect(c, -900, 40, W + 1800, 190, col)
+            for x in range(960 - 1240, W + 900, 620):
+                text(c, label, x, 140, 64)
+    return f
+
+
+SETS["videostore"] = _signstore("VIDEO RENTALS", "#2F3A8F")
+SETS["filmshop"] = _signstore("FILM + PHOTO", "#C7302A")
+SETS["grocery"] = _signstore("GROCERY", "#1F8A4C")
 SETS["burstred"] = lambda c, t, n, far: burst(c, t, n, far, "#D9483B", "#E25C4F")
 SETS["burstblue"] = lambda c, t, n, far: burst(c, t, n, far, "#2F6DB5", "#3F7FC8")
 SETS["burstdark"] = lambda c, t, n, far: burst(c, t, n, far, "#1D2135", "#262C47")
 NO_GROUND = {"burst", "burstred", "burstblue", "burstdark"}
-DARK = {"burstdark", "board", "jail", "hotel"}                       # people get a light outline here
+DARK = {"burstdark", "board", "jail", "hotel", "space"}                       # people get a light outline here
 
 
 # ---------- people ----------
@@ -854,7 +899,104 @@ def i_ticket(c, x, y, u):
         c.restore()
 
 
-ITEMS = dict(vacuum=i_vacuum, drive=i_drive, cola=i_cola, trash=i_trash, ticket=i_ticket, phone=i_phone, cash=i_cash, box=i_box, paper=i_paper, cards=i_cards, parcel=i_parcel, bag=i_bag)
+def i_probe(c, x, y, u):
+    """space probe with solar panels"""
+    for sg in (-1, 1):
+        rect(c, x + sg * u * .7 - (u * 1.6 if sg < 0 else 0), y - u * .35, u * 1.6, u * .7, "#2F6DB5", line=4)
+        for k in range(1, 4):
+            line(c, [(x + sg * (u * .7 + k * u * .4), y - u * .35), (x + sg * (u * .7 + k * u * .4), y + u * .35)], 3, "#9AD4F5")
+    rect(c, x - u * .55, y - u * .6, u * 1.1, u * 1.2, "#E8C268", r=u * .1, line=5)
+    circ(c, x, y - u * .95, u * .35, "#FFFFFF", 4)
+    line(c, [(x, y - u * .6), (x, y - u * .95)], 4)
+
+
+def i_tape(c, x, y, u):
+    """video tape in its case"""
+    rect(c, x - u * 1.1, y - u * .65, u * 2.2, u * 1.3, "#22252E", r=u * .08, line=5)
+    rect(c, x - u * .8, y - u * .45, u * 1.6, u * .55, "#F3EFE6", r=4)
+    for sg in (-1, 1):
+        circ(c, x + sg * u * .45, y + u * .32, u * .2, "#FFFFFF", 3)
+    rect(c, x - u * .8, y - u * .45, u * 1.6, u * .16, "#2F6DB5")
+
+
+def i_keyboard(c, x, y, u):
+    rect(c, x - u * 1.5, y - u * .55, u * 3, u * 1.1, "#3A3F4B", r=u * .12, line=5)
+    for r in range(3):
+        for k in range(9):
+            rect(c, x - u * 1.35 + k * u * .3, y - u * .4 + r * u * .3, u * .24, u * .22, "#E5EAEE", r=3)
+    rect(c, x + u * .45, y - u * .4 + 2 * u * .3, u * .84, u * .22, "#D9483B", r=3)
+
+
+def i_oldpc(c, x, y, u):
+    """bare circuit board computer in a wooden case"""
+    rect(c, x - u * 1.2, y - u * .5, u * 2.4, u * 1.0, "#A9683F", r=u * .1, line=5)
+    rect(c, x - u, y - u * .35, u * 2, u * .5, "#2E8B57", line=3)
+    for k in range(6):
+        rect(c, x - u * .85 + k * u * .3, y - u * .28, u * .18, u * .12, INK)
+    rect(c, x - u * .9, y - u * 1.6, u * 1.8, u * 1.1, "#3A3F4B", r=u * .12, line=5)
+    rect(c, x - u * .75, y - u * 1.48, u * 1.5, u * .86, "#2FAE7B", r=u * .06)
+    text(c, "_", x - u * .5, y - u * 1.1, u * .4, "#FFFFFF")
+
+
+def i_decanter(c, x, y, u):
+    """cut-glass sherry decanter and two glasses on a tray"""
+    rect(c, x - u * 1.5, y - u * .1, u * 3, u * .2, "#C9A24B", r=4, line=4)
+    poly(c, [(x - u * .45, y - u * .1), (x + u * .45, y - u * .1), (x + u * .3, y - u * 1.1), (x + u * .12, y - u * 1.5),
+             (x - u * .12, y - u * 1.5), (x - u * .3, y - u * 1.1)], "#CFE8F2", 5)
+    poly(c, [(x - u * .4, y - u * .15), (x + u * .4, y - u * .15), (x + u * .3, y - u * .7), (x - u * .3, y - u * .7)], "#B5532E")
+    circ(c, x, y - u * 1.62, u * .14, "#CFE8F2", 4)
+    for sg in (-1, 1):
+        gx = x + sg * u * 1.0
+        poly(c, [(gx - u * .2, y - u * .9), (gx + u * .2, y - u * .9), (gx, y - u * .55)], "#CFE8F2", 4)
+        line(c, [(gx, y - u * .55), (gx, y - u * .1)], 4)
+
+
+def i_ring(c, x, y, u):
+    circ(c, x, y, u * .6, "#F4B942", 0)
+    circ(c, x, y, u * .6, "#F4B942", 8)
+    circ(c, x, y, u * .45, "#FFFFFF", 0)
+    poly(c, [(x - u * .25, y - u * .62), (x + u * .25, y - u * .62), (x + u * .35, y - u * .85), (x, y - u * 1.1),
+             (x - u * .35, y - u * .85)], "#BFE9FF", 4)
+
+
+def i_camera(c, x, y, u):
+    """the first digital camera: toaster size, a tape deck on the side"""
+    rect(c, x - u * 1.2, y - u * .8, u * 2.4, u * 1.4, "#3A3F4B", r=u * .1, line=5)
+    circ(c, x - u * .45, y - u * .1, u * .42, "#22252E", 5)
+    circ(c, x - u * .45, y - u * .1, u * .2, "#6FA8DC", 3)
+    rect(c, x + u * .1, y - u * .55, u * .9, u * .6, "#F3EFE6", r=4, line=3)
+    for sg in (-1, 1):
+        circ(c, x + u * .55 + sg * u * .2, y - u * .25, u * .1, INK)
+    rect(c, x - u * .2, y - u * 1.05, u * .6, u * .28, "#E8C268", r=4, line=3)
+
+
+def i_film(c, x, y, u):
+    rect(c, x - u * .45, y - u * .8, u * .9, u * 1.5, "#F4B942", r=u * .1, line=5)
+    rect(c, x - u * .45, y - u * .2, u * .9, u * .4, "#D9483B")
+    rect(c, x - u * .2, y - u * 1.0, u * .4, u * .2, INK)
+    rect(c, x + u * .45, y - u * .35, u * .9, u * .55, "#5A4632", line=3)
+
+
+def i_pipe(c, x, y, u):
+    """copper pipe split open, spraying"""
+    rect(c, x - u * 1.6, y - u * .22, u * 3.2, u * .44, "#C77B45", r=u * .2, line=5)
+    poly(c, [(x - u * .15, y - u * .22), (x + u * .15, y - u * .22), (x, y - u * .05)], "#5A3220")
+    for k in range(5):
+        a = -1.2 + k * .6
+        line(c, [(x, y - u * .3), (x + math.cos(a - 1.57) * u * 1.3, y - u * .3 + math.sin(a - 1.57) * u * 1.3)], u * .12, "#6FB6E8")
+
+
+def i_bill(c, x, y, u):
+    """power bill with a big red total"""
+    rect(c, x - u * .7, y - u * 1.0, u * 1.4, u * 1.9, "#FFFFFF", line=4)
+    rect(c, x - u * .7, y - u * 1.0, u * 1.4, u * .3, "#2F6DB5", line=4)
+    for i in range(3):
+        line(c, [(x - u * .5, y - u * .45 + i * u * .25), (x + u * .5, y - u * .45 + i * u * .25)], 4, "#9AA7B2")
+    rect(c, x - u * .55, y + u * .35, u * 1.1, u * .38, "#FDE2DE", r=4)
+    line(c, [(x - u * .4, y + u * .54), (x + u * .4, y + u * .54)], 8, "#D9483B")
+
+
+ITEMS = dict(probe=i_probe, tape=i_tape, keyboard=i_keyboard, oldpc=i_oldpc, decanter=i_decanter, ring=i_ring, camera=i_camera, film=i_film, pipe=i_pipe, bill=i_bill, vacuum=i_vacuum, drive=i_drive, cola=i_cola, trash=i_trash, ticket=i_ticket, phone=i_phone, cash=i_cash, box=i_box, paper=i_paper, cards=i_cards, parcel=i_parcel, bag=i_bag)
 
 
 # ---------- effects. world=True ones move with the camera ----------
@@ -1350,9 +1492,37 @@ def captions(c, w, h, caps, t):
         return
 
 
+def f_jet(c, f, t, k, p):
+    """Fighter jet that hovers or crosses. {"x0","x1","y","size"}"""
+    x = lerp(f.get("x0", 960), f.get("x1", 960), p)
+    y = f.get("y", 420) + math.sin(t * 2.2) * 14
+    z = f.get("size", 1.0) * pop(k)
+    if z <= .01:
+        return
+    c.save()
+    c.translate(x, y)
+    c.scale(z * (-1 if f.get("flip") else 1), z)
+    poly(c, [(-260, 0), (200, -30), (300, 0), (200, 30)], "#8A949E", 7)
+    poly(c, [(-40, 0), (80, 0), (-120, 170), (-190, 170)], "#6F7A84", 6)
+    poly(c, [(-40, 0), (80, 0), (-120, -150), (-190, -150)], "#7C8790", 6)
+    poly(c, [(-260, 0), (-200, 0), (-300, -110), (-330, -110)], "#6F7A84", 6)
+    poly(c, [(90, -20), (190, -24), (160, -50), (110, -50)], "#9AD4F5", 5)
+    for dy in (40, 60):
+        line(c, [(-20, dy + 20), (-20, dy + 60 + math.sin(t * 30) * 10)], 10, "#FFD84D")
+    c.restore()
+
+
+def f_snow(c, f, t, k, p):
+    """Falling snow over everything"""
+    for i in range(110):
+        x = (i * 397 + math.sin(t + i) * 30) % 3600 - 800
+        y = (i * 211 + t * (90 + i % 5 * 25)) % 1500 - 300
+        circ(c, x, y, 5 + i % 4 * 2, "#FFFFFF", a=.85)
+
+
 CAP_Y, LIFT = 1330, 130                                              # Shorts: caption line, and how far the ground is raised
 MAXW = [1700]
-FX = {"bigcap": (f_bigcap, 1), "tv": (f_tv, 1), "crowd": (f_crowd, 1), "prop": (f_prop, 1), "desk": (f_desk, 1), "table": (f_table, 1), "bubble": (f_bubble, 1), "fly": (f_fly, 1),
+FX = {"jet": (f_jet, 1), "snow": (f_snow, 1), "bigcap": (f_bigcap, 1), "tv": (f_tv, 1), "crowd": (f_crowd, 1), "prop": (f_prop, 1), "desk": (f_desk, 1), "table": (f_table, 1), "bubble": (f_bubble, 1), "fly": (f_fly, 1),
       "tag": (f_tag, 1), "sign": (f_sign, 1), "plane": (f_plane, 1), "chartw": (f_chart, 1), "callw": (f_call, 1),
       "rain": (f_rain, 1), "phone": (f_phone, 0), "words": (f_words, 0), "count": (f_count, 0), "stamp": (f_stamp, 0),
       "doc": (f_doc, 0), "list": (f_list, 0), "call": (f_call, 0), "chart": (f_chart, 0), "date": (f_date, 0),
