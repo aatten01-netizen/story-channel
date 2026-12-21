@@ -25,6 +25,43 @@ GAP = .16                                                           # extra brea
 KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 
 
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def _two(n):
+    if n < 20:
+        return _ONES[n]
+    t, o = divmod(n, 10)
+    return _TENS[t] + ("" if o == 0 else "-" + _ONES[o])
+
+
+def say_year(y, plural=False):
+    """1999 -> nineteen ninety-nine, 2005 -> two thousand five, 2021 -> twenty twenty-one."""
+    hi, lo = divmod(y, 100)
+    if 2000 <= y <= 2009:
+        w = "two thousand" + ("" if y == 2000 else " " + _ONES[lo])
+    elif lo == 0:
+        w = _two(hi) + " hundred"
+    elif lo < 10:
+        w = _two(hi) + " oh " + _ONES[lo]
+    else:
+        w = _two(hi) + " " + _two(lo)
+    if plural:  # 1990s -> nineteen nineties
+        w = (w[:-1] + "ies") if w.endswith("y") else (w + "es" if w.endswith("x") else w + "s")
+    return w
+
+
+def speak_years(text):
+    """Make the voice read years the way people say them. Leaves money, counts and other numbers alone."""
+    import re
+    def rep(m):
+        y = int(m.group(1))
+        return say_year(y, bool(m.group(2)))
+    return re.sub(r"(?<![\d$£€,.])\b(1[1-9]\d\d|20\d\d)(s|'s)?\b(?![\d,.]\d)", rep, text)
+
+
+
 def speak_all(lines, paths):
     """Every line in the Kokoro voice (Andy, Dec 17: "make it sound human"). Finished lines are kept and reused."""
     import numpy as np
@@ -32,6 +69,7 @@ def speak_all(lines, paths):
     for i, (text, path) in enumerate(zip(lines, paths)):
         for a, b in SAY.items():
             text = text.replace(a, b)
+        text = speak_years(text)
         # people don't hold one steady speed: short punch lines slow down, long ones move along
         n = len(text.split())
         speed = round(SPEED * (.93 if n <= 6 else 1.0 if n <= 22 else 1.03), 3)

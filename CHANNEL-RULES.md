@@ -211,3 +211,5 @@ VOICE (free, local only):
 - Test other free Kokoro voices and blends against am_michael on the same 20-second line; save samples in docs/voice-upgrade/. Only switch if clearly better; otherwise keep am_michael with the new pacing.
 ANIMATION: follow the ANIMATION UPGRADE list in the bot prompt: real cartoon people (bodies, clothes, hair, faces with expressions, lip-flap to the audio, blinks), smooth eased motion, camera moves, full colored sets, money that looks like money. Side-by-side stills in docs/animation-upgrade/ before switching.
 PUBLISHING: the free vidIQ plan uploads only 3 YouTube videos a day. Create every post as a vidIQ draft with its publishAt; a separate daily task publishes up to 3 pending drafts each night. Never upgrade or pay.
+
+YEARS (Andy, Dec 21): years must be spoken the way people say them ("nineteen ninety-nine", "two thousand five", "twenty twenty-one", "the nineteen nineties"). toon_video.py speak_years() does this for the voice automatically; never write years as words in captions, and listen to every year in a finished video.
