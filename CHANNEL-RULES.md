@@ -202,3 +202,12 @@ One Short every day plus two long videos a week (Tuesday and Friday). He liked t
 YouTube Studio in his Chrome. Files must be under 3.8 MB for that uploader: re-encode a copy with libx265 two-pass, about
 400-550 kb/s plus 112k AAC (looks the same). List sources by name in the description: links are not clickable yet and flag red.
 Settings: not made for kids, AI use Yes, tags, schedule 5:00 PM Central.
+
+## VOICE + ANIMATION UPGRADE (Andy, Dec 21, 2026; newest rules, win over older ones)
+Andy wants the voice and the animation clearly better. Every run spends real time on both until LOG.md says "VOICE UPGRADE DONE" and "ANIMATION UPGRADE DONE".
+VOICE (free, local only):
+- Keep Kokoro, but make it sound like a real storyteller: write scripts for the ear (short sentences, contractions, questions, a beat of silence before punchlines and numbers).
+- Vary speed per line (slower for big numbers and twists, faster for setup), add 150-400 ms pauses at commas/beats, light room tone, gentle compression and EQ so it sounds full, not thin. Loudness about -14 LUFS.
+- Test other free Kokoro voices and blends against am_michael on the same 20-second line; save samples in docs/voice-upgrade/. Only switch if clearly better; otherwise keep am_michael with the new pacing.
+ANIMATION: follow the ANIMATION UPGRADE list in the bot prompt: real cartoon people (bodies, clothes, hair, faces with expressions, lip-flap to the audio, blinks), smooth eased motion, camera moves, full colored sets, money that looks like money. Side-by-side stills in docs/animation-upgrade/ before switching.
+PUBLISHING: the free vidIQ plan uploads only 3 YouTube videos a day. Create every post as a vidIQ draft with its publishAt; a separate daily task publishes up to 3 pending drafts each night. Never upgrade or pay.
