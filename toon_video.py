@@ -178,6 +178,12 @@ def build(path, short=False):
                 x = np.frombuffer(w.readframes(w.getnframes()), np.int16)
         n = round(d * sr)
         parts.append(np.pad(x, (0, max(0, n - len(x))))[:n])
+        # mouth shapes follow the voice: loudness per frame, 0-1
+        hop = sr // FPS
+        seg = parts[-1].astype(np.float32) / 32768
+        rms = [float(np.sqrt(np.mean(seg[j:j + hop] ** 2))) if len(seg[j:j + hop]) else 0 for j in range(0, len(seg), hop)]
+        top = max(rms + [1e-4])
+        scenes[i]["toon"]["_env"] = [round(min(1, r / (top * .7)), 2) for r in rms]
     with wave.open(str(out / "voice.wav"), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)

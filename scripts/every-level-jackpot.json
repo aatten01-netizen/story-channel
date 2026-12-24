@@ -1,0 +1,3246 @@
+{
+ "meta": {
+  "title": "Every Level of Winning the Lottery and Losing It All",
+  "thumb_text": "WON $16M, THEN $1M IN DEBT",
+  "description": "A man won $16.2 million and was $1 million in debt a year later. Another won $315 million and said he wished he'd torn the ticket up. These are six levels of winning money and losing it, from a $2 ticket to a record jackpot, all from real cases and real research.\n\nBuck wins every time. That's the problem.\n\nCHAPTERS\n@@CH@@\n\nSources are listed below. General information, not financial or legal advice. If gambling stops being fun, in the US you can call or text 1-800-GAMBLER.",
+  "no_product": true,
+  "thumb_toon": {
+   "set": "burstred",
+   "cam": [
+    960,
+    540,
+    1.0,
+    960,
+    540,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "buck",
+     "x": 420,
+     "act": "cheer",
+     "size": 2.0,
+     "y": 1370,
+     "face": "happy",
+     "item": "ticket"
+    }
+   ],
+   "fx": [
+    {
+     "k": "words",
+     "at": 0,
+     "t": "WON $16M",
+     "x": 1180,
+     "y": 200,
+     "size": 240,
+     "rot": -0.03,
+     "col": "#FFD84D"
+    },
+    {
+     "k": "words",
+     "at": 0,
+     "t": "THEN $1M IN DEBT",
+     "x": 1180,
+     "y": 900,
+     "size": 200,
+     "rot": -0.02
+    }
+   ]
+  },
+  "tags": [
+   "lottery winners",
+   "every level of",
+   "lottery winners who lost it all",
+   "jack whittaker",
+   "bud post",
+   "evelyn adams",
+   "michael carroll",
+   "lotto lout",
+   "powerball",
+   "true story",
+   "money mistakes",
+   "windfall"
+  ]
+ },
+ "sources": [
+  "Lindqvist, Ostling and Cesarini, Long-run effects of lottery wealth on psychological well-being, Review of Economic Studies (2020) - https://academic.oup.com/restud/article/87/6/2703/5734654",
+  "IRS, Topic 419 Gambling income and losses (24% federal withholding on many winnings) - https://www.irs.gov/taxtopics/tc419",
+  "Powerball, jackpot cash value vs annuity (30 graduated payments) - https://www.powerball.com/faq",
+  "Powerball, prizes and odds (jackpot 1 in 292,201,338) - https://www.powerball.com/powerball-prize-chart",
+  "Wikipedia, $2.04 billion Powerball jackpot, Nov 7 2022, Altadena CA - https://en.wikipedia.org/wiki/2022_Powerball_jackpot",
+  "Hankins, Hoekstra and Skiba, The Ticket to Easy Street? Review of Economics and Statistics (2011) - https://ideas.repec.org/a/tpr/restat/v93y2011i3p961-969.html",
+  "Vanderbilt University, Lotteries: from big bucks to bankruptcy (2009) - https://news.vanderbilt.edu/2009/07/07/lotteries-from-big-bucks-to-bankruptcy-83864/",
+  "Wikipedia, Evelyn Adams (lottery winner) - https://en.wikipedia.org/wiki/Evelyn_Adams_(lottery_winner)",
+  "Washington Times, list of lottery winners and what they lost (2010) - https://www.washingtontimes.com/news/2010/jul/28/list-lottery-winners-and-what-they-lost/",
+  "Wikipedia, Michael Carroll (lottery winner) - https://en.wikipedia.org/wiki/Michael_Carroll_(lottery_winner)",
+  "Korea Times / wire, lotto winner back on the dole (2010) - https://www.koreatimes.co.kr/southkorea/20100208/lotto-winner-back-on-the-dole",
+  "Yahoo News, 'Lotto lout' says he's happier working as a coalman - https://news.yahoo.com/lotto-lout-who-blew-10-m-fortune-says-hes-much-happier-working-as-coalman-195717646.html",
+  "Seattle Times (obituary), debt-plagued lottery winner, 66 (2006) - https://archive.seattletimes.com/archive/20060122/postobit22/obituary--debt-plagued-lottery-winner-66",
+  "Wikipedia, William Post (lottery winner) - https://en.wikipedia.org/wiki/William_Post_(lottery_winner)",
+  "Wikipedia, Jack Whittaker (lottery winner) - https://en.wikipedia.org/wiki/Jack_Whittaker_(lottery_winner)",
+  "ABC News 20/20, Powerball winner says he's cursed - https://abcnews.go.com/2020/story?id=3012631",
+  "NBC News, Powerball curse? Record jackpot winner reflects - https://www.nbcnews.com/id/wbna20763630",
+  "NEFE, Research statistic on financial windfalls and bankruptcy (2018) - https://www.nefe.org/news/2018/01/research-statistic-on-financial-windfalls-and-bankruptcy.aspx"
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false,
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "A man won sixteen million dollars in the lottery. A year later he was a million dollars in debt.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 430,
+      "act": "cheer",
+      "face": "happy",
+      "switch": [
+       0.55,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 16200000,
+      "label": "won in 1988",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     },
+     {
+      "k": "words",
+      "at": 0.6,
+      "t": "THEN $1,000,000 IN DEBT",
+      "y": 960,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Another man won three hundred and fifteen million, and later said he wished he'd torn the ticket up.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.1,
+      "art": "ticket",
+      "x": 1400,
+      "y": 420,
+      "size": 90
+     },
+     {
+      "k": "bubble",
+      "at": 0.5,
+      "t": "I wish I'd torn it up.",
+      "x": 1350,
+      "y": 250,
+      "w": 440
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Winning big sounds like the end of every money problem. For some people, it was the start of a bigger one.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.2,
+      "art": "cash",
+      "x": 1300,
+      "y": 400,
+      "size": 90
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "These are six levels of winning money and losing it, and every one of them really happened.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "6 LEVELS. ALL REAL.",
+      "y": 170
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "This is Buck. Buck is going to win every time. That's the problem.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.1,
+      "x": 960,
+      "y": 948,
+      "t": "BUCK",
+      "size": 46
+     },
+     {
+      "k": "bubble",
+      "at": 0.55,
+      "t": "Wait, how is that a problem?",
+      "x": 1320,
+      "y": 330,
+      "w": 440
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Stick around to the end, because the most famous fact about lottery winners turns out to be made up.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "MADE UP?",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level one. The ticket.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burst",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 1,
+      "t": "THE TICKET"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It starts at the gas station. Two bucks for a Powerball ticket.",
+   "pause": 0.12,
+   "toon": {
+    "set": "gasstation",
+    "cast": [
+     {
+      "who": "buck",
+      "x": [
+       300,
+       820
+      ],
+      "act": "walk",
+      "then": "hold",
+      "item": "ticket"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.4,
+      "x": 1300,
+      "y": 360,
+      "t": "POWERBALL  $2"
+     }
+    ],
+    "cam": [
+     880,
+     600,
+     1.05,
+     860,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The odds of hitting the jackpot are one in about two hundred ninety two million.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 292201338,
+      "pre": "1 in ",
+      "label": "the Powerball jackpot odds"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "You're more likely to be struck by lightning this year than to win it. Way more likely.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.55,
+      "t": "WAY MORE LIKELY",
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     900,
+     600,
+     1.1,
+     880,
+     600,
+     1.3
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But somebody does win. In November of twenty twenty two, one ticket in California hit a jackpot of two point oh four billion dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "NOV 2022",
+      "t": "7",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "k": "words",
+      "at": 0.35,
+      "t": "$2.04 BILLION",
+      "y": 560,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So Buck buys a ticket every week. Because what if?",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "hold",
+      "item": "ticket",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.4,
+      "t": "What if?",
+      "x": 1150,
+      "y": 300
+     }
+    ],
+    "cam": [
+     900,
+     600,
+     1.15,
+     880,
+     600,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Here's the thing about a two dollar habit. Two bucks a week is a hundred and four dollars a year.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 430,
+      "act": "hold",
+      "item": "ticket"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0.2,
+      "to": 104,
+      "label": "a year, at $2 a week",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Over twenty years that's about two thousand bucks, for a shot that's basically zero.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "BASICALLY ZERO",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But fine. Let's say the impossible happens, and Buck starts winning.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$2"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level two. The small win.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 2,
+      "t": "THE SMALL WIN"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now Buck wins. Not a jackpot. Something like a hundred thousand dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 430,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 100000,
+      "label": "Buck's win",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That's life changing money, right? Pay off the car, clear the cards, done.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "talk",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.25,
+      "x": 1380,
+      "y": 420,
+      "title": "THE PLAN",
+      "rows": [
+       "Pay off the car",
+       "Clear the cards",
+       "Done"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Economists looked at Florida lottery winners to see how that works out in real life.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "type"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 760,
+      "w": 520
+     },
+     {
+      "k": "doc",
+      "at": 0.35,
+      "x": 1380,
+      "y": 460,
+      "w": 520,
+      "title": "FLORIDA LOTTERY STUDY",
+      "rows": [
+       "Winners, 1993 to 2002",
+       "Bankruptcy records"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They compared people who won fifty to a hundred fifty thousand dollars with people who won less than ten thousand.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0,
+      "x": 960,
+      "y": 540,
+      "w": 900,
+      "s": 1.4,
+      "title": "TWO GROUPS OF WINNERS",
+      "rows": [
+       "Big: $50,000 to $150,000",
+       "Small: under $10,000"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Three to five years later, both groups were going bankrupt at about the same rate.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "ABOUT THE SAME RATE",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Read that again. Winning a hundred thousand dollars didn't make people much safer than winning a few thousand.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.35,
+      "t": "READ THAT AGAIN",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The bigger win mostly pushed the bankruptcy back a few years. It didn't stop it.",
+   "pause": 0.3,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.45,
+      "t": "DELAYED",
+      "x": 1330,
+      "y": 480,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Why? Part of it is that a win you didn't plan for usually gets spent like it's never going to end.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.4,
+      "t": "It'll last forever.",
+      "x": 1250,
+      "y": 300
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And part of it is that the problems that were there before the money are still there after.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "SAME PROBLEMS",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now let's go bigger. A lot bigger.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$150,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level three. Two jackpots.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 3,
+      "t": "TWO JACKPOTS"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In nineteen eighty five, a woman in New Jersey named Evelyn Adams won the state lottery. Almost four million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 430,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "1985",
+      "t": "NJ",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "k": "count",
+      "at": 0.2,
+      "to": 3900000,
+      "label": "first jackpot",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then, the very next year, she won it again.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.35,
+      "t": "AGAIN.",
+      "y": 190,
+      "size": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.35
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "People who did the math said the odds of that were about one in seventeen trillion.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "1 IN 17 TRILLION",
+      "y": 540,
+      "size": 180,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two jackpots. About five point four million dollars in all.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 5400000,
+      "label": "two New Jersey jackpots, 1985 and 1986"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "She later said people kept asking her for money, and that she had a hard time saying no.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 700,
+      "act": "phone",
+      "face": "worried"
+     },
+     {
+      "who": "man",
+      "x": 1250,
+      "act": "give",
+      "flip": true
+     },
+     {
+      "who": "son2",
+      "x": 1550,
+      "act": "wave",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.4,
+      "t": "Can you help me out?",
+      "x": 1300,
+      "y": 280,
+      "w": 420
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And a lot of it went across the slot machine floor in Atlantic City.",
+   "pause": 0.12,
+   "toon": {
+    "set": "hotel",
+    "cast": [
+     {
+      "who": "her",
+      "x": 760,
+      "act": "hold",
+      "item": "cash"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0.2,
+      "path": [
+       800,
+       600,
+       1500,
+       420
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "By the late nineteen nineties the money was gone, and she was living in a trailer.",
+   "pause": 0.3,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "her",
+      "x": 900,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "THE MONEY WAS GONE",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Think about that. She won it twice. Lightning hit the same person two times, and it still didn't stick.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "TWICE.",
+      "y": 190,
+      "size": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So it's not about how much you win. Watch what happens with even more.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$5,400,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level four. The teenager.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 4,
+      "t": "THE TEENAGER"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In November of two thousand two, a nineteen year old in England named Michael Carroll won the National Lottery.",
+   "pause": 0.12,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son",
+      "x": 820,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "NOV 2002",
+      "t": "UK",
+      "x": 330,
+      "y": 330
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     940,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He'd been working as a garbage man. His prize was nine point seven million pounds. About fifteen million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "son",
+      "x": 430,
+      "act": "hold",
+      "item": "trash"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0.15,
+      "to": 9700000,
+      "label": "pounds, about $15 million then",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "British papers called him the Lotto Lout. Parties, cars, houses, trouble with the police, and a lot of it on the front page.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "son",
+      "x": 960,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.1,
+      "x": 500,
+      "y": 360,
+      "t": "PARTIES"
+     },
+     {
+      "k": "tag",
+      "at": 0.35,
+      "x": 960,
+      "y": 300,
+      "t": "CARS"
+     },
+     {
+      "k": "tag",
+      "at": 0.6,
+      "x": 1420,
+      "y": 360,
+      "t": "HOUSES"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "About eight years later, it was all gone. He was signing on for unemployment benefits.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "son",
+      "x": 820,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.4,
+      "t": "BROKE",
+      "x": 1330,
+      "y": 480,
+      "size": 160
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Think about that. Fifteen million dollars, and in less than ten years he was back to asking the government for help.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "LESS THAN 10 YEARS",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He went back to work. He's since told reporters he's happier working than he was with the money.",
+   "pause": 0.3,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son",
+      "x": 820,
+      "act": "hold",
+      "item": "box",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.45,
+      "t": "I'm happier now.",
+      "x": 1220,
+      "y": 300
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He was nineteen. Nobody hands a nineteen year old fifteen million dollars and a rule book.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "NO RULE BOOK",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But the next level shows money can bring trouble you never saw coming, from people you trust.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 4",
+     "£9,700,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level five. The brother.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 5,
+      "t": "THE BROTHER"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In nineteen eighty eight, a man in Pennsylvania named William Post won sixteen point two million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 430,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "1988",
+      "t": "PA",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "k": "count",
+      "at": 0.2,
+      "to": 16200000,
+      "label": "Pennsylvania lottery",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It wasn't paid all at once. It came as yearly checks, close to half a million dollars a year.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 760,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.25,
+      "x": 1380,
+      "y": 460,
+      "w": 520,
+      "title": "YEARLY PAYMENTS",
+      "rows": [
+       "Year 1",
+       "Year 2",
+       "Year 3",
+       "...for 26 years"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A former girlfriend sued, saying she was owed part of the ticket. She won a share.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 600,
+      "act": "shock"
+     },
+     {
+      "who": "her",
+      "x": 1300,
+      "act": "point",
+      "flip": true,
+      "face": "angry"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.5,
+      "t": "SUED",
+      "x": 960,
+      "y": 300,
+      "size": 140
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And his own brother was later convicted of hiring a hit man to kill him, hoping to inherit the money.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 1300,
+      "act": "think",
+      "face": "smug",
+      "flip": true
+     },
+     {
+      "who": "farmer",
+      "x": 600,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "HIS OWN BROTHER",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.25
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He bought a mansion and a plane. He put money into businesses for his family, and they didn't make it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "hotel",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 760,
+      "act": "hold",
+      "item": "cash",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.2,
+      "x": 1300,
+      "y": 360,
+      "t": "MANSION"
+     },
+     {
+      "k": "tag",
+      "at": 0.5,
+      "x": 1300,
+      "y": 520,
+      "t": "PLANE"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The hit man never pulled it off. But the money kept slipping away. Businesses, family loans, spending.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 820,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0.1,
+      "path": [
+       860,
+       600,
+       1500,
+       420
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Everybody he knew seemed to have an idea for his money. And the checks kept coming, so the spending kept coming too.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 700,
+      "act": "phone",
+      "face": "worried"
+     },
+     {
+      "who": "man",
+      "x": 1300,
+      "act": "talk",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "I've got a great idea.",
+      "x": 1300,
+      "y": 280,
+      "w": 420
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Within about a year, he was a million dollars in debt.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 1000000,
+      "label": "in debt, about a year after winning"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He told reporters he was much happier broke. He died in two thousand six, living on disability checks.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 820,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.4,
+      "t": "I was happier broke.",
+      "x": 1220,
+      "y": 300,
+      "w": 420
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Sixteen million dollars, and the people closest to him were the ones he had to worry about.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "THE PEOPLE CLOSEST",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Which brings us to the biggest one. The guy who was already rich.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$16,200,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level six. The record.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 6,
+      "t": "THE RECORD"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Christmas Day, two thousand two. A West Virginia businessman named Jack Whittaker won the biggest single lottery jackpot America had ever seen.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "DEC 2002",
+      "t": "25",
+      "x": 330,
+      "y": 330
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     940,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Quick thing most people don't know about jackpots. The big number on the sign isn't the cash you get.",
+   "pause": 0.12,
+   "toon": {
+    "set": "gasstation",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "sign",
+      "at": 0,
+      "x": 1330,
+      "y": 760,
+      "t": "JACKPOT|$315,000,000"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That number is paid out over about thirty years. If you want it all now, you take the lump sum, and it's a lot smaller.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.25,
+      "x": 1380,
+      "y": 460,
+      "w": 560,
+      "title": "TWO WAYS TO GET PAID",
+      "rows": [
+       "Yearly checks: the big number",
+       "Lump sum: much less, right now"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then come taxes. In the US, the lottery holds back twenty four percent for federal tax right away, and big winners usually owe more on top of that.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "24% HELD BACK",
+      "y": 430,
+      "size": 170,
+      "col": "#FFD84D"
+     },
+     {
+      "k": "words",
+      "at": 0.6,
+      "t": "THEN MORE",
+      "y": 700,
+      "size": 130
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So a three hundred million dollar headline turns into a lot less real money. Still a crazy amount. But a lot less.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "STILL CRAZY. BUT LESS.",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Three hundred and fifteen million dollars. He took the lump sum. About a hundred and thirteen million after taxes.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 113000000,
+      "label": "after taxes, lump sum"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And he wasn't broke to begin with. He already ran a successful company.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "talk",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 760,
+      "w": 520
+     },
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "ALREADY RICH",
+      "y": 940
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He said he wanted to use the money to do good, and for a while that's exactly what he did.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "talk",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He gave a lot away. Churches, a foundation, homes for people who needed them.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "give",
+      "face": "happy"
+     },
+     {
+      "who": "man",
+      "x": 1300,
+      "act": "cheer",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "at": 0.2,
+      "path": [
+       820,
+       560,
+       1250,
+       560
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But he also carried cash. A lot of it. In two thousand three, someone broke into his car and took five hundred forty five thousand dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 430,
+      "act": "hold",
+      "item": "bag",
+      "face": "smug",
+      "flip": true
+     },
+     {
+      "who": "ceo",
+      "x": 730,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0.15,
+      "to": 545000,
+      "label": "taken from his car, 2003",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then came the lawsuits, the arrests, and family losses that no amount of money could fix.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 820,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.45,
+      "t": "LAWSUITS",
+      "x": 1330,
+      "y": 460,
+      "size": 130
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Years later he told reporters he wished he'd torn the ticket up.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "I wish I'd torn it up.",
+      "x": 1300,
+      "y": 280,
+      "w": 440
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.3
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He had a business, a family and a plan. And the jackpot still pulled everything apart.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "IT STILL FELL APART",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$315,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So let's add it up. Level one, a two dollar ticket with odds of one in two hundred ninety two million.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 560,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.1,
+      "x": 1300,
+      "y": 420,
+      "title": "THE LADDER",
+      "rows": [
+       "1. The ticket: $2"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level two, a hundred thousand dollar win that mostly bought a few extra years before bankruptcy.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 560,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0,
+      "x": 1300,
+      "y": 420,
+      "title": "THE LADDER",
+      "rows": [
+       "1. The ticket: $2",
+       "2. The small win: $150,000"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Levels three and four, two jackpots for one woman, and fifteen million for a nineteen year old. Both gone.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 560,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0,
+      "x": 1300,
+      "y": 420,
+      "title": "THE LADDER",
+      "rows": [
+       "1. The ticket: $2",
+       "2. The small win: $150,000",
+       "3. Two jackpots: $5.4M",
+       "4. The teenager: £9.7M"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Levels five and six, sixteen million that brought lawsuits and a hit man, and three hundred fifteen million that brought a lifetime of regret.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 560,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0,
+      "x": 1300,
+      "y": 420,
+      "title": "THE LADDER",
+      "rows": [
+       "3. Two jackpots: $5.4M",
+       "4. The teenager: £9.7M",
+       "5. The brother: $16.2M",
+       "6. The record: $315M"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Every level gets bigger. And the problems get bigger right along with the money.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "BIGGER MONEY, BIGGER PROBLEMS",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So here's the twist. You've probably heard that seventy percent of lottery winners go broke.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "\"70% GO BROKE\"",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   },
+   "chapter": "The 70% myth"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That number gets pinned on a group called the National Endowment for Financial Education.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.25,
+      "x": 1380,
+      "y": 460,
+      "w": 520,
+      "title": "70% GO BROKE?",
+      "rows": [
+       "Source: ???"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In twenty eighteen that group said plainly, it never did that research.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.35,
+      "t": "NOT REAL",
+      "x": 960,
+      "y": 520,
+      "size": 190
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A big study of lottery winners in Sweden found that years later, they were still more satisfied with their lives than people who didn't win.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "STILL HAPPIER",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So most winners probably don't blow it all. The stories you just heard are the ones that went wrong.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "THE ONES THAT WENT WRONG",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But look at what they have in common. The money showed up fast, everybody found out, and there was no plan for the day after.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.2,
+      "x": 1380,
+      "y": 420,
+      "title": "WHAT THEY SHARED",
+      "rows": [
+       "Money came fast",
+       "Everybody knew",
+       "No plan"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A windfall doesn't change what a person does with money. It just makes it bigger.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "IT JUST MAKES IT BIGGER",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Which level surprised you the most? Tell me in the comments. I read them.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "WHICH LEVEL?",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Buck's going to keep his two dollars this week. If you want another one, the airport that never existed is right here.",
+   "pause": 1.2,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "WATCH NEXT",
+      "y": 180
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ]
+   }
+  }
+ ]
+}

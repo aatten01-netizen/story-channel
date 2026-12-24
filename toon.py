@@ -14,6 +14,7 @@ python3 toon.py scripts/x.json 12 out.png   -> still of scene 12 (add a number 0
 """
 import json
 import math
+import os
 import sys
 import cairocffi as cairo
 
@@ -551,6 +552,7 @@ def _signstore(label, col):
 SETS["videostore"] = _signstore("VIDEO RENTALS", "#2F3A8F")
 SETS["filmshop"] = _signstore("FILM + PHOTO", "#C7302A")
 SETS["grocery"] = _signstore("GROCERY", "#1F8A4C")
+SETS["gasstation"] = _signstore("GAS + LOTTO", "#C7302A")
 SETS["burstred"] = lambda c, t, n, far: burst(c, t, n, far, "#D9483B", "#E25C4F")
 SETS["burstblue"] = lambda c, t, n, far: burst(c, t, n, far, "#2F6DB5", "#3F7FC8")
 SETS["burstdark"] = lambda c, t, n, far: burst(c, t, n, far, "#1D2135", "#262C47")
@@ -564,6 +566,32 @@ CAST = {"buck": dict(beanie="#2FAE7B"), "crook": dict(fedora=True, brow=True), "
         "cop": dict(cap="#2F4F8A"), "count": dict(top=True, tie="#7C5CBF", mus=True), "wolf": dict(grey=True, tie="#1F4E79"),
         "son": dict(tie="#2FAE7B"), "son2": dict(tie="#F4B942"), "man": dict(), "gov": dict(fedora=True, tie="#2FAE7B"),
         "farmer": dict(straw=True), "buyer": dict(tie="#8A5A3C", mus=True)}
+
+# ANIMATION UPGRADE (Dec 23): filled cartoon bodies. LOOK[0] = "stick" brings back the old look.
+LOOK = [os.environ.get("TOON_LOOK", "cartoon")]
+SKIN = ["#F2C9A0", "#D9A273", "#B97A4E", "#8D5A3B", "#5E3A26", "#F5D5B8"]
+# who -> shirt, pants, skin index, hair colour, hair style (short, side, long, bun, bald, curly)
+WEAR = {"buck": ("#2FAE7B", "#34495E", 0, "#6B4423", "short"), "crook": ("#3A3F4B", "#22252C", 1, "#1E1A17", "short"),
+        "her": ("#E0567A", "#3B4A6B", 5, "#B5532E", "long"), "girl": ("#F4B942", "#4C6EA8", 3, "#2A1D16", "curly"),
+        "boss": ("#FFFFFF", "#2E3440", 0, "#8E8E8E", "bald"), "ceo": ("#DDE6F2", "#1F2A44", 2, "#2A1D16", "side"),
+        "cop": ("#2F4F8A", "#1B2D52", 3, "#1E1A17", "short"), "count": ("#22232B", "#22232B", 5, "#3A2A1E", "side"),
+        "wolf": ("#F2F2F2", "#1F2A44", 0, "#C9CED4", "side"), "son": ("#9AD1B6", "#2E3440", 1, "#4A3020", "short"),
+        "son2": ("#F7D488", "#3B3F4A", 1, "#2A1D16", "curly"), "man": ("#E9833A", "#3F5873", 2, "#2A1D16", "short"),
+        "gov": ("#5E6B7D", "#2F3845", 4, "#1E1A17", "short"), "farmer": ("#C8452F", "#3D5A80", 0, "#8A6A3C", "short"),
+        "buyer": ("#8FA3B8", "#3A3328", 1, "#5A4636", "side")}
+JACKET = {"boss": "#2E3440", "ceo": "#1F2A44", "wolf": "#1F2A44", "gov": "#2F3845", "count": "#22232B", "crook": "#2B2F3A"}
+
+
+def shade(h, k):
+    r, g, b = rgb(h)
+    return "#%02X%02X%02X" % tuple(int(max(0, min(1, v * k)) * 255) for v in (r, g, b))
+
+
+def fat(c, pts, w, col, edge=5):
+    """A thick limb or sleeve: ink outline, then colour."""
+    line(c, pts, w + edge * 2, INK)
+    line(c, pts, w, col)
+
 
 # act -> (left hand, right hand) as (dx, dy) from the shoulder in head radii; y down
 POSE = {"idle": ((-1.3, 2.9), (1.3, 2.9)), "talk": ((-1.5, 2.3), (2.0, .9)), "phone": ((-1.2, 2.8), (1.05, -.9)),
@@ -660,6 +688,59 @@ def person(c, a, t, p, dur):
     sh = (neck[0], neck[1] + u * .45)
     halo = a.get("_night")
 
+    cart = LOOK[0] == "cartoon"
+    wear = WEAR.get(a.get("who", "buck"), WEAR["man"])
+    skin = SKIN[wear[2]]
+    jacket = JACKET.get(a.get("who", "buck"))
+
+    def limbs_cartoon(mono=None):
+        lg, hs = [], []
+        for i, sg in enumerate((-1, 1)):
+            if moving:
+                ph = t * (15 if a.get("act") == "run" else 9.5) + i * math.pi
+                fx, fy = math.sin(ph) * u * 1.5, -max(0, math.cos(ph)) * u * .8
+            elif seat:
+                fx, fy = u * (1.5 + .5 * i), 0
+            else:
+                fx, fy = sg * u * .55, 0
+            hp = (hip[0] + sg * u * .35, hip[1])
+            kn, ft = ik(hp[0], hp[1], fx, fy, u * 2.0, u * 2.0, -1 if moving or seat else -sg)
+            lg.append((hp, kn, ft))
+        arms = []
+        for (dx, dy), bend, sg in ((lh, 1, -1), (rh, -1, 1)):
+            if dy < 0:
+                bend = -bend if abs(dx) < 1.3 else bend
+            s0 = (sh[0] + sg * u * .62, sh[1] + u * .15)
+            el, hd = ik(s0[0], s0[1], sh[0] + dx * u, sh[1] + dy * u, u * 1.5, u * 1.5, bend)
+            arms.append((s0, el, hd))
+            hs.append(hd)
+        e = 0 if mono else 5
+        pc, sc_, sk = (mono,) * 3 if mono else (wear[1], jacket or wear[0], skin)
+        ex = 9 if mono else 0
+        for hp, kn, ft in lg:                                        # legs + shoes
+            fat(c, [hp, kn, ft], u * .62 + ex, pc, e)
+            c.save()
+            c.translate(ft[0] + u * .25, ft[1] - u * .12)
+            c.scale(1, .55)
+            circ(c, 0, 0, u * .48 + ex / 2, mono or "#2A2A30", 0 if mono else 4)
+            c.restore()
+        # torso: shoulders wider than hips, a little shading on the far side
+        top, bot = sh[1] - u * .05, hip[1] + u * .15
+        tw, bw = u * .95 + ex / 2, u * .72 + ex / 2
+        pts = [(sh[0] - tw, top + u * .25), (sh[0] - tw * .75, top - u * .05), (sh[0] + tw * .75, top - u * .05),
+               (sh[0] + tw, top + u * .25), (hip[0] + bw, bot), (hip[0] - bw, bot)]
+        poly(c, pts, mono or sc_, e)
+        if not mono:
+            poly(c, [(sh[0] + tw * .35, top), (sh[0] + tw * .75, top - u * .03), (sh[0] + tw, top + u * .25),
+                     (hip[0] + bw, bot), (hip[0] + bw * .45, bot)], shade(sc_, .86))
+            if jacket:                                               # shirt and lapels showing under the jacket
+                poly(c, [(sh[0] - u * .32, top), (sh[0] + u * .32, top), (sh[0], top + u * 1.35)], wear[0], 3)
+            rect(c, hip[0] - bw, bot - u * .26, bw * 2, u * .26, shade(wear[1], .8), line=4)   # belt
+        for s0, el, hd in arms:                                     # sleeves + hands
+            fat(c, [s0, el, hd], u * .5 + ex, mono or sc_, e)
+            circ(c, hd[0], hd[1], u * .3 + ex / 2, mono or sk, 0 if mono else 4)
+        return hs
+
     def limbs(w, col):
         for i, sg in enumerate((-1, 1)):                             # legs
             if moving:
@@ -682,12 +763,21 @@ def person(c, a, t, p, dur):
         return hs
 
     if halo:
-        limbs(lw + 9, "#E9EDF7")
-        circ(c, head[0], head[1], u + lw / 2 + 4.5, "#E9EDF7")
-    hcol = look.get("hair")
+        if cart:
+            limbs_cartoon("#E9EDF7")
+            circ(c, head[0], head[1], u * 1.05 + 9, "#E9EDF7")
+        else:
+            limbs(lw + 9, "#E9EDF7")
+            circ(c, head[0], head[1], u + lw / 2 + 4.5, "#E9EDF7")
+    hcol = look.get("hair") if not cart else (wear[3] if wear[4] in ("long", "curly") else None)
     if hcol:
-        rect(c, head[0] - u * 1.22, head[1] - u * .7, u * 2.1, u * 2.3, hcol, r=u * .7, line=5)
-    hands = limbs(lw, INK)
+        if cart and wear[4] == "curly":
+            for k in range(7):
+                an = math.pi * (.95 + k * .19)
+                circ(c, head[0] + math.cos(an) * u * 1.0, head[1] + math.sin(an) * u * .95 + u * .1, u * .42, hcol, 4)
+        else:
+            rect(c, head[0] - u * 1.22, head[1] - u * .7, u * 2.1, u * 2.3, hcol, r=u * .7, line=5)
+    hands = limbs_cartoon() if cart else limbs(lw, INK)
     if look.get("tie"):
         poly(c, [(sh[0] - u * .16, sh[1] - u * .1), (sh[0] + u * .16, sh[1] - u * .1), (sh[0] + u * .24, sh[1] + u * 1.3),
                  (sh[0], sh[1] + u * 1.6), (sh[0] - u * .24, sh[1] + u * 1.3)], look["tie"], 4)
@@ -695,9 +785,52 @@ def person(c, a, t, p, dur):
         for hd in hands:
             circ(c, hd[0], hd[1], u * .22, "#C3CCD4", 5)
         line(c, hands, 6, "#8A949E")
-    circ(c, head[0], head[1], u, "#FFFFFF", lw * .75)
     hx, hy = head
-    if hcol:
+    if cart:
+        circ(c, hx, hy + u * .85, u * .28, skin, 4)                   # neck
+        circ(c, hx - u * .2, hy + u * .05, u * .26, skin, 4)          # ear (far side is hidden)
+        c.new_path()
+        c.save()
+        c.translate(hx, hy)
+        c.scale(1.0, 1.06)
+        c.arc(0, 0, u * 1.02, 0, TAU)
+        c.restore()
+        c.set_source_rgb(*rgb(skin))
+        c.fill_preserve()
+        c.set_source_rgb(*rgb(INK))
+        c.set_line_width(5)
+        c.stroke()
+        c.save()                                                     # soft cheek shading on the back of the head
+        c.new_path()
+        c.arc(hx, hy, u * 1.0, math.pi * .55, math.pi * 1.25)
+        c.close_path()
+        r_, g_, b_ = rgb(shade(skin, .88))
+        c.set_source_rgba(r_, g_, b_, .7)
+        c.fill()
+        c.restore()
+        circ(c, hx - u * .66, hy + u * .2, u * .2, skin, 4)
+        line(c, [(hx - u * .69, hy + u * .13), (hx - u * .62, hy + u * .26)], 3, shade(skin, .7))
+        circ(c, hx + u * .52, hy + u * .3, u * .16, "#E88A80", 0, .45)  # blush
+        st, hc = wear[4], wear[3]
+        if st != "bald" and not any(look.get(k) for k in ("beanie", "fedora", "top", "straw", "cap")) or st in ("long", "curly"):
+            c.new_path()
+            c.arc(hx, hy, u * 1.06, math.pi * (1.0 if st != "side" else .92), math.pi * 2.02)
+            if st == "side":
+                c.curve_to(hx + u * .6, hy - u * .5, hx - u * .1, hy - u * .8, hx - u * 1.0, hy - u * .1)
+            else:
+                c.curve_to(hx + u * .5, hy - u * .68, hx - u * .4, hy - u * .62, hx - u * 1.06, hy + u * .1)
+            c.close_path()
+            c.set_source_rgb(*rgb(hc))
+            c.fill_preserve()
+            c.set_source_rgb(*rgb(INK))
+            c.set_line_width(4)
+            c.stroke()
+        elif st == "bald":
+            for sg in (-1, 1):
+                circ(c, hx + sg * u * .9, hy - u * .1, u * .26, hc, 3)
+    else:
+        circ(c, head[0], head[1], u, "#FFFFFF", lw * .75)
+    if hcol and not cart:
         c.new_path()
         c.arc(hx, hy, u * 1.03, math.pi * 1.0, math.pi * 1.93)
         c.curve_to(hx + u * .4, hy - u * .55, hx - u * .3, hy - u * .55, hx - u * 1.03, hy)
@@ -715,7 +848,7 @@ def person(c, a, t, p, dur):
     # face (looks the way the person faces)
     ox = u * .16
     blink = (t + x * .01) % 3.3 < .1
-    ey = hy - u * .08
+    ey = hy - u * .08 + (u * .1 if LOOK[0] == "cartoon" else 0)
     for sg in (-1, 1):
         ex = hx + ox + sg * u * .34
         if blink or face == "closed":
@@ -723,8 +856,15 @@ def person(c, a, t, p, dur):
         elif face == "shock":
             circ(c, ex, ey, u * .23, "#FFFFFF", 4)
             circ(c, ex, ey, u * .09, INK)
+        elif cart:
+            circ(c, ex, ey, u * .2, "#FFFFFF", 3)
+            circ(c, ex + u * .05, ey, u * .11, INK)
+            circ(c, ex + u * .08, ey - u * .04, u * .035, "#FFFFFF")
         else:
             circ(c, ex, ey, u * .13, INK)
+        if cart and face not in ("worried", "sad", "smug", "angry") and not look.get("brow"):
+            lift = u * (.12 if face in ("shock", "happy") else 0)
+            line(c, [(ex - u * .16, ey - u * .33 - lift), (ex + u * .16, ey - u * .36 - lift)], u * .1, INK)
         if face in ("worried", "sad"):
             line(c, [(ex - sg * u * .2, ey - u * .42), (ex + sg * u * .18, ey - u * .28)], u * .09)
         elif face in ("smug", "angry") or look.get("brow"):
@@ -735,13 +875,20 @@ def person(c, a, t, p, dur):
     c.set_source_rgb(*rgb(INK))
     c.new_path()
     if talking and face not in ("shock",):
-        o = abs(math.sin(t * 9.3) * math.sin(t * 3.7 + 1)) * u * .26 + u * .04
+        env = a.get("_env")
+        if env:
+            lv = env[min(len(env) - 1, int(t * 24))]
+            o = (u * .03 if lv < .08 else u * (.08 + .22 * min(1, lv)))
+        else:
+            o = abs(math.sin(t * 9.3) * math.sin(t * 3.7 + 1)) * u * .26 + u * .04
         c.save()
         c.translate(mx, my)
         c.scale(1, o / (u * .24))
         c.arc(0, 0, u * .24, 0, TAU)
         c.restore()
         c.fill()
+        if cart and o > u * .1:
+            circ(c, mx, my + o * .45, u * .11, "#D9605A")                # tongue
     elif face in ("happy", "smug"):
         c.arc(mx + (u * .1 if face == "smug" else 0), my - u * .22, u * .36, .12 * math.pi, .85 * math.pi)
         c.stroke()
@@ -1583,7 +1730,7 @@ def frame(sc, t, dur, size=(W, H)):
                 if f["k"] in BACK:
                     run(f, FX[f["k"]][0])
             for a in sc.get("cast", []):
-                person(c, dict(a, _night=name in DARK or (night and name in ("living", "bedroom", "office", "wallst"))), t, p, dur)
+                person(c, dict(a, _env=sc.get("_env"), _night=name in DARK or (night and name in ("living", "bedroom", "office", "wallst"))), t, p, dur)
             for f in fx:
                 if f["k"] not in BACK and FX[f["k"]][1]:
                     run(f, FX[f["k"]][0])
