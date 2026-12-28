@@ -1,0 +1,563 @@
+{
+ "meta": {
+  "title": "An Iced Tea Company Added 'Blockchain' to Its Name",
+  "post": "2026-12-31",
+  "description": "In December 2017 Long Island Iced Tea Corp renamed itself Long Blockchain. It still mostly sold iced tea. Its stock jumped about 200% in one day. Then the questions started.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "long blockchain",
+   "long island iced tea",
+   "crypto bubble",
+   "stock market",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "CNBC, Long Island Iced Tea micro cap adds blockchain to name and stock soars (Dec 21, 2017) - https://www.cnbc.com/2017/12/21/long-island-iced-tea-micro-cap-adds-blockchain-to-name-and-stock-soars.html",
+  "Bloomberg, crypto craze sees Long Island Iced Tea rename as Long Blockchain - https://www.bloomberg.com/news/articles/2017-12-21/crypto-craze-sees-long-island-iced-tea-rename-as-long-blockchain",
+  "CBC, Long Island Iced Tea changing name to Long Blockchain, stock up 183% - https://www.cbc.ca/1.4460502",
+  "Wikipedia, Long Blockchain Corp. (Nasdaq delisting 2018, SEC charges 2021) - https://en.wikipedia.org/wiki/Long_Blockchain_Corp."
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "A company that sold iced tea added one word to its name. And its stock nearly tripled.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 1140,
+      "y": 560,
+      "size": 60,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "x3",
+      "at": 0.55,
+      "y": -400,
+      "size": 300,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "A company that sold iced tea added one word to its name. And its stock nearly tripled."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "December 2017. Bitcoin is going crazy. Everybody wants in.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "phone",
+      "size": 1.15,
+      "face": "happy"
+     },
+     {
+      "who": "girl",
+      "x": 1120,
+      "act": "cheer",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 960,
+      "y": 420,
+      "size": 60,
+      "at": 0.2
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "December 2017. Bitcoin is going crazy. Everybody wants in."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Meanwhile, Long Island Iced Tea is losing money.",
+   "pause": 0.06,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 1140,
+      "y": 760,
+      "size": 55,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So they make a change.",
+   "pause": 0.15,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "think",
+      "size": 1.3
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "New name. Long Blockchain.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "point",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "LONG|BLOCKCHAIN",
+      "at": 0.25,
+      "y": -400,
+      "size": 180,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Same company. Still mostly selling iced tea.",
+   "pause": 0.06,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "cola"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 760,
+      "y": 760,
+      "size": 50,
+      "at": 0
+     },
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 1180,
+      "y": 760,
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The next morning the stock jumps about two hundred percent.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "up",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0.1
+     },
+     {
+      "k": "count",
+      "to": 200,
+      "pre": "+",
+      "suf": "%",
+      "at": 0.5,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The next morning the stock jumps about 200%."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In one day. Off one word.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 960,
+      "y": 620,
+      "size": 120,
+      "at": 0
+     },
+     {
+      "k": "stamp",
+      "t": "ONE WORD",
+      "x": 960,
+      "y": -380,
+      "at": 0.3,
+      "size": 180
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Their plan? Buy a thousand bitcoin mining machines.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1240,
+      "y": 700,
+      "size": 60,
+      "at": 0
+     },
+     {
+      "k": "count",
+      "to": 1000,
+      "pre": "",
+      "suf": " MACHINES",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Their plan? Buy 1,000 bitcoin mining machines."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That deal never happened.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NEVER HAPPENED",
+      "x": 960,
+      "y": -380,
+      "at": 0.35,
+      "size": 140
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2018, the Nasdaq kicked the stock off its exchange.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "crash",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "In 2018, the Nasdaq kicked the stock off its exchange."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And in 2021, the SEC charged three people tied to it with insider trading.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "INSIDER|TRADING",
+      "at": 0.45,
+      "y": -400,
+      "size": 170,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "And in 2021, the SEC charged 3 people tied to it with insider trading."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "People who bought the hype were left holding a tea company.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "cola",
+      "face": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All because of one word. Blockchain.",
+   "pause": 0.0,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 1140,
+      "y": 560,
+      "size": 55,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

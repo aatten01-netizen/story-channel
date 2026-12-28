@@ -1,0 +1,586 @@
+{
+ "meta": {
+  "title": "Ford Spent Years on a Car Nobody Wanted",
+  "post": "2027-01-01",
+  "description": "Ford launched the Edsel in 1957 with one of the biggest ad pushes ever. Buyers stayed away. The car was dead by November 1959, and Ford lost about $250 million.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "ford edsel",
+   "edsel",
+   "biggest car flops",
+   "business fails",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "TIME, Autos: the $250 million flop (1959) - https://time.com/archive/6888827/autos-the-250-million-flop",
+  "Wikipedia, Edsel (launch September 1957, ended November 1959, about $250 million lost) - https://en.wikipedia.org/wiki/Edsel",
+  "TIME, the story of the Edsel - https://time.com/3586398/ford-edsel-history/"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ford once lost two hundred and fifty million dollars on one car.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "shock",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 1060,
+      "y": 830,
+      "size": 56,
+      "at": 0
+     },
+     {
+      "k": "count",
+      "to": 250,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Ford once lost $250 million on one car."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's the 1950s. Ford wants a new car for the middle class.",
+   "pause": 0.06,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "1950s",
+      "at": 0.1,
+      "y": -400,
+      "size": 230,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "It's the 1950s. Ford wants a new car for the middle class."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They spend years on it. Research. Surveys. Secret designs.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 820,
+      "act": "type",
+      "size": 1.15
+     },
+     {
+      "who": "ceo",
+      "x": 1120,
+      "act": "think",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 820,
+      "w": 300,
+      "screen": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They name it after Henry Ford's son. Edsel.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "point",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "EDSEL",
+      "at": 0.35,
+      "y": -400,
+      "size": 230,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The ads promise something totally new.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 960,
+      "y": 700,
+      "size": 90,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "E-DAY!",
+      "at": 0.3,
+      "y": -400,
+      "size": 220,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "September 1957. The big day. Showrooms open.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 800,
+      "act": "wave",
+      "size": 1.15,
+      "face": "happy"
+     },
+     {
+      "who": "girl",
+      "x": 1140,
+      "act": "cheer",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 960,
+      "y": 840,
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "September 1957. The big day. Showrooms open."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "People look at it. And they don't love it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 1060,
+      "y": 830,
+      "size": 56,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That big grille in the front? People make fun of it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 900,
+      "y": 760,
+      "size": 110,
+      "at": 0
+     }
+    ],
+    "cam": [
+     1050,
+     640,
+     1.15,
+     1120,
+     660,
+     1.4
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's pricey. And a recession just hit.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "RECESSION",
+      "at": 0.4,
+      "y": -400,
+      "size": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some cars even show up with problems.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 1060,
+      "y": 830,
+      "size": 56,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Sales come in way short.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "crash",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "By November 1959, Ford pulls the plug.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "CANCELED",
+      "x": 960,
+      "y": -380,
+      "at": 0.4,
+      "size": 190
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "By November 1959, Ford pulls the plug."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The loss? About two hundred and fifty million dollars. In 1950s money.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     },
+     {
+      "k": "count",
+      "to": 250,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The loss? About $250 million. In 1950s money."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Today, Edsel is the word people use for a big flop.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 1060,
+      "y": 830,
+      "size": 56,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Years of work. Two hundred and fifty million dollars. On a car nobody wanted.",
+   "pause": 0.0,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "car",
+      "x": 1060,
+      "y": 840,
+      "size": 56,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Years of work. $250 million. On a car nobody wanted."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

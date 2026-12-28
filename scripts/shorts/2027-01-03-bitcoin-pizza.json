@@ -1,0 +1,577 @@
+{
+ "meta": {
+  "title": "He Paid 10,000 Bitcoin for Two Pizzas",
+  "post": "2027-01-03",
+  "description": "On May 22, 2010, a programmer paid 10,000 bitcoin for two pizzas. It was the first time anyone bought a real thing with bitcoin. At bitcoin's highs in 2025, those coins were worth more than a billion dollars.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "bitcoin pizza",
+   "bitcoin pizza day",
+   "laszlo hanyecz",
+   "crypto",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Fortune, the Bitcoin Pizza Day story (10,000 BTC for two Papa John's pizzas) - https://fortune.com/article/pizza-bitcoin-day-story-laszlo-hanyecz-papa-johns-pizzas-value/",
+  "Guinness World Records, first commercial bitcoin transaction (May 22, 2010) - https://guinnessworldrecords.com/world-records/696240-first-commercial-bitcoin-transaction",
+  "Bitcoin Wiki, the pizza transaction - https://en.bitcoin.it/wiki/Pizza"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "A man once paid ten thousand bitcoin for two pizzas.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 860,
+      "act": "hold",
+      "size": 1.15,
+      "item": "pizza",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 1140,
+      "y": 520,
+      "size": 55,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "A man once paid 10,000 bitcoin for two pizzas."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's May 2010. Bitcoin is a weird new internet money. Almost nobody uses it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 990,
+      "w": 330,
+      "screen": "#9AD4F5"
+     },
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 1140,
+      "y": 420,
+      "size": 45,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   },
+   "cap": "It's May 2010. Bitcoin is a weird new internet money. Almost nobody uses it."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A programmer in Florida has a lot of it. He mined it himself.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 760,
+      "y": 420,
+      "size": 40,
+      "at": 0.2
+     },
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 1160,
+      "y": 420,
+      "size": 40,
+      "at": 0.4
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He posts online. Who will bring me two pizzas for ten thousand bitcoin?",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "2 PIZZAS =|10,000 BTC",
+      "at": 0.35,
+      "y": -400,
+      "size": 160,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   },
+   "cap": "He posts online. Who will bring me two pizzas for 10,000 bitcoin?"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Days go by. Then someone says yes.",
+   "pause": 0.15,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 960,
+      "act": "wave",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two pizzas from Papa John's show up at his door.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 820,
+      "act": "give",
+      "size": 1.15,
+      "item": "pizza"
+     },
+     {
+      "who": "man",
+      "x": 1120,
+      "act": "cheer",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "May 22nd. He sends the ten thousand bitcoin.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "give",
+      "size": 1.3,
+      "item": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 1140,
+      "y": 520,
+      "size": 50,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "May 22nd. He sends the 10,000 bitcoin."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "At the time, that's worth about forty one dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "pizza",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 41,
+      "pre": "$",
+      "suf": "",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "At the time, that's worth about $41."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's the first time anyone buys a real thing with bitcoin.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pizza",
+      "x": 960,
+      "y": 640,
+      "size": 120,
+      "at": 0
+     },
+     {
+      "k": "stamp",
+      "t": "FIRST EVER",
+      "x": 960,
+      "y": -380,
+      "at": 0.4,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then bitcoin takes off.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "up",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A few years later, those coins are worth millions.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "coin",
+      "x": 1140,
+      "y": 520,
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "By 2025, at the top, they're worth more than a billion dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 1,
+      "pre": "$",
+      "suf": " BILLION+",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "By 2025, at the top, they're worth more than $1 billion."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He says he doesn't regret it. Somebody had to go first.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bedroom",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "pizza",
+      "x": 1240,
+      "y": 760,
+      "size": 45,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now every May 22nd, people celebrate Bitcoin Pizza Day.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "cheer",
+      "size": 1.15
+     },
+     {
+      "who": "girl",
+      "x": 1120,
+      "act": "hold",
+      "size": 1.15,
+      "item": "pizza",
+      "flip": true,
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two pizzas. Ten thousand bitcoin. Probably the most expensive dinner ever.",
+   "pause": 0.0,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "pizza",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Two pizzas. 10,000 bitcoin. Probably the most expensive dinner ever."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

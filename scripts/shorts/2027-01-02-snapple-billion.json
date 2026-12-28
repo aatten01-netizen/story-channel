@@ -1,0 +1,591 @@
+{
+ "meta": {
+  "title": "They Paid $1.7 Billion for Snapple. Sold It for $300 Million.",
+  "post": "2027-01-02",
+  "description": "In 1994 Quaker Oats bought Snapple for $1.7 billion, hoping to repeat its Gatorade win. About three years later it sold Snapple for $300 million.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "snapple",
+   "quaker oats",
+   "worst acquisitions",
+   "business fails",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "Bloomberg Businessweek, what price the Snapple debacle? (1997) - https://www.bloomberg.com/news/articles/1997-04-13/what-price-the-snapple-debacle",
+  "The Moscow Times archive, Quaker sells Snapple for over $1 billion loss (1997) - https://www.themoscowtimes.com/archive/quaker-sells-snapple-for-over-1bln-loss",
+  "Wikipedia, Snapple ($1.7 billion in 1994, sold to Triarc for $300 million in 1997) - https://en.wikipedia.org/wiki/Snapple"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "They paid one point seven billion dollars for Snapple. Then sold it for three hundred million.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "shock",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 1140,
+      "y": 560,
+      "size": 60,
+      "at": 0
+     },
+     {
+      "k": "count",
+      "to": 1.7,
+      "pre": "$",
+      "suf": " BILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFFFFF",
+      "dec": 1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "They paid $1.7 billion for Snapple. Then sold it for $300 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's 1994. Quaker Oats owns Gatorade, and it's a giant hit.",
+   "pause": 0.06,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "1994",
+      "at": 0.1,
+      "y": -400,
+      "size": 230,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "It's 1994. Quaker Oats owns Gatorade, and it's a giant hit."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So they want another one. They pick Snapple.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "point",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 1140,
+      "y": 560,
+      "size": 60,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The price? One point seven billion dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "give",
+      "size": 1.3,
+      "item": "cash"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 1.7,
+      "pre": "$",
+      "suf": " BILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFD84D",
+      "dec": 1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The price? $1.7 billion."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some people on Wall Street say that's way too much.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "TOO MUCH",
+      "x": 960,
+      "y": -380,
+      "at": 0.45,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Here's the problem. Gatorade sold in big grocery stores.",
+   "pause": 0.06,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "cola",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Snapple sold through little delis and gas stations, run by its own distributors.",
+   "pause": 0.06,
+   "toon": {
+    "set": "gasstation",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.15,
+      "item": "box"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "juice",
+      "x": 1140,
+      "y": 760,
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Snapple sold through little delis and gas stations, run by its own distributors."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Quaker tries to run Snapple like Gatorade. The distributors push back.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 820,
+      "act": "talk",
+      "size": 1.15
+     },
+     {
+      "who": "man",
+      "x": 1120,
+      "act": "point",
+      "size": 1.15,
+      "flip": true,
+      "face": "angry"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "New ads flop. Sales slide.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "crash",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Business reporters said it was losing about one point six million dollars a day.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shock",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 1.6,
+      "pre": "$",
+      "suf": "M A DAY",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FFFFFF",
+      "dec": 1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Business reporters said it was losing about $1.6 million a day."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 1997, Quaker gives up.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "1997",
+      "at": 0.2,
+      "y": -400,
+      "size": 230,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "In 1997, Quaker gives up."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They sell Snapple for three hundred million dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 820,
+      "act": "sad",
+      "size": 1.15
+     },
+     {
+      "who": "boss",
+      "x": 1120,
+      "act": "hold",
+      "size": 1.15,
+      "item": "juice",
+      "flip": true,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 300,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "They sell Snapple for $300 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That's a loss of about one point four billion dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     },
+     {
+      "k": "count",
+      "to": 1.4,
+      "pre": "$",
+      "suf": " BILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C",
+      "dec": 1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "That's a loss of about $1.4 billion."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Quaker's boss left soon after.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "STEPPED DOWN",
+      "x": 960,
+      "y": -380,
+      "at": 0.45,
+      "size": 140
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One point seven billion in. Three hundred million out. For a bottle of tea.",
+   "pause": 0.0,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "juice",
+      "face": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "$1.7 billion in. $300 million out. For a bottle of tea."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

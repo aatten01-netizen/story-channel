@@ -1,0 +1,3412 @@
+{
+ "meta": {
+  "title": "Google and Facebook Paid $122 Million in Fake Bills",
+  "thumb_text": "$122 MILLION IN FAKE BILLS",
+  "no_product": true,
+  "description": "Between 2013 and 2015 a man from Lithuania set up a company with the same name as a real hardware supplier and sent Google and Facebook fake invoices. They paid about $122 million before it was caught.\n\nThis is the true story of the fake invoice scam, told with Buck, plus how the same trick hits small businesses and families.\n\nCHAPTERS\n@@CH@@\n\nSources are listed below. General information, not financial or legal advice. If you sent money to a scammer, call your bank right away and report it at ic3.gov.",
+  "tags": [
+   "fake invoice scam",
+   "google facebook scam",
+   "business email compromise",
+   "bec scam",
+   "quanta computer scam",
+   "wire fraud",
+   "scam stories",
+   "true story",
+   "money mistakes",
+   "invoice fraud"
+  ],
+  "thumb_toon": {
+   "set": "burstred",
+   "cam": [
+    960,
+    540,
+    1.0,
+    960,
+    540,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "crook",
+     "x": 560,
+     "act": "hold",
+     "item": "paper",
+     "face": "smug",
+     "size": 2.0,
+     "y": 1370
+    }
+   ],
+   "fx": [
+    {
+     "k": "prop",
+     "art": "invoice",
+     "x": 1420,
+     "y": 640,
+     "size": 230,
+     "at": 0
+    },
+    {
+     "k": "words",
+     "at": 0,
+     "t": "$122 MILLION",
+     "x": 960,
+     "y": 185,
+     "size": 260,
+     "rot": -0.03,
+     "col": "#FFD84D"
+    },
+    {
+     "k": "words",
+     "at": 0,
+     "t": "FAKE BILLS",
+     "x": 960,
+     "y": 930,
+     "size": 220,
+     "rot": -0.02
+    }
+   ]
+  }
+ },
+ "sources": [
+  "US DOJ (SDNY), Lithuanian man sentenced to 5 years in prison for theft of over $120 million in fraudulent business email compromise scheme (Dec 2019) - https://www.justice.gov/usao-sdny/pr/lithuanian-man-sentenced-5-years-prison-theft-over-120-million-fraudulent-business",
+  "NPR, man pleads guilty to scheme that fleeced Google and Facebook (March 2019) - https://www.npr.org/2019/03/25/706715377",
+  "Bloomberg, scammer gets five years for $120 million theft from Facebook and Google - https://www.bloomberg.com/news/articles/2019-12-19/facebook-google-scammer-gets-five-years-in-120-million-theft",
+  "CyberScoop, Facebook and Google scam: man sentenced - https://cyberscoop.com/facebook-google-scam-man-sentenced/",
+  "Sophos Naked Security, man jailed for $122 million scam that fooled Google and Facebook - https://www.sophos.com/en-us/blog/man-jailed-for-122-million-scam-that-fooled-google-and-facebook",
+  "SecurityWeek, Lithuanian man sentenced to prison over BEC scheme targeting Facebook, Google - https://www.securityweek.com/lithuanian-man-sentenced-prison-over-bec-scheme-targeting-facebook-google/",
+  "FBI IC3, business email compromise - https://www.ic3.gov/PSA/2024/PSA240911",
+  "Reuters, Ubiquiti says it lost $46.7 million to business email scam (2015) - https://www.reuters.com/article/us-ubiquiti-cyber-idUSKCN0QC1DJ20150807",
+  "Wikipedia, Toyota Boshoku (2019 $37 million BEC loss) - https://en.wikipedia.org/wiki/Toyota_Boshoku",
+  "Krebs on Security, Tech firm Ubiquiti suffers $46M cyberheist - https://krebsonsecurity.com/2015/08/tech-firm-ubiquiti-suffers-46m-cyberheist/"
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false,
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "Between 2013 and 2015, two of the richest tech companies on Earth paid more than a hundred million dollars on bills that were fake.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 620,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 122,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.4,
+      "rate": 0.45,
+      "y": 230
+     },
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1400,
+      "y": 640,
+      "size": 200,
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The companies were Google and Facebook. The man behind it never hacked a single computer.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 700,
+      "act": "talk",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NO HACKING",
+      "at": 0.45,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He just sent them invoices. And they paid.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 900,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 10,
+      "path": [
+       1600,
+       300,
+       900,
+       520
+      ],
+      "at": 0.2
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "This is the true story of the fake invoice scam that fooled two tech giants, and how the same trick hits small businesses and families every day.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "idle",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "FAKE BILLS",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FF6A5C",
+      "size": 220
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "To get this, you need to know how a big company pays its bills.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 1250,
+      "w": 420,
+      "screen": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   },
+   "chapter": "How Big Companies Pay"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Google and Facebook buy a lot of hardware. Servers, parts, computers to run their data centers.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 650,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1150,
+      "y": 640,
+      "size": 90,
+      "at": 0
+     },
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1450,
+      "y": 640,
+      "size": 90,
+      "at": 0
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Every month, thousands of invoices pour in from suppliers all over the world.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "man",
+      "x": 600,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1100,
+      "y": 520,
+      "size": 120,
+      "at": 0.1
+     },
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1380,
+      "y": 560,
+      "size": 120,
+      "at": 0.25
+     },
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1640,
+      "y": 520,
+      "size": 120,
+      "at": 0.4
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Somebody in accounts payable checks each one, and the money goes out by wire.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "type"
+     },
+     {
+      "who": "her",
+      "x": 1250,
+      "act": "hold",
+      "item": "paper",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 760,
+      "w": 360,
+      "screen": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's a system built for speed. Pay the real suppliers on time, keep the servers coming.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "type",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 990,
+      "w": 380,
+      "screen": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Here's the thing about a wire. It's not like a credit card. There's no easy undo button.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "man",
+      "x": 900,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NO UNDO",
+      "at": 0.45,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Once the money lands in another bank, in another country, getting it back can take months. Sometimes it never comes back.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 8,
+      "path": [
+       700,
+       500,
+       1700,
+       300
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So the whole system leans on one thing. Trust that the bill is real.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "hold",
+      "item": "paper",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "TRUST",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D",
+      "size": 240
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And one of those real suppliers is a giant company in Taiwan called Quanta Computer.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 600,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "QUANTA COMPUTER",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFD84D",
+      "size": 170
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Quanta builds hardware for the biggest names in tech. Google and Facebook both did business with it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "talk",
+      "face": "happy"
+     },
+     {
+      "who": "man",
+      "x": 1200,
+      "act": "wave",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1550,
+      "y": 640,
+      "size": 80,
+      "at": 0
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So a bill from Quanta? That's normal. That gets paid.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "type"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1350,
+      "y": 600,
+      "size": 150,
+      "at": 0.3
+     },
+     {
+      "k": "stamp",
+      "t": "APPROVED",
+      "x": 960,
+      "y": 200,
+      "at": 0.55,
+      "size": 160
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now meet a man from Lithuania. In 2013, he's in his forties.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 900,
+      "act": "idle",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "LITHUANIA",
+      "at": 0.3,
+      "y": 200,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   },
+   "chapter": "The Copycat Company"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He isn't a famous hacker. He doesn't write viruses. He's a businessman with a plan.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "think",
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Step one. He goes to Latvia, right next door, and registers a company.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "crook",
+      "x": [
+       500,
+       900
+      ],
+      "act": "walk",
+      "then": "give",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "LATVIA",
+      "x": 1300,
+      "y": 380,
+      "size": 52,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The name he picks? Quanta Computer.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "QUANTA COMPUTER",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D",
+      "size": 180
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Same name as the real one in Taiwan. Totally different company.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 650,
+      "act": "idle"
+     },
+     {
+      "who": "crook",
+      "x": 1270,
+      "act": "idle",
+      "flip": true,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "t": "REAL",
+      "x": 650,
+      "y": 380,
+      "size": 52,
+      "at": 0.2,
+      "col": "#1F8A4C"
+     },
+     {
+      "k": "tag",
+      "t": "FAKE",
+      "x": 1270,
+      "y": 380,
+      "size": 52,
+      "at": 0.45,
+      "col": "#D9483B"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Step two. He opens bank accounts in that company's name. In Latvia, and in Cyprus.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "give",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 1350,
+      "y": 560,
+      "size": 70,
+      "at": 0.4
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So now, if a bank wire says it's going to Quanta Computer, it really is going to a company called Quanta Computer.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 900,
+      "act": "point",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "SAME NAME",
+      "at": 0.45,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Just not the right one.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "idle",
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Step three is the part that made it work. The paperwork.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 760,
+      "act": "type"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 760,
+      "w": 360,
+      "screen": "#D9483B"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   },
+   "chapter": "The Paperwork"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He and the people working with him made fake invoices that looked like Quanta's.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 700,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1300,
+      "y": 600,
+      "size": 170,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then fake contracts. Fake letters. Even fake corporate stamps, the kind companies press onto official papers.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 900,
+      "act": "give",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.2,
+      "x": 1400,
+      "y": 560,
+      "w": 520,
+      "s": 1.1,
+      "title": "CONTRACT",
+      "rows": [
+       "Supplier: Quanta",
+       "Signed: looks real",
+       "Stamp: fake"
+      ]
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He forged signatures from executives at the real companies.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "type",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "FORGED",
+      "at": 0.45,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the emails looked right. They came from addresses that looked like they belonged to Quanta and its people.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 760,
+      "act": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "x": 1350,
+      "msgs": [
+       [
+        "them",
+        "Hi, invoice for last month attached."
+       ],
+       [
+        "them",
+        "New bank details below."
+       ]
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A letter off here. A dash there. The kind of thing nobody checks on a busy Tuesday.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "quanta-c0mputer",
+      "at": 0.2,
+      "y": 420,
+      "col": "#FFD84D",
+      "size": 140
+     },
+     {
+      "k": "words",
+      "t": "ONE LETTER OFF",
+      "at": 0.55,
+      "y": 650,
+      "col": "#FF6A5C",
+      "size": 130
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The bills were for real-looking hardware, at real-looking prices.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1400,
+      "y": 640,
+      "size": 80,
+      "at": 0
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Think about the person on the other end. Their inbox has hundreds of bills a week.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1350,
+      "y": 520,
+      "size": 110,
+      "at": 0.1
+     },
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1550,
+      "y": 600,
+      "size": 110,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The supplier name is right. The amount looks normal. The paperwork has stamps and signatures.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "rows": [
+       "Name: right",
+       "Amount: normal",
+       "Stamp: yes"
+      ],
+      "x": 1400,
+      "y": 320,
+      "at": 0.15
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Why would they stop and call Taiwan?",
+   "pause": 0.3,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And they went to the workers whose job was to pay Quanta.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "type"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1400,
+      "y": 560,
+      "size": 150,
+      "at": 0.2
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And it worked.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   },
+   "chapter": "The Money Moves"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Facebook paid. Google paid. Wire after wire, for about two years.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 900,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 12,
+      "path": [
+       1700,
+       260,
+       950,
+       520
+      ],
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "By the end, Facebook had sent about ninety nine million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 99,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.2,
+      "rate": 0.45,
+      "label": "Facebook"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Google had sent about twenty three million.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "to": 23,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.2,
+      "rate": 0.45,
+      "label": "Google"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Together, about one hundred and twenty two million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 122,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.25,
+      "rate": 0.45,
+      "y": 230
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The money didn't sit still. It landed in Latvia and Cyprus, then got wired on.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 900,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 10,
+      "path": [
+       900,
+       500,
+       1700,
+       300
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Prosecutors say it went to accounts in Slovakia, Lithuania, Hungary and Hong Kong.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 700,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "rows": [
+       "Slovakia",
+       "Lithuania",
+       "Hungary",
+       "Hong Kong"
+      ],
+      "x": 1350,
+      "y": 320,
+      "at": 0.15
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He also used a fake version of his own story. When banks asked about the big wires, he showed them the fake contracts and invoices as proof.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 760,
+      "act": "give",
+      "item": "paper"
+     },
+     {
+      "who": "man",
+      "x": 1200,
+      "act": "hold",
+      "item": "paper",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "LOOKS LEGIT",
+      "x": 960,
+      "y": 200,
+      "at": 0.6,
+      "size": 150
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Paper backing up paper. All of it fake.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 800,
+      "y": 600,
+      "size": 150,
+      "at": 0.1
+     },
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1120,
+      "y": 600,
+      "size": 150,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Every hop makes money harder to follow. That's the point.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "idle",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "HARD TO FOLLOW",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Some of it bought real estate. Some of it just sat in accounts with his name on them.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "hold",
+      "item": "cash",
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Picture it from his side. Every few weeks, another wire lands. Millions at a time.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "hold",
+      "item": "cash",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 1350,
+      "y": 560,
+      "size": 70,
+      "at": 0.3
+     },
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 1500,
+      "y": 600,
+      "size": 70,
+      "at": 0.5
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "No break-in to plan. No getaway car. Just more paper, and more patience.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "type",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1400,
+      "y": 560,
+      "size": 130,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And the longer it works, the more normal it looks to the people paying.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "type",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "PAID",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Here's what's wild. These companies have some of the best security engineers in the world.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "type"
+     },
+     {
+      "who": "ceo",
+      "x": 1200,
+      "act": "think",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 760,
+      "w": 360,
+      "screen": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But nobody broke in. No password was stolen. The firewall did its job.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 960,
+      "y": 640,
+      "size": 110,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "NOT HACKED",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The weak spot wasn't a computer. It was a person, trusting a piece of paper.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "hold",
+      "item": "paper",
+      "face": "worried"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then somebody noticed.",
+   "pause": 0.3,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "idle",
+      "switch": [
+       0.35,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   },
+   "chapter": "Caught"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Google says it caught the fraud and alerted the authorities. Facebook says it recovered most of the money.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "talk"
+     },
+     {
+      "who": "man",
+      "x": 1200,
+      "act": "point",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "FOUND OUT",
+      "at": 0.4,
+      "y": 200,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2017, US prosecutors in New York charged the Lithuanian man with wire fraud and money laundering.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 900,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.2,
+      "x": 1400,
+      "y": 560,
+      "w": 520,
+      "s": 1.1,
+      "title": "CHARGES",
+      "rows": [
+       "Wire fraud",
+       "Money laundering",
+       "Identity theft"
+      ]
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He was arrested in Lithuania that March.",
+   "pause": 0.12,
+   "toon": {
+    "set": "jail",
+    "cast": [
+     {
+      "who": "cop",
+      "x": 760,
+      "act": "point"
+     },
+     {
+      "who": "crook",
+      "x": 1150,
+      "act": "cuffed",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "ARRESTED",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A few months later, he was sent to the United States to face the charges.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "crook",
+      "x": [
+       600,
+       1200
+      ],
+      "act": "walk",
+      "then": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "plane",
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "At first, he said he was innocent.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Prosecutors laid it all out. The fake company. The forged papers. The trail of wires.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 760,
+      "act": "point"
+     },
+     {
+      "who": "crook",
+      "x": 1200,
+      "act": "sad",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "rows": [
+       "Fake company",
+       "Forged papers",
+       "Wire trail"
+      ],
+      "x": 1400,
+      "y": 320,
+      "at": 0.15
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And they could follow the money, because banks keep records of every hop.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "cop",
+      "x": 960,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 8,
+      "path": [
+       700,
+       300,
+       1600,
+       500
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In March 2019, he changed his mind. He pleaded guilty to wire fraud.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "GUILTY",
+      "x": 960,
+      "y": 200,
+      "at": 0.5,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He admitted he made the fake invoices, the fake contracts and the fake letters.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 760,
+      "act": "sad"
+     },
+     {
+      "who": "count",
+      "x": 1200,
+      "act": "point",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1550,
+      "y": 560,
+      "size": 120,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In December 2019, a judge sentenced him to five years in federal prison.",
+   "pause": 0.12,
+   "toon": {
+    "set": "jail",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "cuffed"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "5 YEARS",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FF6A5C",
+      "size": 240
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He was also ordered to give up about forty nine point seven million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 49.7,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.25,
+      "rate": 0.45,
+      "dec": 1,
+      "label": "ordered to forfeit",
+      "y": 210
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One hundred and twenty two million dollars. From a company name, a stack of fake paper, and a lot of nerve.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 122,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.25,
+      "rate": 0.45,
+      "y": 230
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And he wasn't the only one to try it on a big company.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   },
+   "chapter": "Not the Only One"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2015, a networking company called Ubiquiti told regulators it lost about forty six point seven million dollars the same way.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 900,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 46.7,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "rate": 0.45,
+      "dec": 1,
+      "y": 230,
+      "label": "Ubiquiti, 2015"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Someone posing as people inside the company emailed the finance team and asked for wires to overseas accounts. The team sent them.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "her",
+      "x": 760,
+      "act": "type"
+     },
+     {
+      "who": "crook",
+      "x": 1250,
+      "act": "talk",
+      "flip": true,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 8,
+      "path": [
+       800,
+       500,
+       1700,
+       300
+      ],
+      "at": 0.4
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In 2019, a Toyota parts company in Europe lost about thirty seven million dollars after someone told staff to change where a payment went.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 37,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "rate": 0.45,
+      "y": 230,
+      "label": "Toyota Boshoku, 2019"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Different companies. Different years. The same move. Pretend to be someone trusted, then point the money somewhere new.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "point",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "SAME MOVE",
+      "at": 0.45,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now, you might think, okay, that's a problem for giant companies. Not me.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   },
+   "chapter": "It Happens to Regular People"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But this trick has a name. The FBI calls it business email compromise.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "gov",
+      "x": 900,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "BUSINESS EMAIL|COMPROMISE",
+      "at": 0.4,
+      "y": 220,
+      "col": "#FFD84D",
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Someone pretends to be a person or a company you already pay, and asks you to send money somewhere new.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "phone",
+      "x": 1350,
+      "msgs": [
+       [
+        "them",
+        "Our bank changed. Please use this new account."
+       ]
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The FBI says it's one of the costliest kinds of online crime it sees. Billions of dollars a year.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "BILLIONS A YEAR",
+      "at": 0.35,
+      "y": 540,
+      "col": "#FFFFFF",
+      "size": 180
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It hits small businesses. A fake bill from a supplier you actually use.",
+   "pause": 0.12,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 1350,
+      "y": 600,
+      "size": 150,
+      "at": 0.3
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It hits people buying a house. A fake email from the title company with new wire instructions, right before closing.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "phone"
+     },
+     {
+      "who": "her",
+      "x": 1150,
+      "act": "worried",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "cash",
+      "x": 1450,
+      "y": 560,
+      "size": 60,
+      "at": 0.4
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And it hits families. A fake bill from a contractor, a landlord, or a company that looks like one you know.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "hold",
+      "item": "bill",
+      "face": "worried"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Think about how that feels. You did everything right. You paid the bill. And the money's just gone.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Big companies have lawyers and insurance to chase it. Most families and small shops don't.",
+   "pause": 0.12,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "NO BACKUP",
+      "at": 0.45,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The trick is always the same. Look like someone you trust, then change where the money goes.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 960,
+      "act": "talk",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "SAME TRICK",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So how do you not get Quanta'd?",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "think"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   },
+   "chapter": "Don't Be Next"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "First, before you pay any bill, match it to something you actually ordered or signed up for.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "rows": [
+       "Did I order this?"
+      ],
+      "x": 1350,
+      "y": 320,
+      "at": 0.2
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Second, if anyone says their bank details changed, don't reply to that email.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "phone",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "DON'T REPLY",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Call them, on a number you already had. Not the one in the message.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "phone",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "rows": [
+       "Did I order this?",
+       "Call a number I already have"
+      ],
+      "x": 1350,
+      "y": 320,
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Third, look closely at the email address. One letter can be all it takes.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "t": "quanta-c0mputer",
+      "at": 0.2,
+      "y": 420,
+      "col": "#FFD84D",
+      "size": 140
+     },
+     {
+      "k": "words",
+      "t": "CHECK IT",
+      "at": 0.55,
+      "y": 650,
+      "col": "#FFFFFF",
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Fourth, for big payments, have two people sign off. One to check, one to send.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "talk"
+     },
+     {
+      "who": "her",
+      "x": 1200,
+      "act": "type",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "rows": [
+       "Did I order this?",
+       "Call a number I already have",
+       "Two people sign off"
+      ],
+      "x": 1350,
+      "y": 320,
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That one step is what a lot of companies added after cases like this.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And fifth, slow down when a message feels rushed. Urgent is how they get you to skip the check.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "SLOW DOWN",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "None of these steps need special software. They just need you to pause for one minute.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "talk",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "ONE MINUTE",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And if you already sent money to a scammer, call your bank right away and report it to the FBI's crime site, IC3.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "CALL YOUR BANK",
+      "at": 0.4,
+      "y": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Speed matters. Sometimes a wire can be stopped if the bank hears about it fast.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "her",
+      "x": 960,
+      "act": "type"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two companies with some of the best security on Earth lost over a hundred million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 122,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "rate": 0.45,
+      "y": 230
+     }
+    ],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   },
+   "chapter": "The Lesson"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Not to a hacker. To an invoice.",
+   "pause": 0.4,
+   "toon": {
+    "set": "burstdark",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "invoice",
+      "x": 960,
+      "y": 600,
+      "size": 260,
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It didn't need a genius. It needed a name that looked right, and a system that was in a hurry.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "crook",
+      "x": 900,
+      "act": "shrug",
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     860,
+     600,
+     1.15,
+     820,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And it worked on a company that sorts the whole world's information, and a company that knows your friends better than you do.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     1060,
+     560,
+     1.1,
+     1100,
+     540,
+     1.2
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So next time a bill shows up asking you to pay somewhere new, slow down.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 900,
+      "act": "hold",
+      "item": "bill",
+      "face": "worried"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     520,
+     1.25,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Because if it can happen to Google and Facebook, it can happen to anybody.",
+   "pause": 0.5,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     540,
+     1.08
+    ]
+   }
+  }
+ ]
+}

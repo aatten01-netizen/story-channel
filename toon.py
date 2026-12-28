@@ -738,7 +738,24 @@ def person(c, a, t, p, dur):
             rect(c, hip[0] - bw, bot - u * .26, bw * 2, u * .26, shade(wear[1], .8), line=4)   # belt
         for s0, el, hd in arms:                                     # sleeves + hands
             fat(c, [s0, el, hd], u * .5 + ex, mono or sc_, e)
-            circ(c, hd[0], hd[1], u * .3 + ex / 2, mono or sk, 0 if mono else 4)
+            if mono or os.environ.get("TOON_HANDS") == "round":
+                circ(c, hd[0], hd[1], u * .3 + ex / 2, mono or sk, 0 if mono else 4)
+                continue
+            # cartoon hand (upgrade step 2): cuff, mitten palm along the forearm, thumb, finger lines
+            an = math.atan2(hd[1] - el[1], hd[0] - el[0])
+            c.save()
+            c.translate(hd[0], hd[1])
+            c.rotate(an)
+            rect(c, -u * .16, -u * .27, u * .14, u * .54, shade(sc_, .75), r=u * .05, line=3)
+            c.save()
+            c.translate(u * .2, 0)
+            c.scale(1.25, .95)
+            circ(c, 0, 0, u * .27, sk, 4)
+            c.restore()
+            circ(c, u * .1, -u * .25, u * .12, sk, 3)
+            for fy in (-.08, .07):
+                line(c, [(u * .3, fy * u), (u * .46, fy * u)], 2.5, shade(sk, .6))
+            c.restore()
         return hs
 
     def limbs(w, col):
@@ -1143,7 +1160,69 @@ def i_bill(c, x, y, u):
     line(c, [(x - u * .4, y + u * .54), (x + u * .4, y + u * .54)], 8, "#D9483B")
 
 
-ITEMS = dict(probe=i_probe, tape=i_tape, keyboard=i_keyboard, oldpc=i_oldpc, decanter=i_decanter, ring=i_ring, camera=i_camera, film=i_film, pipe=i_pipe, bill=i_bill, vacuum=i_vacuum, drive=i_drive, cola=i_cola, trash=i_trash, ticket=i_ticket, phone=i_phone, cash=i_cash, box=i_box, paper=i_paper, cards=i_cards, parcel=i_parcel, bag=i_bag)
+def i_pizza(c, x, y, u):
+    """a whole pizza in an open box"""
+    rect(c, x - u * 1.3, y - u * .25, u * 2.6, u * .5, "#C9A06A", r=4, line=4)
+    c.save(); c.translate(x, y - u * .2); c.scale(1, .45)
+    circ(c, 0, 0, u * 1.15, "#E8A94A", 5)
+    circ(c, 0, 0, u * .95, "#E5533D", 0)
+    for a, r in ((.3, .5), (2.1, .55), (4.0, .45), (5.3, .6), (1.2, .2)):
+        circ(c, math.cos(a) * r * u, math.sin(a) * r * u, u * .16, "#9E2A1E", 0)
+    c.restore()
+
+
+def i_coin(c, x, y, u):
+    """a gold bitcoin coin"""
+    circ(c, x, y, u * .9, "#F4B942", 5)
+    circ(c, x, y, u * .7, "#F7C95F", 3)
+    text(c, "B", x, y + u * .32, u * 1.0, "#B07A12", bold=True)
+    for sg in (-1, 1):
+        line(c, [(x - u * .08 + sg * u * .1, y - u * .62), (x - u * .08 + sg * u * .1, y + u * .62)], 4, "#B07A12")
+
+
+def i_server(c, x, y, u):
+    """a trading server rack with blinking lights"""
+    rect(c, x - u * .8, y - u * 1.6, u * 1.6, u * 3.2, "#2A2E38", r=u * .08, line=5)
+    for i in range(6):
+        yy = y - u * 1.4 + i * u * .5
+        rect(c, x - u * .65, yy, u * 1.3, u * .36, "#3A3F4B", r=3)
+        circ(c, x + u * .45, yy + u * .18, u * .07, ("#2FAE7B", "#D9483B")[i % 2], 0)
+        line(c, [(x - u * .5, yy + u * .18), (x + u * .1, yy + u * .18)], 3, "#6B7380")
+
+
+def i_car(c, x, y, u):
+    """a fat 1950s car with fins and a big grille"""
+    poly(c, [(x - u * 2.4, y + u * .3), (x - u * 2.3, y - u * .45), (x - u * 1.0, y - u * .6), (x - u * .6, y - u * 1.2),
+             (x + u * .9, y - u * 1.2), (x + u * 1.4, y - u * .6), (x + u * 2.5, y - u * .55), (x + u * 2.6, y + u * .3)], "#E07A5F", 5)
+    poly(c, [(x - u * .45, y - u * 1.05), (x + u * .8, y - u * 1.05), (x + u * 1.15, y - u * .62), (x - u * .8, y - u * .62)], "#BFE9FF", 4)
+    rect(c, x + u * 2.1, y - u * .4, u * .45, u * .5, "#C3CCD4", r=u * .2, line=4)
+    line(c, [(x - u * 2.3, y - u * .1), (x + u * 2.5, y - u * .1)], 5, "#FFFFFF")
+    for wx in (-1.5, 1.6):
+        circ(c, x + wx * u, y + u * .35, u * .45, "#22252E", 5)
+        circ(c, x + wx * u, y + u * .35, u * .2, "#C3CCD4", 0)
+
+
+def i_juice(c, x, y, u):
+    """a glass bottle of fruit tea with a cap"""
+    rect(c, x - u * .45, y - u * .9, u * .9, u * 1.8, "#E8A94A", r=u * .25, line=5)
+    rect(c, x - u * .25, y - u * 1.35, u * .5, u * .5, "#E8A94A", line=5)
+    rect(c, x - u * .3, y - u * 1.55, u * .6, u * .24, "#2F6DB5", r=4, line=4)
+    rect(c, x - u * .45, y - u * .3, u * .9, u * .6, "#FFFFFF", line=3)
+    circ(c, x, y, u * .16, "#D9483B", 0)
+
+
+def i_invoice(c, x, y, u):
+    """an invoice with a red 'PAY' stamp look and a big total"""
+    rect(c, x - u * .8, y - u * 1.1, u * 1.6, u * 2.1, "#FFFFFF", line=4)
+    text(c, "INVOICE", x, y - u * .72, u * .32, "#2F6DB5", bold=True)
+    for i in range(3):
+        line(c, [(x - u * .55, y - u * .4 + i * u * .25), (x + u * .55, y - u * .4 + i * u * .25)], 4, "#9AA7B2")
+    rect(c, x - u * .6, y + u * .42, u * 1.2, u * .4, "#E6F4EC", r=4)
+    text(c, "$$$", x, y + u * .72, u * .34, "#1F8A4C", bold=True)
+    circ(c, x + u * .45, y + u * .1, u * .25, "#D9483B", 4)
+
+
+ITEMS = dict(invoice=i_invoice, pizza=i_pizza, coin=i_coin, server=i_server, car=i_car, juice=i_juice, probe=i_probe, tape=i_tape, keyboard=i_keyboard, oldpc=i_oldpc, decanter=i_decanter, ring=i_ring, camera=i_camera, film=i_film, pipe=i_pipe, bill=i_bill, vacuum=i_vacuum, drive=i_drive, cola=i_cola, trash=i_trash, ticket=i_ticket, phone=i_phone, cash=i_cash, box=i_box, paper=i_paper, cards=i_cards, parcel=i_parcel, bag=i_bag)
 
 
 # ---------- effects. world=True ones move with the camera ----------

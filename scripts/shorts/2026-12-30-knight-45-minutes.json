@@ -1,0 +1,618 @@
+{
+ "meta": {
+  "title": "This Company Lost $440 Million in 45 Minutes",
+  "post": "2026-12-30",
+  "description": "On August 1, 2012, a Wall Street trading firm switched on new software. Old code woke up on one server and started buying and selling on its own. In about 45 minutes Knight Capital lost $440 million.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "knight capital",
+   "trading glitch",
+   "wall street mistakes",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "SEC press release 2013-222, SEC charges Knight Capital with violations of market access rule ($12 million) - https://www.sec.gov/news/press-release/2013-222",
+  "Fortune, why Knight lost $440 million in 45 minutes (Aug 2, 2012) - https://fortune.com/2012/08/02/why-knight-lost-440-million-in-45-minutes/",
+  "The Motley Fool, Knight Capital to pay SEC $12 million for 2012 trading incident - https://www.fool.com/investing/general/2013/10/16/knight-capital-to-pay-sec-12-million-for-2012-trad.aspx"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "One company lost four hundred and forty million dollars in forty five minutes.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 440,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "One company lost $440 million in 45 minutes."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's August first, 2012. Knight Capital is one of the biggest traders on Wall Street.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "AUG 1, 2012",
+      "at": 0.1,
+      "y": -400,
+      "size": 170,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.0,
+     960,
+     520,
+     1.15
+    ]
+   },
+   "cap": "It's August 1st, 2012. Knight Capital is one of the biggest traders on Wall Street."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That morning, they turn on brand new trading software.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.15,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1140,
+      "y": 700,
+      "size": 55,
+      "at": 0
+     },
+     {
+      "k": "desk",
+      "x": 930,
+      "w": 330,
+      "screen": "#9AD4F5"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But one of their eight servers never got the update.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 820,
+      "y": 660,
+      "size": 45,
+      "at": 0
+     },
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 960,
+      "y": 660,
+      "size": 45,
+      "at": 0
+     },
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1100,
+      "y": 660,
+      "size": 45,
+      "at": 0
+     },
+     {
+      "k": "tag",
+      "t": "NO UPDATE",
+      "x": 960,
+      "y": 520,
+      "size": 52,
+      "at": 0.4,
+      "col": "#D9483B"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "On that one, old code wakes up.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 960,
+      "y": 620,
+      "size": 110,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "OLD CODE",
+      "at": 0.4,
+      "y": -400,
+      "size": 190,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     560,
+     1.4
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The market opens. And it starts buying and selling. On its own.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "idle",
+      "size": 1.3,
+      "switch": [
+       0.35,
+       "shock"
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "k": "fly",
+      "n": 10,
+      "at": 0.3,
+      "path": [
+       1150,
+       700,
+       1250,
+       200
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The market opens. And it starts buying and selling. On its own."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Millions of orders. Buy high. Sell low. Over and over.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 960,
+      "y": 680,
+      "size": 100,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "BUY HIGH|SELL LOW",
+      "at": 0.2,
+      "y": -400,
+      "size": 170,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Every minute it runs, they lose millions more.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 820,
+      "act": "facepalm",
+      "size": 1.15
+     },
+     {
+      "who": "ceo",
+      "x": 1120,
+      "act": "shock",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "to": 10,
+      "pre": "$",
+      "suf": "M A MINUTE",
+      "at": 0.2,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Every minute it runs, they lose millions more."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nobody can find the off switch.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "type",
+      "size": 1.3,
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "x": 990,
+      "w": 330,
+      "screen": "#D9483B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ],
+    "night": true
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Forty five minutes later, they finally shut it down.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "45 MINUTES",
+      "at": 0.3,
+      "y": -400,
+      "size": 200,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "45 minutes later, they finally shut it down."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The damage? About four hundred and forty million dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     },
+     {
+      "k": "count",
+      "to": 440,
+      "pre": "$",
+      "suf": " MILLION",
+      "at": 0.3,
+      "y": -420,
+      "size": 230,
+      "rate": 0.5,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The damage? About $440 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "More than the company made in a whole year.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "WIPED OUT",
+      "x": 960,
+      "y": -380,
+      "at": 0.45,
+      "size": 170
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Its stock crashes. Other firms have to rescue it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "crash",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0.1
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Later, regulators fine Knight twelve million dollars on top.",
+   "pause": 0.06,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "+ $12 MILLION",
+      "at": 0.4,
+      "y": -400,
+      "size": 170,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Later, regulators fine Knight $12 million on top."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All from one server nobody updated. For forty five minutes.",
+   "pause": 0.0,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "server",
+      "x": 1150,
+      "y": 720,
+      "size": 50,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "All from one server nobody updated. For 45 minutes."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

@@ -1,0 +1,779 @@
+1
+00:00:00,000 --> 00:00:03,207
+Between 2013 and 2015, two of the richest tech
+
+2
+00:00:03,207 --> 00:00:06,415
+companies on Earth paid more than a hundred million
+
+3
+00:00:06,415 --> 00:00:08,554
+dollars on bills that were fake.
+
+4
+00:00:08,833 --> 00:00:12,033
+The companies were Google and Facebook. The man behind
+
+5
+00:00:12,033 --> 00:00:14,166
+it never hacked a single computer.
+
+6
+00:00:14,458 --> 00:00:17,060
+He just sent them invoices. And they paid.
+
+7
+00:00:17,333 --> 00:00:20,220
+This is the true story of the fake invoice
+
+8
+00:00:20,220 --> 00:00:23,107
+scam that fooled two tech giants, and how the
+
+9
+00:00:23,107 --> 00:00:25,994
+same trick hits small businesses and families every day.
+
+10
+00:00:26,291 --> 00:00:28,664
+To get this, you need to know how a
+
+11
+00:00:28,664 --> 00:00:29,982
+big company pays its bills.
+
+12
+00:00:30,250 --> 00:00:33,670
+Google and Facebook buy a lot of hardware. Servers,
+
+13
+00:00:33,670 --> 00:00:36,330
+parts, computers to run their data centers.
+
+14
+00:00:36,625 --> 00:00:39,948
+Every month, thousands of invoices pour in from suppliers
+
+15
+00:00:39,948 --> 00:00:41,424
+all over the world.
+
+16
+00:00:41,708 --> 00:00:44,752
+Somebody in accounts payable checks each one, and the
+
+17
+00:00:44,752 --> 00:00:46,444
+money goes out by wire.
+
+18
+00:00:46,708 --> 00:00:49,840
+It's a system built for speed. Pay the real
+
+19
+00:00:49,840 --> 00:00:52,276
+suppliers on time, keep the servers coming.
+
+20
+00:00:52,541 --> 00:00:55,455
+Here's the thing about a wire. It's not like
+
+21
+00:00:55,455 --> 00:00:58,045
+a credit card. There's no easy undo button.
+
+22
+00:00:58,333 --> 00:01:01,496
+Once the money lands in another bank, in another
+
+23
+00:01:01,496 --> 00:01:04,660
+country, getting it back can take months. Sometimes it
+
+24
+00:01:04,660 --> 00:01:05,714
+never comes back.
+
+25
+00:01:06,000 --> 00:01:08,605
+So the whole system leans on one thing. Trust
+
+26
+00:01:08,605 --> 00:01:10,053
+that the bill is real.
+
+27
+00:01:10,333 --> 00:01:13,763
+And one of those real suppliers is a giant
+
+28
+00:01:13,763 --> 00:01:16,050
+company in Taiwan called Quanta Computer.
+
+29
+00:01:16,333 --> 00:01:19,461
+Quanta builds hardware for the biggest names in tech.
+
+30
+00:01:19,461 --> 00:01:22,242
+Google and Facebook both did business with it.
+
+31
+00:01:22,541 --> 00:01:25,383
+So a bill from Quanta? That's normal. That gets
+
+32
+00:01:25,383 --> 00:01:25,698
+paid.
+
+33
+00:01:25,958 --> 00:01:29,446
+Now meet a man from Lithuania. In 2013, he's
+
+34
+00:01:29,446 --> 00:01:30,608
+in his forties.
+
+35
+00:01:30,875 --> 00:01:33,908
+He isn't a famous hacker. He doesn't write viruses.
+
+36
+00:01:33,908 --> 00:01:35,930
+He's a businessman with a plan.
+
+37
+00:01:36,208 --> 00:01:39,324
+Step one. He goes to Latvia, right next door,
+
+38
+00:01:39,324 --> 00:01:40,709
+and registers a company.
+
+39
+00:01:41,000 --> 00:01:43,218
+The name he picks? Quanta Computer.
+
+40
+00:01:43,500 --> 00:01:46,903
+Same name as the real one in Taiwan. Totally
+
+41
+00:01:46,903 --> 00:01:47,659
+different company.
+
+42
+00:01:47,958 --> 00:01:51,247
+Step two. He opens bank accounts in that company's
+
+43
+00:01:51,247 --> 00:01:53,441
+name. In Latvia, and in Cyprus.
+
+44
+00:01:53,708 --> 00:01:56,614
+So now, if a bank wire says it's going
+
+45
+00:01:56,614 --> 00:01:59,520
+to Quanta Computer, it really is going to a
+
+46
+00:01:59,520 --> 00:02:00,812
+company called Quanta Computer.
+
+47
+00:02:01,083 --> 00:02:02,747
+Just not the right one.
+
+48
+00:02:03,208 --> 00:02:05,861
+Step three is the part that made it work.
+
+49
+00:02:05,861 --> 00:02:06,450
+The paperwork.
+
+50
+00:02:06,750 --> 00:02:09,767
+He and the people working with him made fake
+
+51
+00:02:09,767 --> 00:02:11,443
+invoices that looked like Quanta's.
+
+52
+00:02:11,708 --> 00:02:15,680
+Then fake contracts. Fake letters. Even fake corporate stamps,
+
+53
+00:02:15,680 --> 00:02:18,769
+the kind companies press onto official papers.
+
+54
+00:02:19,041 --> 00:02:22,924
+He forged signatures from executives at the real companies.
+
+55
+00:02:23,208 --> 00:02:26,098
+And the emails looked right. They came from addresses
+
+56
+00:02:26,098 --> 00:02:28,988
+that looked like they belonged to Quanta and its
+
+57
+00:02:28,988 --> 00:02:29,309
+people.
+
+58
+00:02:29,583 --> 00:02:32,372
+A letter off here. A dash there. The kind
+
+59
+00:02:32,372 --> 00:02:34,852
+of thing nobody checks on a busy Tuesday.
+
+60
+00:02:35,125 --> 00:02:39,071
+The bills were for real-looking hardware, at real-looking prices.
+
+61
+00:02:39,333 --> 00:02:42,033
+Think about the person on the other end. Their
+
+62
+00:02:42,033 --> 00:02:44,133
+inbox has hundreds of bills a week.
+
+63
+00:02:44,416 --> 00:02:47,898
+The supplier name is right. The amount looks normal.
+
+64
+00:02:47,898 --> 00:02:50,219
+The paperwork has stamps and signatures.
+
+65
+00:02:50,500 --> 00:02:52,718
+Why would they stop and call Taiwan?
+
+66
+00:02:53,166 --> 00:02:55,662
+And they went to the workers whose job was
+
+67
+00:02:55,662 --> 00:02:56,494
+to pay Quanta.
+
+68
+00:02:56,791 --> 00:02:57,901
+And it worked.
+
+69
+00:02:58,375 --> 00:03:01,970
+Facebook paid. Google paid. Wire after wire, for about
+
+70
+00:03:01,970 --> 00:03:02,769
+two years.
+
+71
+00:03:03,041 --> 00:03:06,131
+By the end, Facebook had sent about ninety nine
+
+72
+00:03:06,131 --> 00:03:06,817
+million dollars.
+
+73
+00:03:07,083 --> 00:03:09,493
+Google had sent about twenty three million.
+
+74
+00:03:09,791 --> 00:03:13,205
+Together, about one hundred and twenty two million dollars.
+
+75
+00:03:13,500 --> 00:03:16,636
+The money didn't sit still. It landed in Latvia
+
+76
+00:03:16,636 --> 00:03:18,726
+and Cyprus, then got wired on.
+
+77
+00:03:19,000 --> 00:03:22,795
+Prosecutors say it went to accounts in Slovakia, Lithuania,
+
+78
+00:03:22,795 --> 00:03:24,482
+Hungary and Hong Kong.
+
+79
+00:03:24,750 --> 00:03:27,637
+He also used a fake version of his own
+
+80
+00:03:27,637 --> 00:03:30,524
+story. When banks asked about the big wires, he
+
+81
+00:03:30,524 --> 00:03:33,411
+showed them the fake contracts and invoices as proof.
+
+82
+00:03:33,708 --> 00:03:36,183
+Paper backing up paper. All of it fake.
+
+83
+00:03:36,625 --> 00:03:39,697
+Every hop makes money harder to follow. That's the
+
+84
+00:03:39,697 --> 00:03:40,038
+point.
+
+85
+00:03:40,333 --> 00:03:42,829
+Some of it bought real estate. Some of it
+
+86
+00:03:42,829 --> 00:03:45,325
+just sat in accounts with his name on them.
+
+87
+00:03:45,625 --> 00:03:48,786
+Picture it from his side. Every few weeks, another
+
+88
+00:03:48,786 --> 00:03:50,894
+wire lands. Millions at a time.
+
+89
+00:03:51,166 --> 00:03:54,548
+No break-in to plan. No getaway car. Just more
+
+90
+00:03:54,548 --> 00:03:56,052
+paper, and more patience.
+
+91
+00:03:56,333 --> 00:03:58,829
+And the longer it works, the more normal it
+
+92
+00:03:58,829 --> 00:04:00,216
+looks to the people paying.
+
+93
+00:04:00,500 --> 00:04:03,559
+Here's what's wild. These companies have some of the
+
+94
+00:04:03,559 --> 00:04:05,598
+best security engineers in the world.
+
+95
+00:04:05,875 --> 00:04:09,330
+But nobody broke in. No password was stolen. The
+
+96
+00:04:09,330 --> 00:04:10,866
+firewall did its job.
+
+97
+00:04:11,166 --> 00:04:13,880
+The weak spot wasn't a computer. It was a
+
+98
+00:04:13,880 --> 00:04:15,689
+person, trusting a piece of paper.
+
+99
+00:04:15,958 --> 00:04:17,558
+Then somebody noticed.
+
+100
+00:04:18,000 --> 00:04:21,093
+Google says it caught the fraud and alerted the
+
+101
+00:04:21,093 --> 00:04:24,186
+authorities. Facebook says it recovered most of the money.
+
+102
+00:04:24,458 --> 00:04:28,433
+In 2017, US prosecutors in New York charged the
+
+103
+00:04:28,433 --> 00:04:31,967
+Lithuanian man with wire fraud and money laundering.
+
+104
+00:04:32,250 --> 00:04:34,724
+He was arrested in Lithuania that March.
+
+105
+00:04:35,000 --> 00:04:37,547
+A few months later, he was sent to the
+
+106
+00:04:37,547 --> 00:04:39,245
+United States to face the charges.
+
+107
+00:04:39,541 --> 00:04:41,419
+At first, he said he was innocent.
+
+108
+00:04:41,708 --> 00:04:45,138
+Prosecutors laid it all out. The fake company. The
+
+109
+00:04:45,138 --> 00:04:47,425
+forged papers. The trail of wires.
+
+110
+00:04:47,708 --> 00:04:50,588
+And they could follow the money, because banks keep
+
+111
+00:04:50,588 --> 00:04:51,868
+records of every hop.
+
+112
+00:04:52,166 --> 00:04:55,696
+In March 2019, he changed his mind. He pleaded
+
+113
+00:04:55,696 --> 00:04:57,265
+guilty to wire fraud.
+
+114
+00:04:57,541 --> 00:05:00,462
+He admitted he made the fake invoices, the fake
+
+115
+00:05:00,462 --> 00:05:02,085
+contracts and the fake letters.
+
+116
+00:05:02,375 --> 00:05:05,831
+In December 2019, a judge sentenced him to five
+
+117
+00:05:05,831 --> 00:05:07,367
+years in federal prison.
+
+118
+00:05:07,666 --> 00:05:10,642
+He was also ordered to give up about forty
+
+119
+00:05:10,642 --> 00:05:12,295
+nine point seven million dollars.
+
+120
+00:05:12,583 --> 00:05:15,463
+One hundred and twenty two million dollars. From a
+
+121
+00:05:15,463 --> 00:05:18,343
+company name, a stack of fake paper, and a
+
+122
+00:05:18,343 --> 00:05:19,303
+lot of nerve.
+
+123
+00:05:19,583 --> 00:05:21,798
+And he wasn't the only one to try it
+
+124
+00:05:21,798 --> 00:05:22,783
+on a big company.
+
+125
+00:05:23,083 --> 00:05:27,115
+In 2015, a networking company called Ubiquiti told regulators
+
+126
+00:05:27,115 --> 00:05:31,147
+it lost about forty six point seven million dollars
+
+127
+00:05:31,147 --> 00:05:32,491
+the same way.
+
+128
+00:05:32,791 --> 00:05:36,265
+Someone posing as people inside the company emailed the
+
+129
+00:05:36,265 --> 00:05:39,738
+finance team and asked for wires to overseas accounts.
+
+130
+00:05:39,738 --> 00:05:41,282
+The team sent them.
+
+131
+00:05:41,541 --> 00:05:45,061
+In 2019, a Toyota parts company in Europe lost
+
+132
+00:05:45,061 --> 00:05:48,581
+about thirty seven million dollars after someone told staff
+
+133
+00:05:48,581 --> 00:05:50,928
+to change where a payment went.
+
+134
+00:05:51,208 --> 00:05:54,717
+Different companies. Different years. The same move. Pretend to
+
+135
+00:05:54,717 --> 00:05:58,227
+be someone trusted, then point the money somewhere new.
+
+136
+00:05:58,500 --> 00:06:01,645
+Now, you might think, okay, that's a problem for
+
+137
+00:06:01,645 --> 00:06:03,044
+giant companies. Not me.
+
+138
+00:06:03,333 --> 00:06:06,553
+But this trick has a name. The FBI calls
+
+139
+00:06:06,553 --> 00:06:07,984
+it business email compromise.
+
+140
+00:06:08,250 --> 00:06:11,091
+Someone pretends to be a person or a company
+
+141
+00:06:11,091 --> 00:06:13,933
+you already pay, and asks you to send money
+
+142
+00:06:13,933 --> 00:06:14,564
+somewhere new.
+
+143
+00:06:14,833 --> 00:06:17,955
+The FBI says it's one of the costliest kinds
+
+144
+00:06:17,955 --> 00:06:21,078
+of online crime it sees. Billions of dollars a
+
+145
+00:06:21,078 --> 00:06:21,425
+year.
+
+146
+00:06:21,708 --> 00:06:24,809
+It hits small businesses. A fake bill from a
+
+147
+00:06:24,809 --> 00:06:26,188
+supplier you actually use.
+
+148
+00:06:26,458 --> 00:06:29,856
+It hits people buying a house. A fake email
+
+149
+00:06:29,856 --> 00:06:33,255
+from the title company with new wire instructions, right
+
+150
+00:06:33,255 --> 00:06:34,010
+before closing.
+
+151
+00:06:34,291 --> 00:06:37,171
+And it hits families. A fake bill from a
+
+152
+00:06:37,171 --> 00:06:40,051
+contractor, a landlord, or a company that looks like
+
+153
+00:06:40,051 --> 00:06:41,011
+one you know.
+
+154
+00:06:41,291 --> 00:06:44,118
+Think about how that feels. You did everything right.
+
+155
+00:06:44,118 --> 00:06:46,944
+You paid the bill. And the money's just gone.
+
+156
+00:06:47,416 --> 00:06:50,783
+Big companies have lawyers and insurance to chase it.
+
+157
+00:06:50,783 --> 00:06:53,027
+Most families and small shops don't.
+
+158
+00:06:53,291 --> 00:06:56,149
+The trick is always the same. Look like someone
+
+159
+00:06:56,149 --> 00:06:58,689
+you trust, then change where the money goes.
+
+160
+00:06:58,958 --> 00:07:00,899
+So how do you not get Quanta'd?
+
+161
+00:07:01,166 --> 00:07:04,012
+First, before you pay any bill, match it to
+
+162
+00:07:04,012 --> 00:07:06,542
+something you actually ordered or signed up for.
+
+163
+00:07:06,833 --> 00:07:10,200
+Second, if anyone says their bank details changed, don't
+
+164
+00:07:10,200 --> 00:07:11,697
+reply to that email.
+
+165
+00:07:11,958 --> 00:07:14,358
+Call them, on a number you already had. Not
+
+166
+00:07:14,358 --> 00:07:15,691
+the one in the message.
+
+167
+00:07:15,958 --> 00:07:18,838
+Third, look closely at the email address. One letter
+
+168
+00:07:18,838 --> 00:07:20,438
+can be all it takes.
+
+169
+00:07:20,708 --> 00:07:23,626
+Fourth, for big payments, have two people sign off.
+
+170
+00:07:23,626 --> 00:07:25,572
+One to check, one to send.
+
+171
+00:07:25,833 --> 00:07:28,603
+That one step is what a lot of companies
+
+172
+00:07:28,603 --> 00:07:30,142
+added after cases like this.
+
+173
+00:07:30,416 --> 00:07:33,124
+And fifth, slow down when a message feels rushed.
+
+174
+00:07:33,124 --> 00:07:35,833
+Urgent is how they get you to skip the
+
+175
+00:07:35,833 --> 00:07:36,134
+check.
+
+176
+00:07:36,416 --> 00:07:39,068
+None of these steps need special software. They just
+
+177
+00:07:39,068 --> 00:07:41,131
+need you to pause for one minute.
+
+178
+00:07:41,416 --> 00:07:44,196
+And if you already sent money to a scammer,
+
+179
+00:07:44,196 --> 00:07:46,976
+call your bank right away and report it to
+
+180
+00:07:46,976 --> 00:07:48,520
+the FBI's crime site, IC3.
+
+181
+00:07:48,791 --> 00:07:51,735
+Speed matters. Sometimes a wire can be stopped if
+
+182
+00:07:51,735 --> 00:07:53,698
+the bank hears about it fast.
+
+183
+00:07:53,958 --> 00:07:57,006
+Two companies with some of the best security on
+
+184
+00:07:57,006 --> 00:07:59,377
+Earth lost over a hundred million dollars.
+
+185
+00:07:59,666 --> 00:08:01,736
+Not to a hacker. To an invoice.
+
+186
+00:08:02,291 --> 00:08:04,826
+It didn't need a genius. It needed a name
+
+187
+00:08:04,826 --> 00:08:07,360
+that looked right, and a system that was in
+
+188
+00:08:07,360 --> 00:08:07,923
+a hurry.
+
+189
+00:08:08,208 --> 00:08:10,771
+And it worked on a company that sorts the
+
+190
+00:08:10,771 --> 00:08:13,333
+whole world's information, and a company that knows your
+
+191
+00:08:13,333 --> 00:08:14,757
+friends better than you do.
+
+192
+00:08:15,041 --> 00:08:17,678
+So next time a bill shows up asking you
+
+193
+00:08:17,678 --> 00:08:19,436
+to pay somewhere new, slow down.
+
+194
+00:08:19,708 --> 00:08:22,355
+Because if it can happen to Google and Facebook,
+
+195
+00:08:22,355 --> 00:08:23,825
+it can happen to anybody.

@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:03,441
+One company lost four hundred and forty million dollars
+
+2
+00:00:03,441 --> 00:00:04,970
+in forty five minutes.
+
+3
+00:00:05,000 --> 00:00:08,455
+It's August first, 2012. Knight Capital is one of
+
+4
+00:00:08,455 --> 00:00:10,759
+the biggest traders on Wall Street.
+
+5
+00:00:10,708 --> 00:00:13,652
+That morning, they turn on brand new trading software.
+
+6
+00:00:13,624 --> 00:00:16,293
+But one of their eight servers never got the
+
+7
+00:00:16,293 --> 00:00:16,590
+update.
+
+8
+00:00:16,375 --> 00:00:18,487
+On that one, old code wakes up.
+
+9
+00:00:18,375 --> 00:00:21,239
+The market opens. And it starts buying and selling.
+
+10
+00:00:21,239 --> 00:00:22,193
+On its own.
+
+11
+00:00:22,000 --> 00:00:25,148
+Millions of orders. Buy high. Sell low. Over and
+
+12
+00:00:25,148 --> 00:00:25,498
+over.
+
+13
+00:00:25,333 --> 00:00:28,170
+Every minute it runs, they lose millions more.
+
+14
+00:00:28,083 --> 00:00:30,067
+Nobody can find the off switch.
+
+15
+00:00:30,083 --> 00:00:33,347
+Forty five minutes later, they finally shut it down.
+
+16
+00:00:33,250 --> 00:00:36,855
+The damage? About four hundred and forty million dollars.
+
+17
+00:00:36,875 --> 00:00:39,200
+More than the company made in a whole year.
+
+18
+00:00:39,166 --> 00:00:42,323
+Its stock crashes. Other firms have to rescue it.
+
+19
+00:00:42,208 --> 00:00:46,026
+Later, regulators fine Knight twelve million dollars on top.
+
+20
+00:00:45,999 --> 00:00:49,667
+All from one server nobody updated. For forty five
+
+21
+00:00:49,667 --> 00:00:50,074
+minutes.
