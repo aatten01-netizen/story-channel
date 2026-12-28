@@ -13,3 +13,6 @@ voices/*.bin
 out/20*/
 out/texas-freeze-power-bills/
 out/every-level-jackpot/
+out/*.log
+out/*.png
+out/*/
