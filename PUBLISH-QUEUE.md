@@ -7,6 +7,6 @@ channel, so this table is the only list of what is waiting. Every new vidIQ draf
 | 2026-12-30 17:07 -06:00 | Short | This Company Lost $440 Million in 45 Minutes | d5e93572-3716-480e-b8fe-1952767f8226 | DONE youtu.be/6j6HqwLieIw |
 | 2026-12-31 17:07 -06:00 | Short | An Iced Tea Company Added 'Blockchain' to Its Name | 8fb1cdb5-6afc-4d55-8c09-58a39cfb309b | DONE youtu.be/i9TMyVODEKI |
 | 2027-01-01 17:07 -06:00 | Short | Ford Spent Years on a Car Nobody Wanted | 9a5da0ab-822b-4970-9d3c-439206c9dba2 | DONE youtu.be/9FeNcJyfpe8 |
-| 2027-01-01 18:07 -06:00 | Long | Google and Facebook Paid $122 Million in Fake Bills | 095869b8-3c40-4835-88f3-95aa04e4b901 | WAITING |
-| 2027-01-02 17:07 -06:00 | Short | They Paid $1.7 Billion for Snapple. Sold It for $300 Million. | 204f1b98-7729-4b75-9b2b-18185add0b84 | WAITING |
-| 2027-01-03 17:07 -06:00 | Short | He Paid 10,000 Bitcoin for Two Pizzas | 2a2a86c1-d01a-4162-a5cc-28e9921c7841 | WAITING |
+| 2027-01-01 18:07 -06:00 | Long | Google and Facebook Paid $122 Million in Fake Bills | 095869b8-3c40-4835-88f3-95aa04e4b901 | DONE youtu.be/7_JPHNVIIQs |
+| 2027-01-02 17:07 -06:00 | Short | They Paid $1.7 Billion for Snapple. Sold It for $300 Million. | 204f1b98-7729-4b75-9b2b-18185add0b84 | DONE youtu.be/7J6jf5-k7v8 |
+| 2027-01-03 17:07 -06:00 | Short | He Paid 10,000 Bitcoin for Two Pizzas | 2a2a86c1-d01a-4162-a5cc-28e9921c7841 | DONE youtu.be/Azu9MtNoT5Q |
