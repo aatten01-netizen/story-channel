@@ -259,8 +259,9 @@
      {
       "who": "buck",
       "x": 960,
-      "act": "cheer",
-      "size": 1.3
+      "act": "idle",
+      "size": 1.15,
+      "face": "happy"
      }
     ],
     "fx": [

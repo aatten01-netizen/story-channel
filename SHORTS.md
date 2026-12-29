@@ -11,7 +11,7 @@
 | 2026-12-25 | He Tried to Get a Fighter Jet From Pepsi | scheduled Dec 25 5:07 PM CT, post 8aa2380c |
 | 2026-12-28 | The Speech That Wiped Out £500 Million | moved from Dec 26 (never went up); scheduled Dec 28 5:07 PM CT, post cc4045fd, youtu.be/-qLWfEm4sC8 |
 | 2026-12-29 | Kodak Invented the Digital Camera. Then Hid It. | moved from Dec 27 (never went up); scheduled Dec 29 5:07 PM CT, post 693f0c4c, youtu.be/PeZknJ-m6J8 |
-| 2026-12-30 | This Company Lost $440 Million in 45 Minutes | built Dec 27; vidIQ draft for 5:07 PM CT (see LOG) |
+| 2026-12-30 | This Company Lost $440 Million in 45 Minutes | scheduled Dec 30 5:07 PM CT, post d5e93572, youtu.be/6j6HqwLieIw |
 | 2026-12-31 | An Iced Tea Company Added 'Blockchain' to Its Name | built Dec 27; vidIQ draft for 5:07 PM CT (see LOG) |
 | 2027-01-01 | Ford Spent Years on a Car Nobody Wanted | built Dec 27; vidIQ draft for 5:07 PM CT (see LOG) |
 | 2027-01-02 | They Paid $1.7 Billion for Snapple. Sold It for $300 Million. | built Dec 27; vidIQ draft for 5:07 PM CT (see LOG) |

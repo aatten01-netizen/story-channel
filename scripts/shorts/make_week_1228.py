@@ -81,7 +81,7 @@ icedtea = dict(meta=dict(title="An Iced Tea Company Added 'Blockchain' to Its Na
     S("So they make a change.", "board", [P("ceo", 960, "think", size=1.3)], [], pause=.15),
     S("New name. Long Blockchain.", "board", [P("ceo", 960, "point", size=1.3)], [W("LONG|BLOCKCHAIN", .25, Y, size=180)]),
     S("Same company. Still mostly selling iced tea.", "grocery", [P("man", 960, "hold", item="cola")], [A("juice", 760, 760, 50), A("juice", 1180, 760, 50)]),
-    S("The next morning the stock jumps about two hundred percent.", "wallst", [P("buck", 960, "cheer", size=1.3)], [dict(k="chart", kind="up", box=[700, -330, 520, 330], at=.1), N(200, "+", "%", at=.5, col="#2FAE7B")], cap="The next morning the stock jumps about 200%."),
+    S("The next morning the stock jumps about two hundred percent.", "wallst", [P("buck", 960, "idle", face="happy")], [dict(k="chart", kind="up", box=[700, -330, 520, 330], at=.1), N(200, "+", "%", at=.5, col="#2FAE7B")], cap="The next morning the stock jumps about 200%."),
     S("In one day. Off one word.", "burstblue", [], [A("coin", 960, 620, 120), ST("ONE WORD", .3, 180)]),
     S("Their plan? Buy a thousand bitcoin mining machines.", "office", [P("ceo", 960, "talk", face="smug", size=1.3)], [A("server", 1240, 700, 60), N(1000, "", " MACHINES", at=.3, col=Y)], cap="Their plan? Buy 1,000 bitcoin mining machines."),
     S("That deal never happened.", "office", [P("ceo", 960, "shrug", size=1.3)], [ST("NEVER HAPPENED", .35, 140)]),

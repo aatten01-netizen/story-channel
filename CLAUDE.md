@@ -8,3 +8,4 @@
   current (price, who pays, what's missing before the first dollar, fastest next step), add a dated LOG.md line,
   commit and push. End the reply with "$: <project> - <closest step to first dollar>".
 - Not part of Andy's four companies (Bedrock Ag, Keel, discipline, small business). Never link to them.
+- If NEXT-WEEK.md covers the dates you are making, follow its lineup instead of picking your own topics.
