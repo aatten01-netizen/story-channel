@@ -213,3 +213,21 @@ ANIMATION: follow the ANIMATION UPGRADE list in the bot prompt: real cartoon peo
 PUBLISHING: the free vidIQ plan uploads only 3 YouTube videos a day. Create every post as a vidIQ draft with its publishAt; a separate daily task publishes up to 3 pending drafts each night. Never upgrade or pay.
 
 YEARS (Andy, Dec 21): years must be spoken the way people say them ("nineteen ninety-nine", "two thousand five", "twenty twenty-one", "the nineteen nineties"). toon_video.py speak_years() does this for the voice automatically; never write years as words in captions, and listen to every year in a finished video.
+
+## FIRST 3 SECONDS (Dec 28, 2026; newest, wins over older Shorts rules)
+The Shorts feed is a swipe test, so the opening decides most of it. Looked at frame by frame, our first shot sits almost
+still for about 3 seconds in most Shorts, and the number often shows up a second or more late. Fix both:
+- Something big moves in the first half second (object drops in, person runs in, money flies off, door slams). No standing still.
+- The famous name OR the money number is on screen in frame 1. Counts that start at zero hide it: show the final number at once.
+- First cut by 2.0 seconds. First sentence is 10 words or fewer and holds the brand and the mistake. Don't open on a year.
+- The first frame must make sense with the sound off.
+- Make two openings for each Short, compare stills at 0.0, 0.5, 1.0 and 2.0 seconds, keep the better one, and log which style won
+  (A = person reacting, B = object or money moving).
+- Long videos: YouTube recommends Shorts and long videos separately, so a Short doing well won't lift a long video by itself.
+  Mention the longer story in the Short's last line. Andy can add the "related video" link in YouTube Studio.
+- JUDGE BY: engaged views / views (best three so far: 52-60%), average percent watched, and views at the same age.
+  Under 45% engaged = the opening failed. Under 65% watched = the middle dragged. Write one line in LOG.md each Sunday.
+
+## PUBLISH QUEUE (Dec 28, 2026)
+Every vidIQ draft you create gets a WAITING row in PUBLISH-QUEUE.md (time with offset, type, title, full postId) in the same run,
+and DONE plus the link once it is published. The nightly task reads only that file. A draft with no row never goes up.
