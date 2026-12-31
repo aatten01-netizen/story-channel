@@ -143,11 +143,33 @@ def build(path, short=False):
     size = (1080, 1920) if short else (1920, 1080)
     cores = os.cpu_count() or 2
     wavs = [vd / f"{i:03d}.wav" for i in range(len(scenes))]
-    voice.speak([s["say"] for s in scenes], wavs, clean, short)
+    ext = m.get("line_seconds")                                      # narrator recorded elsewhere: one length per line
+    if ext:
+        import numpy as np
+        for p, d, s in zip(wavs, ext, scenes):
+            with wave.open(str(p), "wb") as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(24000)
+                w.writeframes(np.zeros(int(d * 24000), np.int16).tobytes())
+            ws = s["say"].split()                                    # speech fills about the line minus a short tail
+            cost = [len(x) + 2 + (5 if x[-1] in ".?!" else 2 if x[-1] == "," else 0) for x in ws]
+            k, t, ts = (d - .12) / sum(cost), .04, []
+            for c in cost:
+                ts.append((t, t + c * k))
+                t += c * k
+            p.with_suffix(".json").write_text(json.dumps({"key": "external", "words": ts}))
+    else:
+        voice.speak([s["say"] for s in scenes], wavs, clean, short)
     if "--voice-only" in sys.argv:
         return out
     beats = [voice.beat_after(sc, scenes[i + 1] if i + 1 < len(scenes) else None, short) for i, sc in enumerate(scenes)]
     frames = [max(8, round((secs(p) + b) * FPS)) for p, b in zip(wavs, beats)]
+    if ext:                                                          # cut on the narrator's own line starts, no drift
+        at = [0]
+        for d in ext:
+            at.append(at[-1] + d)
+        frames = [round(b * FPS) - round(a * FPS) for a, b in zip(at, at[1:])]
     if short:
         scenes[0]["toon"]["_open"] = True
         for s, p in zip(scenes, wavs):
@@ -166,6 +188,8 @@ def build(path, short=False):
         seg = parts[-1].astype(np.float32) / 32768
         rms = [float(np.sqrt(np.mean(seg[j:j + hop] ** 2))) if len(seg[j:j + hop]) else 0 for j in range(0, len(seg), hop)]
         top = max(rms + [1e-4])
+        if ext:
+            continue
         scenes[i]["toon"]["_env"] = [round(min(1, r / (top * .7)), 2) for r in rms]
     with wave.open(str(out / "voice.wav"), "wb") as w:
         w.setnchannels(1)
@@ -187,6 +211,8 @@ def build(path, short=False):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(out / "mix.wav"), "-af", "ebur128", "-f", "null", "-"],
                        capture_output=True, text=True).stderr
     lufs = float(r[r.rindex("I:") + 2:].split()[0])
+    if ext:
+        lufs = -14 + max(0, lufs + 27)                               # effects and music only: keep them under the narrator
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out / "mix.wav"), "-af",
                     f"volume={-14 - lufs:.2f}dB,alimiter=limit=0.84:attack=4:release=80:level=false,aresample=48000",
                     str(out / "audio.wav")], check=True)

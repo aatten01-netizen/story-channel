@@ -248,3 +248,10 @@ Use: something goes wrong in the first second; Buck stars in every Short (same c
 one a day; AI label on; not made for kids. Under 70% "viewed" in YouTube Studio = the opening failed; people leaving halfway = the story did.
 Same story with a new coat of paint gets channels demonetized as repetitive: never reuse a script shape two days running.
 Don't use: fake "real photo" endings or made-up stories passed off as true. This channel's promise is that every story is real.
+
+## NARRATOR: ROGER (Andy picked him Dec 31, 2026; replaces every Kokoro voice, he says those all sound AI)
+- Roger is an ElevenLabs voice in vidIQ, voiceId CwhRBWXzGAHq8TQ4Fs17. One Short = 14 credits. Bots: don't spend credits on your own; Andy approves the plan first.
+- Record with vidiq_voiceover_generate scriptLines (one per shot), copy each durationSeconds into meta.line_seconds, build with
+  toon_video.py --short: the video then carries only effects and music, cut to Roger's lines. Then his recording gets mixed on top.
+- Mixing is free once assets.vidiq.com is on Andy's allowed domains; through vidiq_compose it costs about 15 more credits a Short.
+- ready/shorts/2027-01-06-new-coke-roger/ has NO narration yet. Don't upload it. Recording: job_b44185fd-912f-4871-bd76-82b7360e827a.
