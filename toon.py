@@ -1225,6 +1225,63 @@ def i_invoice(c, x, y, u):
 ITEMS = dict(invoice=i_invoice, pizza=i_pizza, coin=i_coin, server=i_server, car=i_car, juice=i_juice, probe=i_probe, tape=i_tape, keyboard=i_keyboard, oldpc=i_oldpc, decanter=i_decanter, ring=i_ring, camera=i_camera, film=i_film, pipe=i_pipe, bill=i_bill, vacuum=i_vacuum, drive=i_drive, cola=i_cola, trash=i_trash, ticket=i_ticket, phone=i_phone, cash=i_cash, box=i_box, paper=i_paper, cards=i_cards, parcel=i_parcel, bag=i_bag)
 
 
+# ---------- shot presets (ANIMATION UPGRADE step 3, Dec 30): "shot": "wide" | "medium" | "close" | "push" ----------
+# Used only when a scene has no "cam". The camera finds the first person's final spot and frames the face, so a
+# punchline can cut wide -> close without hand-picked numbers. "push" is a slow, strong push from medium to close.
+SHOT_Z = {"wide": (1.0, 1.05, 0), "medium": (1.28, 1.38, 110), "close": (1.75, 1.88, 65), "push": (1.25, 1.8, 65)}
+
+
+def shot_cam(sc):
+    kind = sc.get("shot")
+    if kind not in SHOT_Z:
+        return None
+    z1, z2, up = SHOT_Z[kind]
+    if kind == "wide" or not sc.get("cast"):
+        return [960, 540, z1, 960, 540, z2]
+    a = sc["cast"][0]
+    x = a["x"][-1] if isinstance(a.get("x"), list) else a.get("x", 960)
+    s = a.get("size", 1)
+    y = 900 - 400 * s + up                                          # head sits ~400*size above the ground
+    x = min(max(x, 960 - 960 * (1 - 1 / z2)), 960 + 960 * (1 - 1 / z2))
+    return [x, y + 15, z1, x, y, z2]
+
+
+def i_toybox(c, x, y, u):
+    """a plain boxed space toy (no real characters): window box, a little silver rocket inside"""
+    rect(c, x - u * 1.0, y - u * 1.5, u * 2.0, u * 3.0, "#2F6DB5", r=u * .1, line=5)
+    rect(c, x - u * .75, y - u * 1.05, u * 1.5, u * 1.9, "#BFE9FF", r=u * .06, line=4)
+    poly(c, [(x, y - u * .9), (x + u * .28, y - u * .3), (x + u * .28, y + u * .45), (x - u * .28, y + u * .45), (x - u * .28, y - u * .3)], "#C3CCD4", 4)
+    poly(c, [(x - u * .28, y + u * .1), (x - u * .55, y + u * .6), (x - u * .28, y + u * .45)], "#D9483B", 3)
+    poly(c, [(x + u * .28, y + u * .1), (x + u * .55, y + u * .6), (x + u * .28, y + u * .45)], "#D9483B", 3)
+    circ(c, x, y - u * .2, u * .12, "#2F6DB5", 3)
+    rect(c, x - u * 1.0, y - u * 1.5, u * 2.0, u * .38, "#FFD84D", r=u * .1, line=4)
+    text(c, "SPACE TOY", x, y - u * 1.28, u * .26, "#15151A", bold=True)
+    rect(c, x - u * 1.0, y + u * 1.05, u * 2.0, u * .45, "#D9483B", r=u * .1, line=4)
+
+
+def i_candy(c, x, y, u):
+    """a bag of plain candy pieces (no brand), a few spilling out"""
+    poly(c, [(x - u * .9, y - u * 1.1), (x + u * .9, y - u * 1.1), (x + u * 1.0, y + u * .9), (x - u * 1.0, y + u * .9)], "#E8A33D", 5)
+    rect(c, x - u * .95, y - u * 1.3, u * 1.9, u * .3, "#B5532E", r=4, line=4)
+    text(c, "CANDY", x, y - u * .35, u * .42, "#FFFFFF", bold=True)
+    for i, (dx, dy, col) in enumerate(((-.5, .35, "#D9483B"), (0, .5, "#FFD84D"), (.5, .35, "#7A3E1D"), (1.3, .95, "#D9483B"), (1.65, .8, "#FFD84D"))):
+        circ(c, x + dx * u, y + dy * u, u * .2, col, 3)
+
+
+def i_search(c, x, y, u):
+    """a 1990s web page with a plain search box (no real logo)"""
+    rect(c, x - u * 1.6, y - u * 1.1, u * 3.2, u * 2.2, "#FFFFFF", r=u * .1, line=5)
+    rect(c, x - u * 1.6, y - u * 1.1, u * 3.2, u * .32, "#9AA7B2", r=u * .1, line=4)
+    for i, col in enumerate(("#D9483B", "#FFD84D", "#2FAE7B")):
+        circ(c, x - u * 1.4 + i * u * .22, y - u * .94, u * .07, col, 0)
+    text(c, "SEARCH", x, y - u * .35, u * .4, "#2F6DB5", bold=True)
+    rect(c, x - u * 1.2, y + u * .05, u * 2.4, u * .38, "#F4F1EA", r=u * .18, line=4)
+    rect(c, x - u * .45, y + u * .6, u * .9, u * .32, "#2F6DB5", r=u * .1, line=3)
+
+
+ITEMS.update(toybox=i_toybox, candy=i_candy, search=i_search)
+
+
 # ---------- effects. world=True ones move with the camera ----------
 def f_prop(c, f, t, k, p):
     """{"k":"prop","art":"bag","x","y","size"}: an item standing in the set"""
@@ -1779,7 +1836,7 @@ def frame(sc, t, dur, size=(W, H)):
     base = h / H if vertical else w / W
     MAXW[0] = 1330 if vertical else 1700
     name, night = sc.get("set", "living"), bool(sc.get("night"))
-    cam = list(sc.get("cam", [960, 540, 1.0, 960, 530, 1.07]))
+    cam = list(sc.get("cam") or shot_cam(sc) or [960, 540, 1.0, 960, 530, 1.07])
     if len(cam) == 3:
         cam = cam + [cam[0], cam[1], cam[2] * 1.06]
     q = ease(p) * .6 + p * .4

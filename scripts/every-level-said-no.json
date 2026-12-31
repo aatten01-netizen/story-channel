@@ -1,0 +1,3560 @@
+{
+ "meta": {
+  "title": "Every Level of Turning Down a Fortune",
+  "thumb_text": "HE SAID NO",
+  "description": "Yahoo said no to $44.6 billion. Excite passed on buying Google for under a million. These are six levels of turning down a fortune, from $800 for 10% of Apple to Microsoft's offer for Yahoo, all real, and the honest reason each no made sense that day.\n\nBuck says no on every level.\n\nCHAPTERS\n@@CH@@\n\nSources are listed below. General information, not financial or investment advice.",
+  "no_product": true,
+  "thumb_toon": {
+   "set": "burstred",
+   "cam": [
+    960,
+    540,
+    1.0,
+    960,
+    540,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "buck",
+     "x": 420,
+     "act": "shrug",
+     "size": 2.0,
+     "y": 1370,
+     "face": "smug"
+    }
+   ],
+   "fx": [
+    {
+     "k": "words",
+     "at": 0,
+     "t": "HE SAID NO",
+     "x": 1180,
+     "y": 200,
+     "size": 240,
+     "rot": -0.03,
+     "col": "#FFD84D"
+    },
+    {
+     "k": "words",
+     "at": 0,
+     "t": "TO $44.6 BILLION",
+     "x": 1180,
+     "y": 900,
+     "size": 190,
+     "rot": -0.02
+    }
+   ]
+  },
+  "tags": [
+   "every level of",
+   "turning down a fortune",
+   "yahoo microsoft",
+   "excite google",
+   "blockbuster netflix",
+   "ronald wayne",
+   "reeses pieces",
+   "star wars merchandise",
+   "biggest business mistakes",
+   "true story",
+   "money mistakes"
+  ]
+ },
+ "sources": [
+  "Microsoft, Microsoft proposes acquisition of Yahoo! for $31 per share (62% premium, Feb 1, 2008) - https://news.microsoft.com/source/2008/02/01/microsoft-proposes-acquisition-of-yahoo-for-31-per-share",
+  "ITPro, Timeline: how Microsoft and Yahoo nearly got together ($44.6 billion offer Feb 1, 2008; rejected Feb 11) - https://www.itpro.com/194529/timeline-how-microsoft-and-yahoo-nearly-got-together",
+  "Computerworld, Yahoo rejects Microsoft offer, says it undervalues company (Feb 2008) - https://www.computerworld.com/article/1583320/yahoo-rejects-microsoft-offer-says-it-undervalues-company.html",
+  "Axios, What Verizon paid for AOL and Yahoo ($4.83B announced, cut to $4.48B) - https://www.axios.com/2021/05/04/verizon-aol-yahoo-valuations",
+  "TechCrunch, Verizon to buy Yahoo's core business for $4.83 billion (2016) - https://techcrunch.com/2016/07/25/verizon-to-buy-yahoos-core-business-for-4-83-billion/",
+  "CNBC, Dot-com bubble CEO: why I passed on buying Google (George Bell, 1999, 'I chose culture over opportunity') - https://www.cnbc.com/2015/03/02/dotcom-bubble-ceo-why-i-passed-on-buying-google.html",
+  "TechCrunch, When Google wanted to sell to Excite for under $1 million and they passed (2010) - https://techcrunch.com/2010/09/29/google-excite/",
+  "Fortune, Excite passed up buying Google for $750,000 in 1999 - https://fortune.com/2010/09/29/excite-passed-up-buying-google-for-750000-in-1999/",
+  "Fortune, Apple cofounder Ronald Wayne sold his 10% stake for $800 in 1976 - https://fortune.com/2025/12/12/apple-cofounder-ronald-wayne-sold-10-percent-stake-early-today-worth-400-billion-steve-jobs-steve-wozniak/",
+  "Wikipedia, Ronald Wayne (first logo, partnership agreement, sold after 12 days, later $1,500) - https://en.wikipedia.org/wiki/Ronald_Wayne",
+  "Yahoo Finance, Apple cofounder says he doesn't regret selling his stake for $800 - https://finance.yahoo.com/markets/stocks/articles/apple-co-founder-says-doesn-165500440.html",
+  "TIME, Dividends: How Sweet It Is (1982, Reese's Pieces sales up 65%) - https://content.time.com/time/subscriber/article/0,33009,922960,00.html",
+  "Snopes, Say No to E.T.? (Mars declined, Hershey's $1 million promotion) - https://www.snopes.com/fact-check/say-no-to-et/",
+  "Fortune, Netflix cofounder Marc Randolph recalls Blockbuster rejecting the chance to buy it ($50 million, 2000) - https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+  "Newsweek fact check, did Blockbuster turn down a chance to buy Netflix for $50 million - https://newsweek.com/fact-check-did-blockbuster-turn-downchance-buy-netflix-50-million-1575557",
+  "Yahoo Finance, Blockbuster refused to buy Netflix and went broke a decade later (bankruptcy 2010, one store left in Bend) - https://au.finance.yahoo.com/news/blockbuster-refused-buy-netflix-went-broke-decade-later-001954645.html",
+  "Slashfilm, The Star Wars business decision that quietly changed Hollywood ($500,000 less pay for merchandising rights; Disney $4B, 2012) - https://www.slashfilm.com/2181632/star-wars-business-decision-toy-rights-changed-hollywood/",
+  "Business Insider, How Star Wars made George Lucas worth billions (merchandise and sequel rights) - https://businessinsider.in/entertainment/how-star-wars-made-george-lucas-worth-billions/slidelist/50046505.cms"
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false,
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "Yahoo said no to forty four point six billion dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 700,
+      "act": "shrug",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0,
+      "t": "$44,600,000,000",
+      "y": 200,
+      "size": 150,
+      "col": "#FFD84D"
+     },
+     {
+      "k": "stamp",
+      "at": 0.45,
+      "t": "NO",
+      "x": 1350,
+      "y": 560,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     540,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Eight years later, it sold its main business for under five billion.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "UNDER $5 BILLION",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "push"
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And back in nineteen ninety nine, another company could've bought all of Google for under a million dollars. It passed.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 700,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.1,
+      "art": "search",
+      "x": 1380,
+      "y": 420,
+      "size": 90
+     },
+     {
+      "k": "words",
+      "at": 0.5,
+      "t": "UNDER $1 MILLION",
+      "y": 940,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "These are six levels of turning down a fortune. Every one of them really happened.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "6 LEVELS. ALL REAL.",
+      "y": 170
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "This is Buck. Buck gets offered a fortune on every level. And Buck keeps saying no.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.1,
+      "x": 960,
+      "y": 948,
+      "t": "BUCK",
+      "size": 46
+     },
+     {
+      "k": "bubble",
+      "at": 0.55,
+      "t": "No thanks.",
+      "x": 1300,
+      "y": 330
+     }
+    ],
+    "shot": "medium"
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And here's the part nobody tells you. Almost every one of these no's made sense on the day it was said.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "IT MADE SENSE",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "close"
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level one. The partner.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burst",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 1,
+      "t": "THE PARTNER"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nineteen seventy six. Two young guys are starting a computer company in California.",
+   "pause": 0.12,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son",
+      "x": 620,
+      "act": "type"
+     },
+     {
+      "who": "son2",
+      "x": 980,
+      "act": "talk",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "1976",
+      "t": "CA",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "k": "prop",
+      "at": 0.2,
+      "art": "oldpc",
+      "x": 1400,
+      "y": 520,
+      "size": 90
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They bring in a third partner. He's forty one, the grown up in the room.",
+   "pause": 0.12,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "man",
+      "x": [
+       300,
+       820
+      ],
+      "act": "walk",
+      "then": "wave"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.5,
+      "x": 1300,
+      "y": 360,
+      "t": "AGE 41"
+     }
+    ],
+    "cam": [
+     880,
+     600,
+     1.05,
+     860,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "You know the two young guys. Steve Jobs and Steve Wozniak. The third man is Ronald Wayne.",
+   "pause": 0.12,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son",
+      "x": 520,
+      "act": "type"
+     },
+     {
+      "who": "son2",
+      "x": 880,
+      "act": "talk",
+      "flip": true
+     },
+     {
+      "who": "man",
+      "x": 1300,
+      "act": "wave",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.2,
+      "x": 520,
+      "y": 330,
+      "t": "JOBS"
+     },
+     {
+      "k": "tag",
+      "at": 0.4,
+      "x": 880,
+      "y": 330,
+      "t": "WOZNIAK"
+     },
+     {
+      "k": "tag",
+      "at": 0.6,
+      "x": 1300,
+      "y": 330,
+      "t": "WAYNE"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He draws their very first logo and writes up the partnership papers.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "type"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 760,
+      "w": 520
+     },
+     {
+      "k": "doc",
+      "at": 0.3,
+      "x": 1380,
+      "y": 460,
+      "w": 520,
+      "title": "PARTNERSHIP",
+      "rows": [
+       "Partner 1: 45%",
+       "Partner 2: 45%",
+       "Partner 3: 10%"
+      ]
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "For that, he gets ten percent of the company. That company is Apple.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "man",
+      "x": 820,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.35,
+      "t": "10% OF APPLE",
+      "y": 190,
+      "size": 180,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "push",
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But there's a catch. If the company runs up debts, every partner can be on the hook.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.45,
+      "t": "DEBTS",
+      "x": 1330,
+      "y": 480,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And he's the one who has a house and savings to lose.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.4,
+      "t": "That's everything I own.",
+      "x": 1250,
+      "y": 300,
+      "w": 420
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So twelve days in, he walks away. His ten percent goes back for eight hundred dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "man",
+      "x": 430,
+      "act": "give"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 800,
+      "label": "for 10% of Apple",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     },
+     {
+      "k": "fly",
+      "at": 0.3,
+      "path": [
+       880,
+       560,
+       1500,
+       420
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A little later he signs away any other claim for fifteen hundred more.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 430,
+      "act": "hold",
+      "item": "paper"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0.1,
+      "to": 1500,
+      "label": "to sign away any claim",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ten percent of Apple today would be worth hundreds of billions of dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "HUNDREDS OF BILLIONS",
+      "y": 540,
+      "size": 170,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And he says he doesn't regret it. With what he knew that day, getting out looked like the safe move.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "man",
+      "x": 820,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "THE SAFE MOVE",
+      "y": 190
+     }
+    ],
+    "shot": "close",
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He was protecting his house. Hard to call that dumb.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Buck's version? A buddy asks him to go halves on a food truck. Buck says no, because he's got rent due.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 700,
+      "act": "phone",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.3,
+      "t": "Halves on a food truck?",
+      "x": 1150,
+      "y": 320,
+      "w": 420
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Most of the time, that's the right call. Most food trucks aren't Apple. That's what makes this so hard.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "MOST AREN'T APPLE",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now let's go bigger.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point"
+     }
+    ],
+    "fx": [],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 1",
+     "$800"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level two. The search engine.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 2,
+      "t": "THE SEARCH ENGINE"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nineteen ninety nine. The internet is booming, and one of the hottest websites around is called Excite.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 760,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "1999",
+      "t": "WEB",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "k": "prop",
+      "at": 0.25,
+      "art": "search",
+      "x": 1380,
+      "y": 420,
+      "size": 90
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two grad students have built a better way to search. They call it Google.",
+   "pause": 0.12,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son",
+      "x": 620,
+      "act": "type"
+     },
+     {
+      "who": "son2",
+      "x": 980,
+      "act": "point",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.1,
+      "art": "oldpc",
+      "x": 1400,
+      "y": 520,
+      "size": 90
+     },
+     {
+      "k": "words",
+      "at": 0.5,
+      "t": "GOOGLE",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Their names are Larry Page and Sergey Brin. They're students at Stanford, running it out of a tiny office.",
+   "pause": 0.12,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son",
+      "x": 620,
+      "act": "type"
+     },
+     {
+      "who": "son2",
+      "x": 980,
+      "act": "talk",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.2,
+      "x": 620,
+      "y": 330,
+      "t": "PAGE"
+     },
+     {
+      "k": "tag",
+      "at": 0.45,
+      "x": 980,
+      "y": 330,
+      "t": "BRIN"
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And they want to sell it. They offer the whole thing to Excite.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son",
+      "x": 1300,
+      "act": "talk",
+      "flip": true
+     },
+     {
+      "who": "boss",
+      "x": 620,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 620,
+      "w": 480
+     },
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "Want to buy us?",
+      "x": 1300,
+      "y": 280
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The price got talked down to about seven hundred fifty thousand dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 750000,
+      "label": "for all of Google, 1999"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Excite's boss said no.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.3,
+      "t": "NO",
+      "x": 1380,
+      "y": 480,
+      "size": 200
+     }
+    ],
+    "shot": "close",
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Here's his side. Google's founders said Excite would have to rip out its own search and put in theirs.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 760,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.25,
+      "x": 1380,
+      "y": 460,
+      "w": 540,
+      "title": "THE DEAL",
+      "rows": [
+       "Rip out Excite search",
+       "Put in Google"
+      ]
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "His team had built that search. He later said, I chose culture over opportunity.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 760,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "I chose culture over opportunity.",
+      "x": 1250,
+      "y": 300,
+      "w": 480
+     }
+    ],
+    "shot": "wide",
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Excite went bankrupt a couple of years later. Google is now worth trillions.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 820,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "TRILLIONS",
+      "y": 190,
+      "size": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Picture having that on your resume. The guy who could've owned Google for less than a house.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "LESS THAN A HOUSE",
+      "y": 190
+     }
+    ],
+    "shot": "close",
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Seven hundred fifty grand. A lot of people pay that for a house today.",
+   "pause": 0.3,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 430,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0.1,
+      "to": 750000,
+      "label": "all of Google",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But in nineteen ninety nine, search looked like a side feature, not the whole business. Next, candy.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 2",
+     "$750,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level three. The candy.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 3,
+      "t": "THE CANDY"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nineteen eighty two. A movie studio is making a film about a kid who finds a lost alien.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "1982",
+      "t": "FILM",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "k": "tv",
+      "at": 0.2,
+      "x": 1380,
+      "y": 620,
+      "t": "1982"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In one scene, the kid leaves a trail of candy to lead the alien home. They want M and M's.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": [
+       300,
+       900
+      ],
+      "act": "walk",
+      "then": "give"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.2,
+      "art": "candy",
+      "x": 1350,
+      "y": 700,
+      "size": 70
+     }
+    ],
+    "cam": [
+     880,
+     600,
+     1.05,
+     860,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The company that makes M and M's says no.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.3,
+      "t": "NO",
+      "x": 1380,
+      "y": 480,
+      "size": 200
+     }
+    ],
+    "shot": "close",
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So the studio goes to Hershey, and its Reese's Pieces get the part.",
+   "pause": 0.12,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "her",
+      "x": 760,
+      "act": "hold",
+      "item": "candy",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "REESE'S PIECES",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Reese's Pieces weren't new. They'd been around since nineteen seventy eight. Hardly anybody talked about them.",
+   "pause": 0.12,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.2,
+      "art": "candy",
+      "x": 1380,
+      "y": 420,
+      "size": 90
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Hershey agreed to put about a million dollars of advertising behind the movie.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 1000000,
+      "label": "of ads for the movie"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then the movie comes out. And it's the biggest movie of the year.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "man",
+      "x": 600,
+      "act": "cheer",
+      "face": "happy"
+     },
+     {
+      "who": "her",
+      "x": 1000,
+      "act": "cheer",
+      "face": "happy"
+     },
+     {
+      "who": "son",
+      "x": 1400,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "crowd",
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Within weeks, Reese's Pieces sales jumped about sixty five percent.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "+65%",
+      "y": 540,
+      "size": 260,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "A candy most people had barely noticed was suddenly everywhere.",
+   "pause": 0.3,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "her",
+      "x": 760,
+      "act": "hold",
+      "item": "candy",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.2,
+      "art": "candy",
+      "x": 1380,
+      "y": 420,
+      "size": 90
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All from one candy trail in one movie. And M and M's watched it happen.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "ONE CANDY TRAIL",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "push",
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Why say no? Nobody knew this was going to be a hit. It was a strange little movie about an alien.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "NOBODY KNEW",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 3",
+     "$1,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level four. The DVD company.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 4,
+      "t": "THE DVD COMPANY"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two thousand. Friday night means a trip to the video store, and the biggest name is Blockbuster.",
+   "pause": 0.12,
+   "toon": {
+    "set": "videostore",
+    "cast": [
+     {
+      "who": "her",
+      "x": 620,
+      "act": "hold",
+      "item": "tape"
+     },
+     {
+      "who": "buck",
+      "x": 1100,
+      "act": "idle",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "2000",
+      "t": "TX",
+      "x": 330,
+      "y": 330
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Netflix is a tiny company mailing DVDs in envelopes. And it's losing money.",
+   "pause": 0.12,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "son",
+      "x": 760,
+      "act": "hold",
+      "item": "parcel"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.45,
+      "t": "LOSING MONEY",
+      "y": 190
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Its founders are Reed Hastings and Marc Randolph. Blockbuster has thousands of stores.",
+   "pause": 0.12,
+   "toon": {
+    "set": "videostore",
+    "cast": [
+     {
+      "who": "son",
+      "x": 620,
+      "act": "talk"
+     },
+     {
+      "who": "man",
+      "x": 950,
+      "act": "idle",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.3,
+      "x": 1400,
+      "y": 360,
+      "t": "THOUSANDS OF STORES"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Its founders fly to Dallas to pitch Blockbuster's boss.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son",
+      "x": [
+       300,
+       1200
+      ],
+      "act": "walk",
+      "then": "talk",
+      "flip": true
+     },
+     {
+      "who": "ceo",
+      "x": 620,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 620,
+      "w": 480
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Their price for the whole company? Fifty million dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 50000000,
+      "label": "for all of Netflix"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One founder later wrote that the Blockbuster boss was trying not to laugh.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "bubble",
+      "at": 0.4,
+      "t": "Ha. No.",
+      "x": 1150,
+      "y": 330
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They flew home with nothing.",
+   "pause": 0.12,
+   "toon": {
+    "set": "prairie",
+    "cast": [
+     {
+      "who": "son",
+      "x": [
+       500,
+       1300
+      ],
+      "act": "walk",
+      "face": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "plane",
+      "at": 0.2
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "night": true,
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then Netflix moved to streaming, and people stopped driving to the video store.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "sit",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tv",
+      "at": 0.15,
+      "x": 1380,
+      "y": 620,
+      "t": "DVD"
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In twenty ten, Blockbuster filed for bankruptcy. Netflix is now worth hundreds of billions.",
+   "pause": 0.12,
+   "toon": {
+    "set": "court",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 820,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.4,
+      "t": "BANKRUPT",
+      "x": 1330,
+      "y": 460,
+      "size": 140
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Out of thousands of Blockbuster stores, one is left. In Bend, Oregon.",
+   "pause": 0.3,
+   "toon": {
+    "set": "videostore",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "wave"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.3,
+      "x": 960,
+      "y": 360,
+      "t": "1 STORE LEFT"
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Buck still has a Blockbuster card somewhere. It's worth exactly nothing.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "hold",
+      "item": "cards"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.35,
+      "x": 1350,
+      "y": 380,
+      "t": "LATE FEES: $0"
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Fair to Blockbuster, though. Fifty million for a company that was losing money sounded like a lot.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "SOUNDED LIKE A LOT",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 4",
+     "$50,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level five. The toys.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 5,
+      "t": "THE TOYS"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now flip it around. This time the studio is the one saying no, and it doesn't even know it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Because sometimes the person saying no doesn't even know there's a fortune on the table.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "think"
+     }
+    ],
+    "fx": [],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The mid nineteen seventies. A young director wants to make a big space movie.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 760,
+      "act": "talk",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "1970s",
+      "t": "FILM",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "k": "prop",
+      "at": 0.25,
+      "art": "toybox",
+      "x": 1380,
+      "y": 420,
+      "size": 90
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The studio has doubts. Space movies weren't a sure thing.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "desk",
+      "at": 0,
+      "x": 760,
+      "w": 520
+     },
+     {
+      "k": "bubble",
+      "at": 0.35,
+      "t": "Space? Really?",
+      "x": 1280,
+      "y": 300
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The studio is Twentieth Century Fox.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "idle"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.2,
+      "x": 1350,
+      "y": 380,
+      "t": "20TH CENTURY FOX"
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So he makes them a deal. He'll take about half a million dollars less in pay.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "man",
+      "x": 430,
+      "act": "give"
+     }
+    ],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0.1,
+      "to": 500000,
+      "label": "less in his director's pay",
+      "x": 1250,
+      "y": 380,
+      "size": 150
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1,
+     960,
+     550,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In return, he keeps the rights to the toys and merchandise, and the sequels.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "man",
+      "x": 520,
+      "act": "hold",
+      "item": "toybox",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.25,
+      "x": 1380,
+      "y": 420,
+      "title": "HE KEEPS",
+      "rows": [
+       "Toys",
+       "Merchandise",
+       "Sequels"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The studio says yes. Movie toys hardly ever made real money back then.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.4,
+      "t": "DEAL",
+      "x": 1330,
+      "y": 480,
+      "size": 150
+     }
+    ],
+    "shot": "close",
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The movie was Star Wars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.15,
+      "t": "STAR WARS",
+      "y": 540,
+      "size": 230,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.08
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The toys sold like crazy, for years and years, and the money went to his company.",
+   "pause": 0.12,
+   "toon": {
+    "set": "shop",
+    "cast": [
+     {
+      "who": "son",
+      "x": 620,
+      "act": "cheer",
+      "item": "toybox",
+      "face": "happy"
+     },
+     {
+      "who": "girl",
+      "x": 1100,
+      "act": "cheer",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "at": 0.1,
+      "art": "toybox",
+      "x": 1500,
+      "y": 420,
+      "size": 80
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In twenty twelve, Disney bought his company for about four billion dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 4000000000,
+      "label": "Disney buys Lucasfilm, 2012"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The studio saved half a million dollars on his paycheck. That's the whole deal.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "THAT'S THE WHOLE DEAL",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "push",
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Nobody had sold toys like that before. The studio wasn't dumb. It just couldn't see it coming.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 5",
+     "$4,000,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Level six. The giant.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "level",
+      "at": 0,
+      "n": 6,
+      "t": "THE GIANT"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two thousand eight. Yahoo is one of the biggest names on the internet.",
+   "pause": 0.12,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "cheer",
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "date",
+      "at": 0.05,
+      "top": "FEB 2008",
+      "t": "1",
+      "x": 330,
+      "y": 330
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Microsoft makes an offer to buy the whole company. Forty four point six billion dollars.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "$44.6 BILLION",
+      "y": 540,
+      "size": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That's more than sixty percent above what Yahoo's stock was worth the day before.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.25,
+      "t": "+62% OVER THE STOCK PRICE",
+      "y": 540,
+      "size": 130,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.06
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ten days later, Yahoo's board says no. They say the offer is too low.",
+   "pause": 0.12,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "talk"
+     },
+     {
+      "who": "boss",
+      "x": 1250,
+      "act": "shrug",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.45,
+      "t": "TOO LOW",
+      "x": 1000,
+      "y": 170,
+      "size": 120
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Too low. Forty four billion dollars was too low.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "TOO LOW?",
+      "y": 190,
+      "size": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "close",
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Microsoft kept pushing for a few months. Then in May it walked away.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "boss",
+      "x": [
+       600,
+       1500
+      ],
+      "act": "walk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "at": 0.5,
+      "t": "WALKED AWAY",
+      "x": 960,
+      "y": 300,
+      "size": 120
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then Google kept winning search, and people spent their time on Facebook and their phones.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 760,
+      "act": "phone"
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "at": 0.2,
+      "kind": "crash",
+      "title": "YAHOO",
+      "box": [
+       1040,
+       200,
+       780,
+       440
+      ]
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In twenty sixteen, Verizon agreed to buy Yahoo's main business for four point eight three billion.",
+   "pause": 0.12,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "sad"
+     }
+    ],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0.2,
+      "x": 1380,
+      "y": 460,
+      "w": 540,
+      "title": "VERIZON DEAL",
+      "rows": [
+       "Yahoo's main business",
+       "$4.83 billion"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then the price got cut, to about four point four eight billion.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstred",
+    "cast": [],
+    "fx": [
+     {
+      "k": "count",
+      "at": 0,
+      "to": 4480000000,
+      "label": "final price"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.05
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That's about a tenth of what Microsoft offered.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "doc",
+      "at": 0,
+      "x": 960,
+      "y": 540,
+      "w": 900,
+      "s": 1.4,
+      "title": "SAME COMPANY, 8 YEARS APART",
+      "rows": [
+       "2008 offer: $44.6 billion",
+       "2016 sale: $4.48 billion"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1,
+     960,
+     540,
+     1.04
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "To be fair, Yahoo still owned a big stake in a Chinese company called Alibaba, and that wasn't part of the sale.",
+   "pause": 0.12,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 760,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "tag",
+      "at": 0.3,
+      "x": 1120,
+      "y": 420,
+      "t": "NOT IN THE SALE"
+     }
+    ],
+    "shot": "medium",
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But its main business, the one Microsoft wanted, sold for a fraction.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "A FRACTION",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "push",
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "In twenty oh eight, the board thought Yahoo was worth more. A lot of people agreed with them.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ],
+    "hud": [
+     "LEVEL 6",
+     "$44,600,000,000"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So let's line them up. Eight hundred dollars for ten percent of Apple.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 560,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.1,
+      "x": 1300,
+      "y": 420,
+      "title": "THE LADDER",
+      "rows": [
+       "1. Apple: $800"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   },
+   "chapter": "What they had in common"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Google for seven hundred fifty thousand. The movie candy for a million in ads.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 560,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0,
+      "x": 1300,
+      "y": 420,
+      "title": "THE LADDER",
+      "rows": [
+       "1. Apple: $800",
+       "2. Google: $750K",
+       "3. Candy: $1M"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Netflix for fifty million, the toys for half a million in pay, and Yahoo at forty four point six billion.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 560,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0,
+      "x": 1300,
+      "y": 420,
+      "title": "THE LADDER",
+      "rows": [
+       "3. Candy: $1M",
+       "4. Netflix: $50M",
+       "5. The toys",
+       "6. Yahoo: $44.6B"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Here's what they have in common. Every no had a real reason behind it.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstblue",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 480,
+      "act": "point"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.2,
+      "x": 1380,
+      "y": 420,
+      "title": "THE REASONS",
+      "rows": [
+       "Protect the house",
+       "Protect the team",
+       "Too strange",
+       "Too pricey",
+       "Toys don't sell",
+       "Too low"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Protect your house. Protect your team. The price is too high. The offer is too low.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 820,
+      "act": "think"
+     }
+    ],
+    "fx": [],
+    "shot": "medium"
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Those are the same reasons any of us would give.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "ANY OF US",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "close"
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Think about your own life. The job you didn't take. The house you didn't buy. The stock somebody told you about.",
+   "pause": 0.12,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 480,
+      "act": "think"
+     }
+    ],
+    "fx": [
+     {
+      "k": "list",
+      "at": 0.2,
+      "x": 1380,
+      "y": 420,
+      "title": "YOUR NO'S",
+      "rows": [
+       "The job",
+       "The house",
+       "The stock tip"
+      ]
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Most of those no's were probably right. A few weren't. You just can't tell which ones on the day.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "YOU CAN'T TELL",
+      "y": 190,
+      "col": "#FFD84D"
+     }
+    ],
+    "shot": "close"
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "What they couldn't see was the future. And you only find out which no was the big one years later.",
+   "pause": 0.3,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "talk"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.4,
+      "t": "YEARS LATER",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Which one would you have said yes to? Tell me in the comments. I read them.",
+   "pause": 0.12,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "WHICH ONE?",
+      "y": 190
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.05,
+     960,
+     600,
+     1.15
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Buck's still saying no to everything. If you want another one, the two tech giants that paid fake bills are right here.",
+   "pause": 1.2,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "wave",
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "at": 0.3,
+      "t": "WATCH NEXT",
+      "y": 180
+     }
+    ],
+    "cam": [
+     960,
+     600,
+     1.1,
+     960,
+     600,
+     1.2
+    ]
+   }
+  }
+ ]
+}
