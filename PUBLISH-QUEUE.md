@@ -10,3 +10,4 @@ channel, so this table is the only list of what is waiting. Every new vidIQ draf
 | 2027-01-01 18:07 -06:00 | Long | Google and Facebook Paid $122 Million in Fake Bills | 095869b8-3c40-4835-88f3-95aa04e4b901 | DONE youtu.be/7_JPHNVIIQs |
 | 2027-01-02 17:07 -06:00 | Short | They Paid $1.7 Billion for Snapple. Sold It for $300 Million. | 204f1b98-7729-4b75-9b2b-18185add0b84 | DONE youtu.be/7J6jf5-k7v8 |
 | 2027-01-03 17:07 -06:00 | Short | He Paid 10,000 Bitcoin for Two Pizzas | 2a2a86c1-d01a-4162-a5cc-28e9921c7841 | DONE youtu.be/Azu9MtNoT5Q |
+| 2027-01-05 18:07 -06:00 | Long | Every Level of Turning Down a Fortune | 0cc24c19-6015-45dd-97fd-28b576757edc | DONE youtu.be/ea4QkhjPCY8 |
