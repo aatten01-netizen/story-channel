@@ -1,0 +1,594 @@
+{
+ "meta": {
+  "title": "Coke Changed Its Recipe. It Lasted 79 Days.",
+  "post": "2027-01-06",
+  "description": "On April 23, 1985, Coca-Cola changed its formula for the first time in 99 years. Nearly 200,000 people had liked it in taste tests. Then it went on sale. The old Coke was back on July 11.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "new coke",
+   "coca cola",
+   "new coke 1985",
+   "business fails",
+   "marketing fail",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "The Coca-Cola Company, New Coke: the most memorable marketing blunder ever? - https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+  "ABC7 News, Beverage backlash: history of New Coke (launch April 23, 1985; return July 11, 1985) - https://abc7news.com/post/new-coke-ii-coca-cola-classic-history-of/5266029/"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "Coke changed its recipe. And people lost it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": [
+       1160,
+       960
+      ],
+      "act": "run",
+      "size": 1.3,
+      "then": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "newcan",
+      "x": 1150,
+      "y": 560,
+      "size": 75,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "NEW COKE",
+      "at": 0,
+      "y": -400,
+      "size": 230,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Calls. Protests. Panic buying. Over a soda.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankfront",
+    "cast": [],
+    "fx": [
+     {
+      "k": "crowd",
+      "act": "angry",
+      "y": 640
+     },
+     {
+      "k": "words",
+      "t": "BRING IT|BACK!",
+      "at": 0,
+      "y": -400,
+      "size": 200,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's 1985. Coke's been losing ground to Pepsi for years.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "crash",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So they cook up a new formula, and they test it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "newcan"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "On almost two hundred thousand people.",
+   "pause": 0.06,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 850,
+      "act": "hold",
+      "size": 1.15,
+      "item": "newcan",
+      "face": "happy"
+     },
+     {
+      "who": "buck",
+      "x": 1120,
+      "act": "cheer",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "200,000 PEOPLE",
+      "at": 0,
+      "y": -400,
+      "size": 180,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "On almost 200,000 people."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And they like it better!",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Easy call, right? In April, new Coke's in. Old Coke's gone.",
+   "pause": 0.06,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "point",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "newcan",
+      "x": 1160,
+      "y": 600,
+      "size": 60,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "First change in ninety nine years.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "newcan",
+      "x": 960,
+      "y": 600,
+      "size": 180,
+      "at": 0
+     },
+     {
+      "k": "words",
+      "t": "99 YEARS",
+      "at": 0,
+      "y": -400,
+      "size": 240,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     560,
+     1.1,
+     960,
+     520,
+     1.3
+    ]
+   },
+   "cap": "First change in 99 years."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The phones blow up.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "girl",
+      "x": 850,
+      "act": "phone",
+      "size": 1.15,
+      "face": "shock"
+     },
+     {
+      "who": "man",
+      "x": 1120,
+      "act": "phone",
+      "size": 1.15,
+      "flip": true,
+      "face": "shock"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "People start hoarding the old stuff.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3,
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "crate",
+      "x": 960,
+      "y": 700,
+      "size": 105,
+      "at": 0,
+      "back": true
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "One guy in Texas buys a thousand dollars' worth.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "farmer",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "crate",
+      "x": 960,
+      "y": 700,
+      "size": 105,
+      "at": 0,
+      "back": true
+     },
+     {
+      "k": "words",
+      "t": "$1,000",
+      "at": 0.4,
+      "y": -400,
+      "size": 250,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "One guy in Texas buys $1,000 worth."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "See, the test asked if it tasted good.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "think",
+      "size": 1.3
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It didn't show how people felt about losing the old one.",
+   "pause": 0.06,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "cola",
+      "face": "sad"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Seventy nine days in, Coke gives up.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "79 DAYS",
+      "at": 0,
+      "y": -400,
+      "size": 250,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "79 days in, Coke gives up."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The old recipe comes back. It makes the front page everywhere.",
+   "pause": 0.06,
+   "toon": {
+    "set": "grocery",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 850,
+      "act": "cheer",
+      "size": 1.15
+     },
+     {
+      "who": "girl",
+      "x": 1120,
+      "act": "cheer",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two hundred thousand people said yes. They just never asked the right question.",
+   "pause": 0.0,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "newcan",
+      "x": 1160,
+      "y": 560,
+      "size": 60,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "200,000 people said yes. They just never asked the right question."
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

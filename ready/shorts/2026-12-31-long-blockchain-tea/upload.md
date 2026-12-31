@@ -15,6 +15,6 @@ Sources:
 
 **Tags:** long blockchain, long island iced tea, crypto bubble, stock market, true story, shorts
 
-**Length:** 0:44
+**Length:** 0:48
 
 **Settings:** altered/synthetic content: YES (AI voice). Made for kids: NO. Upload captions.srt as English captions.

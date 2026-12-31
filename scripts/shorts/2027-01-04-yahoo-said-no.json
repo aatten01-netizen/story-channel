@@ -1,0 +1,547 @@
+{
+ "meta": {
+  "title": "Yahoo Said No to $44.6 Billion",
+  "post": "2027-01-04",
+  "description": "In February 2008 Microsoft offered $44.6 billion for Yahoo. The board said the offer was too low. Eight years later Yahoo agreed to sell its main business to Verizon for $4.83 billion, and the final price came in lower.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "yahoo",
+   "microsoft yahoo",
+   "verizon yahoo",
+   "business fails",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "NPR, Yahoo rejects Microsoft bid (Feb 11, 2008; $44.6 billion, 62 percent premium) - https://www.npr.org/2008/02/11/18878552/yahoo-rejects-microsoft-bid",
+  "ITPro, Timeline: how Microsoft and Yahoo nearly got together - https://www.itpro.com/194529/timeline-how-microsoft-and-yahoo-nearly-got-together",
+  "NPR, Verizon buys Yahoo for $4.8 billion (July 25, 2016) - https://www.npr.org/sections/thetwo-way/2016/07/25/487312798/verizon-buys-yahoo-for-4-8-billion-in-cash-touting-gains-in-mobile",
+  "Fortune, Verizon closes $4.48 billion Yahoo acquisition (June 13, 2017) - https://fortune.com/2017/06/13/verizon-closes-yahoo-acquisition/"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "Yahoo turned down forty four billion dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": [
+       760,
+       960
+      ],
+      "act": "run",
+      "size": 1.3,
+      "then": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$44.6 BILLION",
+      "at": 0,
+      "y": -400,
+      "size": 200,
+      "col": "#FFFFFF"
+     },
+     {
+      "k": "fly",
+      "n": 12,
+      "path": [
+       960,
+       760,
+       1330,
+       120
+      ],
+      "arc": 260
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Yahoo turned down $44 billion."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Then it sold for about a tenth of that.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Back in 2008, Yahoo's one of the biggest names on the internet.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "portal",
+      "x": 960,
+      "y": 640,
+      "size": 110,
+      "at": 0,
+      "back": true
+     },
+     {
+      "k": "words",
+      "t": "2008",
+      "at": 0,
+      "y": -400,
+      "size": 230,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Mail, news, sports, all of it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstblue",
+    "cast": [],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "portal",
+      "x": 960,
+      "y": 520,
+      "size": 150,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.1
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But Google's eating its lunch. And Microsoft wants in.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "think",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So Microsoft makes an offer. Forty four point six billion dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 960,
+      "act": "hold",
+      "size": 1.3,
+      "item": "offer",
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "So Microsoft makes an offer. $44.6 billion."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "That's sixty two percent more than the stock was worth the day before.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "+62%",
+      "at": 0,
+      "y": -400,
+      "size": 280,
+      "col": "#2FAE7B"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "That's 62% more than the stock was worth the day before."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Ten days later, the board answers.",
+   "pause": 0.3,
+   "toon": {
+    "set": "board",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "think",
+      "size": 1.3
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Ten days later, the board answers."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "No. Too low.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "TOO LOW",
+      "x": 960,
+      "y": -380,
+      "at": 0.1,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Microsoft walks away. And Yahoo keeps slipping.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.15
+     }
+    ],
+    "fx": [
+     {
+      "k": "chart",
+      "kind": "crash",
+      "box": [
+       700,
+       -330,
+       520,
+       330
+      ],
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Eight years go by. Verizon comes along.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 850,
+      "act": "sad",
+      "size": 1.15
+     },
+     {
+      "who": "son",
+      "x": [
+       1240,
+       1110
+      ],
+      "act": "idle",
+      "size": 1.15,
+      "then": "give",
+      "item": "cash",
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The price for Yahoo's main business? Under five billion.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankin",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "UNDER $5|BILLION",
+      "at": 0.4,
+      "y": -400,
+      "size": 190,
+      "col": "#FF6A5C"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The price for Yahoo's main business? Under $5 billion."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Now, to be fair, Yahoo kept its piece of Alibaba, and that was worth a fortune.",
+   "pause": 0.06,
+   "toon": {
+    "set": "bankfront",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "But the website everybody knew? Gone, for a fraction of that first offer.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "portal",
+      "x": 960,
+      "y": 760,
+      "size": 100,
+      "at": 0,
+      "back": true
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And it all goes back to one word. No.",
+   "pause": 0.0,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$44.6 BILLION",
+      "at": 0,
+      "y": -400,
+      "size": 200,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

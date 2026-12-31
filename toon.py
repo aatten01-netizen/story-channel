@@ -492,6 +492,8 @@ def court(c, t, n, far):
         grad(c, "#7A4B2E", "#936040")
         for x in range(-800, W + 900, 150):
             rect(c, x, 60, 110, 640, "#6B3F26", r=8, line=4)
+        if BUSY[0]:
+            return
         circ(c, 960, 270, 92, "#E8C268", 7)
         line(c, [(960, 215), (960, 325)], 9)
         line(c, [(905, 240), (1015, 240)], 9)
@@ -545,7 +547,8 @@ def _signstore(label, col):
         if far:
             rect(c, -900, 40, W + 1800, 190, col)
             for x in range(960 - 1240, W + 900, 620):
-                text(c, label, x, 140, 64)
+                if not BUSY[0]:
+                    text(c, label, x, 140, 64)
     return f
 
 
@@ -576,7 +579,7 @@ WEAR = {"buck": ("#2FAE7B", "#34495E", 0, "#6B4423", "short"), "crook": ("#3A3F4
         "boss": ("#FFFFFF", "#2E3440", 0, "#8E8E8E", "bald"), "ceo": ("#DDE6F2", "#1F2A44", 2, "#2A1D16", "side"),
         "cop": ("#2F4F8A", "#1B2D52", 3, "#1E1A17", "short"), "count": ("#22232B", "#22232B", 5, "#3A2A1E", "side"),
         "wolf": ("#F2F2F2", "#1F2A44", 0, "#C9CED4", "side"), "son": ("#9AD1B6", "#2E3440", 1, "#4A3020", "short"),
-        "son2": ("#F7D488", "#3B3F4A", 1, "#2A1D16", "curly"), "man": ("#E9833A", "#3F5873", 2, "#2A1D16", "short"),
+        "son2": ("#F7D488", "#3B3F4A", 1, "#2A1D16", "curly"), "man": ("#E9833A", "#3F5873", 1, "#7A4A28", "short"),
         "gov": ("#5E6B7D", "#2F3845", 4, "#1E1A17", "short"), "farmer": ("#C8452F", "#3D5A80", 0, "#8A6A3C", "short"),
         "buyer": ("#8FA3B8", "#3A3328", 1, "#5A4636", "side")}
 JACKET = {"boss": "#2E3440", "ceo": "#1F2A44", "wolf": "#1F2A44", "gov": "#2F3845", "count": "#22232B", "crook": "#2B2F3A"}
@@ -716,13 +719,14 @@ def person(c, a, t, p, dur):
             hs.append(hd)
         e = 0 if mono else 5
         pc, sc_, sk = (mono,) * 3 if mono else (wear[1], jacket or wear[0], skin)
-        ex = 9 if mono else 0
+        ex = 22 if mono else 0
         for hp, kn, ft in lg:                                        # legs + shoes
-            fat(c, [hp, kn, ft], u * .62 + ex, pc, e)
+            an_ = (lerp(kn[0], ft[0], .84), lerp(kn[1], ft[1], .84))    # pants stop at the ankle
+            fat(c, [hp, kn, an_], u * .62 + ex, pc, e)
             c.save()
-            c.translate(ft[0] + u * .25, ft[1] - u * .12)
-            c.scale(1, .55)
-            circ(c, 0, 0, u * .48 + ex / 2, mono or "#2A2A30", 0 if mono else 4)
+            c.translate(ft[0] + u * .2, ft[1] - u * .16)
+            c.scale(1, .56)
+            circ(c, 0, 0, u * .56 + ex / 2, mono or "#2A2A30", 0 if mono else 4)
             c.restore()
         # torso: shoulders wider than hips, a little shading on the far side
         top, bot = sh[1] - u * .05, hip[1] + u * .15
@@ -782,7 +786,7 @@ def person(c, a, t, p, dur):
     if halo:
         if cart:
             limbs_cartoon("#E9EDF7")
-            circ(c, head[0], head[1], u * 1.05 + 9, "#E9EDF7")
+            circ(c, head[0], head[1], u * 1.08 + 11, "#E9EDF7")
         else:
             limbs(lw + 9, "#E9EDF7")
             circ(c, head[0], head[1], u + lw / 2 + 4.5, "#E9EDF7")
@@ -805,7 +809,8 @@ def person(c, a, t, p, dur):
     hx, hy = head
     if cart:
         circ(c, hx, hy + u * .85, u * .28, skin, 4)                   # neck
-        circ(c, hx - u * .2, hy + u * .05, u * .26, skin, 4)          # ear (far side is hidden)
+        circ(c, hx - u * .98, hy + u * .16, u * .24, skin, 4)         # ear, on the back edge of the head
+        line(c, [(hx - u * 1.06, hy + u * .08), (hx - u * 1.0, hy + u * .24)], 3, shade(skin, .7))
         c.new_path()
         c.save()
         c.translate(hx, hy)
@@ -825,8 +830,6 @@ def person(c, a, t, p, dur):
         c.set_source_rgba(r_, g_, b_, .7)
         c.fill()
         c.restore()
-        circ(c, hx - u * .66, hy + u * .2, u * .2, skin, 4)
-        line(c, [(hx - u * .69, hy + u * .13), (hx - u * .62, hy + u * .26)], 3, shade(skin, .7))
         circ(c, hx + u * .52, hy + u * .3, u * .16, "#E88A80", 0, .45)  # blush
         st, hc = wear[4], wear[3]
         if st != "bald" and not any(look.get(k) for k in ("beanie", "fedora", "top", "straw", "cap")) or st in ("long", "curly"):
@@ -952,7 +955,7 @@ def person(c, a, t, p, dur):
     it = a.get("item")
     if it:
         if act == "hold":
-            ITEMS[it](c, (hands[0][0] + hands[1][0]) / 2, hands[0][1] - u * .3, u)
+            ITEMS[it](c, (hands[0][0] + hands[1][0]) / 2, hands[0][1] - u * .3 + u * {"cola": .85, "juice": .75}.get(it, 0), u)
         else:
             ITEMS[it](c, hands[1][0], hands[1][1], u)
     elif act == "phone":
@@ -1175,9 +1178,10 @@ def i_coin(c, x, y, u):
     """a gold bitcoin coin"""
     circ(c, x, y, u * .9, "#F4B942", 5)
     circ(c, x, y, u * .7, "#F7C95F", 3)
-    text(c, "B", x, y + u * .32, u * 1.0, "#B07A12", bold=True)
     for sg in (-1, 1):
-        line(c, [(x - u * .08 + sg * u * .1, y - u * .62), (x - u * .08 + sg * u * .1, y + u * .62)], 4, "#B07A12")
+        for a_, b_ in ((-.56, -.36), (.36, .56)):
+            line(c, [(x - u * .04 + sg * u * .11, y + a_ * u), (x - u * .04 + sg * u * .11, y + b_ * u)], u * .09, "#B07A12")
+    text(c, "B", x, y, u * .86, "#B07A12", bold=True)
 
 
 def i_server(c, x, y, u):
@@ -1279,7 +1283,67 @@ def i_search(c, x, y, u):
     rect(c, x - u * .45, y + u * .6, u * .9, u * .32, "#2F6DB5", r=u * .1, line=3)
 
 
-ITEMS.update(toybox=i_toybox, candy=i_candy, search=i_search)
+def i_offer(c, x, y, u):
+    """a fat envelope with a big money offer sticking out"""
+    rect(c, x - u * .95, y - u * 1.25, u * 1.9, u * 1.4, "#FFFFFF", r=u * .05, line=5)
+    text(c, "OFFER", x, y - u * .98, u * .34, "#2F6DB5", bold=True)
+    text(c, "$44.6B", x, y - u * .52, u * .5, "#1F8A4C", bold=True)
+    rect(c, x - u * 1.2, y - u * .2, u * 2.4, u * 1.4, "#F4B942", r=u * .08, line=5)
+    line(c, [(x - u * 1.15, y - u * .15), (x, y + u * .6), (x + u * 1.15, y - u * .15)], 5)
+
+
+def i_portal(c, x, y, u):
+    """a crowded 1990s home page (plain, no real logo)"""
+    rect(c, x - u * 1.6, y - u * 1.2, u * 3.2, u * 2.4, "#FFFFFF", r=u * .1, line=5)
+    rect(c, x - u * 1.6, y - u * 1.2, u * 3.2, u * .5, "#7C5CBF", r=u * .1, line=4)
+    text(c, "THE INTERNET", x, y - u * .95, u * .3, "#FFFFFF", bold=True)
+    for i, (t, col) in enumerate((("MAIL", "#4F93CC"), ("NEWS", "#E4604E"), ("SPORTS", "#2FAE7B"), ("STOCKS", "#F4B942"))):
+        bx, by = x - u * 1.45 + (i % 2) * u * 1.5, y - u * .52 + (i // 2) * u * .84
+        rect(c, bx, by, u * 1.4, u * .7, col, r=u * .06, line=3)
+        text(c, t, bx + u * .7, by + u * .35, u * .3, "#FFFFFF", bold=True)
+
+
+def i_newcan(c, x, y, u):
+    """a plain red soda can that just says NEW (no real logo)"""
+    rect(c, x - u * .55, y - u * 1.0, u * 1.1, u * 2.0, "#D9483B", r=u * .16, line=5)
+    rect(c, x - u * .45, y - u * 1.12, u * .9, u * .2, "#C3CCD4", r=u * .06, line=4)
+    rect(c, x - u * .45, y + u * .92, u * .9, u * .18, "#C3CCD4", r=u * .06, line=4)
+    rect(c, x - u * .55, y - u * .32, u * 1.1, u * .62, "#FFFFFF", line=3)
+    text(c, "NEW", x, y, u * .46, "#D9483B", bold=True)
+
+
+def i_crate(c, x, y, u):
+    """a stack of soda crates, somebody is hoarding"""
+    for r in range(3):
+        for q in range(3):
+            bx, by = x + (q - 1) * u * 1.15 - u * .55, y - r * u * .95
+            for b in range(3):
+                rect(c, bx + u * .12 + b * u * .32, by - u * .34, u * .2, u * .5, "#6B3F26", r=3, line=3)
+                rect(c, bx + u * .15 + b * u * .32, by - u * .42, u * .14, u * .1, "#F4B942", line=2)
+            rect(c, bx, by, u * 1.1, u * .6, "#D9483B", r=4, line=4)
+            rect(c, bx + u * .33, by + u * .18, u * .44, u * .16, "#8E2B22", r=4)
+
+
+def i_carfront(c, x, y, u):
+    """a 1950s car from the front, with the tall oval grille everybody laughed at"""
+    for sg in (-1, 1):
+        rect(c, x + sg * u * 1.05 - u * .22, y + u * .45, u * .44, u * .6, "#22252C", r=u * .1, line=4)
+    poly(c, [(x - u * .85, y - u * .35), (x - u * .62, y - u * 1.05), (x + u * .62, y - u * 1.05), (x + u * .85, y - u * .35)], "#BFE9FF", 5)
+    rect(c, x - u * 1.45, y - u * .4, u * 2.9, u * 1.05, "#E07A5F", r=u * .25, line=5)
+    for sg in (-1, 1):
+        circ(c, x + sg * u * .8, y - u * .05, u * .2, "#FFF6D0", 4)
+        circ(c, x + sg * u * 1.18, y - u * .05, u * .2, "#FFF6D0", 4)
+    c.save()
+    c.translate(x, y + u * .05)
+    c.scale(.55, 1)
+    circ(c, 0, 0, u * .6, "#C3CCD4", 6)
+    circ(c, 0, 0, u * .38, "#2B2F3A", 5)
+    c.restore()
+    rect(c, x - u * 1.5, y + u * .55, u * 3.0, u * .22, "#C3CCD4", r=u * .1, line=4)
+
+
+ITEMS.update(toybox=i_toybox, candy=i_candy, search=i_search, offer=i_offer, portal=i_portal, newcan=i_newcan, crate=i_crate,
+             carfront=i_carfront)
 
 
 # ---------- effects. world=True ones move with the camera ----------
@@ -1434,7 +1498,7 @@ def f_count(c, f, t, k, p):
     """Number that counts up. {"to": 70000, "pre": "$", "suf": "", "label": "..."}"""
     if k <= 0:
         return
-    q = 1 - (1 - min(1, k * f.get("rate", .22))) ** 3
+    q = 1 - (1 - min(1, k * (max(1.0, f.get("rate", .22)) if VERT[0] else f.get("rate", .22)))) ** 3
     v = f.get("from", 0) + (f["to"] - f.get("from", 0)) * q
     s = f.get("pre", "$") + f"{v:,.{f.get('dec', 0)}f}" + f.get("suf", "")
     y = f.get("y", 470)
@@ -1569,10 +1633,13 @@ def f_call(c, f, t, k, p):
 def f_chart(c, f, t, k, p):
     """Line chart that draws itself. {"kind": "up"|"steady"|"crash", "box": [...], "title"}"""
     x, y, w, h = f.get("box", [560, 140, 800, 480])
+    if VERT[0]:                                                      # Shorts: above the heads, never over a face
+        x, y, w, h = 660, min(y, -560), 600, 370
     rect(c, x, y, w, h, "#FFFFFF", r=14, line=8)
     if f.get("title"):
         text(c, f["title"], x + w / 2, y + 52, 44, INK)
-    q = ease(k * .12) if k > 0 else 0
+    left = f.get("_dur", 5) * (1 - f.get("at", 0))                  # always finishes before the cut
+    q = ease(k * .3 / max(.6, min(2.5, left * .62))) if k > 0 else 0
     pts = []
     for i in range(61):
         u = i / 60
@@ -1805,6 +1872,8 @@ def f_snow(c, f, t, k, p):
 
 CAP_Y, LIFT = 1330, 130                                              # Shorts: caption line, and how far the ground is raised
 MAXW = [1700]
+VERT = [False]                                                       # drawing a Short
+BUSY = [False]                                                       # big words on top: hide wall signs behind them
 FX = {"jet": (f_jet, 1), "snow": (f_snow, 1), "bigcap": (f_bigcap, 1), "tv": (f_tv, 1), "crowd": (f_crowd, 1), "prop": (f_prop, 1), "desk": (f_desk, 1), "table": (f_table, 1), "bubble": (f_bubble, 1), "fly": (f_fly, 1),
       "tag": (f_tag, 1), "sign": (f_sign, 1), "plane": (f_plane, 1), "chartw": (f_chart, 1), "callw": (f_call, 1),
       "rain": (f_rain, 1), "phone": (f_phone, 0), "words": (f_words, 0), "count": (f_count, 0), "stamp": (f_stamp, 0),
@@ -1835,6 +1904,8 @@ def frame(sc, t, dur, size=(W, H)):
     vertical = h > w
     base = h / H if vertical else w / W
     MAXW[0] = 1330 if vertical else 1700
+    VERT[0] = vertical
+    BUSY[0] = vertical and any(f["k"] in ("words", "count", "stamp", "chart") for f in sc.get("fx", []))
     name, night = sc.get("set", "living"), bool(sc.get("night"))
     cam = list(sc.get("cam") or shot_cam(sc) or [960, 540, 1.0, 960, 530, 1.07])
     if len(cam) == 3:
@@ -1863,12 +1934,12 @@ def frame(sc, t, dur, size=(W, H)):
         SETS[name](c, t, night, far)
         if not far:
             for f in fx:
-                if f["k"] in BACK:
+                if f["k"] in BACK or f.get("back"):
                     run(f, FX[f["k"]][0])
             for a in sc.get("cast", []):
                 person(c, dict(a, _env=sc.get("_env"), _night=name in DARK or (night and name in ("living", "bedroom", "office", "wallst"))), t, p, dur)
             for f in fx:
-                if f["k"] not in BACK and FX[f["k"]][1]:
+                if f["k"] not in BACK and not f.get("back") and FX[f["k"]][1]:
                     run(f, FX[f["k"]][0])
         c.restore()
     c.save()

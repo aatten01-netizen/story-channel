@@ -13,16 +13,13 @@ from concurrent.futures import ProcessPoolExecutor
 
 import sfx
 import toon
+import voice
 
 ROOT = pathlib.Path(__file__).parent
 FPS = 24
 
 
 SAY = {"Madoff": "Maydoff"}                                         # words the voice gets wrong: spelling it reads right
-VOICE = os.environ.get("VOICE", "am_michael")                       # Kokoro voice (free, Apache license)
-SPEED = float(os.environ.get("VOICE_SPEED", "1.07"))
-GAP = .16                                                           # extra breath after every line
-KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 
 
 _ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
@@ -62,35 +59,10 @@ def speak_years(text):
 
 
 
-def speak_all(lines, paths):
-    """Every line in the Kokoro voice (Andy, Dec 17: "make it sound human"). Finished lines are kept and reused."""
-    import numpy as np
-    k = None
-    for i, (text, path) in enumerate(zip(lines, paths)):
-        for a, b in SAY.items():
-            text = text.replace(a, b)
-        text = speak_years(text)
-        # people don't hold one steady speed: short punch lines slow down, long ones move along
-        n = len(text.split())
-        speed = round(SPEED * (.93 if n <= 6 else 1.0 if n <= 22 else 1.03), 3)
-        key, txt = f"{text}|{VOICE}|{speed}", path.with_suffix(".txt")
-        if path.exists() and txt.exists() and txt.read_text() == key:
-            continue
-        if k is None:
-            from kokoro_onnx import Kokoro
-            vd = ROOT / "voices"
-            vd.mkdir(exist_ok=True)
-            for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
-                if not (vd / f).exists():
-                    subprocess.run(["curl", "-fsSL", "-o", str(vd / f), KOKORO + f], check=True)
-            k = Kokoro(str(vd / "kokoro-v1.0.onnx"), str(vd / "voices-v1.0.bin"))
-        x, sr = k.create(text, voice=VOICE, speed=speed, lang="en-us")
-        with wave.open(str(path), "wb") as w:
-            w.setnchannels(1)
-            w.setsampwidth(2)
-            w.setframerate(sr)
-            w.writeframes((np.clip(x, -1, 1) * 32000).astype(np.int16).tobytes())
-        txt.write_text(key)
+def clean(text):
+    for a, b in SAY.items():
+        text = text.replace(a, b)
+    return speak_years(text)
 
 
 def secs(p):
@@ -98,25 +70,44 @@ def secs(p):
         return w.getnframes() / w.getframerate()
 
 
-def trim(path):
-    """Shorts: cut the dead air before and after the line, return the samples and the rate."""
+def samples(path):
     import numpy as np
     with wave.open(str(path)) as w:
-        sr, x = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), np.int16)
-    loud = np.flatnonzero(np.abs(x.astype(int)) > 500)
-    return x[max(0, loud[0] - int(.03 * sr)):loud[-1] + int(.07 * sr)], sr
+        return np.frombuffer(w.readframes(w.getnframes()), np.int16), w.getframerate()
 
 
-def word_times(say, sec):
-    """Split a line into caption groups of 1-3 words, timed by word length (pauses go after punctuation)."""
-    ws = say.split()
-    cost = [len(w.strip(".,?!")) + 2.2 + (5 if w[-1] in ".?!" else 3 if w[-1] in ",:" else 0) for w in ws]
-    cost[-1] -= 5 if ws[-1][-1] in ".?!" else 0
-    k, t, out, cur = (sec - .08) / sum(cost), .03, [], []
-    for w, q in zip(ws, cost):
-        cur.append((w.strip(".,:"), t, t + q * k))
-        t += q * k
-        if len(cur) == 3 or w[-1] in ".,?!:" or sum(len(a[0]) for a in cur) > 13:
+def real_times(say, cap, path):
+    """Caption groups timed by the voice itself. Falls back to word_times when the words can't be matched."""
+    x, sr = samples(path)
+    sec = len(x) / sr
+    ts = json.loads(path.with_suffix(".json").read_text())["words"]
+    sw, cw = say.split(), cap.split()
+    if len(ts) != len(sw):                                           # some words run together: share the time by length
+        cost, acc, marks = [len(w) + 1 for w in sw], 0, []
+        for q in cost:
+            marks.append((acc, acc + q))
+            acc += q
+        n = len(ts)
+        at = lambda u: ts[min(n - 1, int(u * n))][0] + (u * n - min(n - 1, int(u * n))) * (ts[min(n - 1, int(u * n))][1] - ts[min(n - 1, int(u * n))][0])
+        ts = [(at(a / acc), at(b / acc)) for a, b in marks]
+    if len(cw) != len(sw):                                           # "$440 million" vs the spoken words: line up the ends
+        import difflib
+        norm = lambda w: w.lower().strip(".,?!'")
+        out = [None] * len(cw)
+        for tag, a, b, c, d in difflib.SequenceMatcher(None, [norm(w) for w in sw], [norm(w) for w in cw], False).get_opcodes():
+            if tag == "equal":
+                for i in range(b - a):
+                    out[c + i] = ts[a + i]
+            elif d > c:
+                s0 = ts[a][0] if a < len(ts) else ts[-1][1]
+                s1 = ts[b - 1][1] if b > a else s0 + .1
+                for i in range(d - c):
+                    out[c + i] = (s0 + (s1 - s0) * i / (d - c), s0 + (s1 - s0) * (i + 1) / (d - c))
+        ts = out
+    out, cur = [], []
+    for i, (w, (a, b)) in enumerate(zip(cw, ts)):
+        cur.append((w.strip(".,:"), a, ts[i + 1][0] if i + 1 < len(cw) else sec))
+        if len(cur) == 3 or w[-1] in ".,?!:" or sum(len(q[0]) for q in cur) > 13:
             out.append(cur)
             cur = []
     return out + ([cur] if cur else [])
@@ -152,30 +143,22 @@ def build(path, short=False):
     size = (1080, 1920) if short else (1920, 1080)
     cores = os.cpu_count() or 2
     wavs = [vd / f"{i:03d}.wav" for i in range(len(scenes))]
-    speak_all([s["say"] for s in scenes], wavs)
+    voice.speak([s["say"] for s in scenes], wavs, clean, short)
     if "--voice-only" in sys.argv:
         return out
+    beats = [voice.beat_after(sc, scenes[i + 1] if i + 1 < len(scenes) else None, short) for i, sc in enumerate(scenes)]
+    frames = [max(8, round((secs(p) + b) * FPS)) for p, b in zip(wavs, beats)]
     if short:
         scenes[0]["toon"]["_open"] = True
-        # no dead air, word captions
-        cut = [trim(p) for p in wavs]
-        frames = [max(8, round((len(x) / r + s.get("pause", .06)) * FPS)) for s, (x, r) in zip(scenes, cut)]
-        for s, (x, r) in zip(scenes, cut):
-            s["toon"]["_cap"] = word_times(s.get("cap", s["say"]), len(x) / r)
-    else:
-        frames = [max(8, round((secs(p) + s.get("pause", .12) + GAP) * FPS)) for s, p in zip(scenes, wavs)]
+        for s, p in zip(scenes, wavs):
+            s["toon"]["_cap"] = real_times(s["say"], s.get("cap", s["say"]), p)
     durs = [n / FPS for n in frames]
     total = sum(durs)
     # voice: each line padded to its exact frame count, so picture and sound never drift
     import numpy as np
     sr, parts = None, []
     for i, (p, d) in enumerate(zip(wavs, durs)):
-        if short:
-            x, sr = cut[i]
-        else:
-            with wave.open(str(p)) as w:
-                sr = w.getframerate()
-                x = np.frombuffer(w.readframes(w.getnframes()), np.int16)
+        x, sr = samples(p)
         n = round(d * sr)
         parts.append(np.pad(x, (0, max(0, n - len(x))))[:n])
         # mouth shapes follow the voice: loudness per frame, 0-1
@@ -193,10 +176,19 @@ def build(path, short=False):
     # the bed ducks under the voice, then the whole mix is set to YouTube loudness
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out / "voice.wav"), "-i", str(out / "sfx.wav"),
                     "-filter_complex",
-                    "[0:a]aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=2:attack=12:release=160:makeup=1.6,"
-                    "asplit[v][k];[1:a]aresample=48000,volume=0.8[b];"
+                    # a warm, close voice: light touch only, so loud and soft words stay different
+                    "[0:a]aresample=48000,highpass=f=65,equalizer=f=160:t=q:w=1:g=2,equalizer=f=4200:t=q:w=1.2:g=-2,"
+                    "acompressor=threshold=-18dB:ratio=1.6:attack=25:release=220:makeup=1.2,"
+                    "aecho=1:0.9:11|19:0.05|0.03,asplit[v][k];[1:a]aresample=48000,volume=0.7[b];"
                     "[b][k]sidechaincompress=threshold=0.04:ratio=3:attack=15:release=250[d];"
-                    "[v][d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000",
+                    "[v][d]amix=inputs=2:duration=first:normalize=0",
+                    str(out / "mix.wav")], check=True)
+    # one volume change for the whole video (-14 LUFS), never a moving one: that is what flattened the voice before
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(out / "mix.wav"), "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    lufs = float(r[r.rindex("I:") + 2:].split()[0])
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out / "mix.wav"), "-af",
+                    f"volume={-14 - lufs:.2f}dB,alimiter=limit=0.84:attack=4:release=80:level=false,aresample=48000",
                     str(out / "audio.wav")], check=True)
     # pictures: split scenes into chunks, one worker per core
     jobs, cur, acc = [], [], 0

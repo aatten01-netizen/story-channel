@@ -1,0 +1,562 @@
+{
+ "meta": {
+  "title": "He Could Have Bought Google for $750,000",
+  "post": "2027-01-05",
+  "description": "In 1999 Google's founders were ready to sell to a website called Excite for about $750,000. Excite's boss passed, and he had a reason. The longer story, with five more famous no's, is on the channel.\n\nFull stories on the channel. Narrated with an AI voice. General information, not financial advice.",
+  "tags": [
+   "google",
+   "excite google",
+   "google 750000",
+   "business fails",
+   "money mistakes",
+   "true story",
+   "shorts"
+  ],
+  "no_product": true
+ },
+ "sources": [
+  "CNBC, Dotcom bubble CEO: why I passed on buying Google (2015) - https://www.cnbc.com/2015/03/02/dotcom-bubble-ceo-why-i-passed-on-buying-google.html",
+  "TechCrunch, When Google wanted to sell to Excite for under $1 million and they passed (2010) - https://techcrunch.com/2010/09/29/google-excite/",
+  "Fortune, Excite passed up buying Google for $750,000 in 1999 - https://fortune.com/2010/09/29/excite-passed-up-buying-google-for-750000-in-1999/",
+  "CNN Money, Excite@Home to file for Chapter 11 (Sept 28, 2001) - https://money.cnn.com/2001/09/28/deals/excite/index.htm"
+ ],
+ "scenes": [
+  {
+   "type": "text",
+   "text": "",
+   "say": "He could've bought Google for seven hundred fifty thousand dollars.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": [
+       760,
+       960
+      ],
+      "act": "run",
+      "size": 1.3,
+      "then": "shock"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "GOOGLE|$750,000",
+      "at": 0,
+      "y": -400,
+      "size": 180,
+      "col": "#FFFFFF"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "He could've bought Google for $750,000."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "All of it. And he said no.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NO",
+      "x": 960,
+      "y": -380,
+      "at": 0.45,
+      "size": 260
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's 1999. Two Stanford students have built a search engine.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "man",
+      "x": 850,
+      "act": "type",
+      "size": 1.15
+     },
+     {
+      "who": "son2",
+      "x": 1110,
+      "act": "point",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "oldpc",
+      "x": 960,
+      "y": 720,
+      "size": 60,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "It's really good. Hardly anybody's heard of it yet.",
+   "pause": 0.06,
+   "toon": {
+    "set": "garage",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "search",
+      "x": 960,
+      "y": 560,
+      "size": 110,
+      "at": 0,
+      "back": true
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "So they try to sell it.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": [
+       720,
+       850
+      ],
+      "act": "idle",
+      "size": 1.15,
+      "then": "give",
+      "item": "drive"
+     },
+     {
+      "who": "ceo",
+      "x": 1120,
+      "act": "think",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "They go to Excite, one of the hottest websites around.",
+   "pause": 0.06,
+   "toon": {
+    "set": "wallst",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "cheer",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "The price? A million bucks.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "man",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3,
+      "face": "happy"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$1 MILLION",
+      "at": 0.4,
+      "y": -400,
+      "size": 210,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "The price? $1 million."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Excite's boss says no.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "shrug",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "NO",
+      "x": 960,
+      "y": -380,
+      "at": 0.4,
+      "size": 220
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Okay. How about seven hundred fifty thousand?",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "son2",
+      "x": 960,
+      "act": "give",
+      "size": 1.3,
+      "item": "paper",
+      "face": "worried"
+     }
+    ],
+    "fx": [
+     {
+      "k": "words",
+      "t": "$750,000",
+      "at": 0.3,
+      "y": -400,
+      "size": 230,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "Okay. How about $750,000?"
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Still no.",
+   "pause": 0.25,
+   "toon": {
+    "set": "burstred",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "facepalm",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "STILL NO",
+      "x": 960,
+      "y": -380,
+      "at": 0.1,
+      "size": 200
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Here's his side. Google wanted Excite to rip out its own search, and use theirs.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "talk",
+      "size": 1.3,
+      "face": "worried"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He figured that'd wreck his company.",
+   "pause": 0.06,
+   "toon": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 850,
+      "act": "sad",
+      "size": 1.15
+     },
+     {
+      "who": "girl",
+      "x": 1120,
+      "act": "sad",
+      "size": 1.15,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "k": "prop",
+      "art": "trash",
+      "x": 985,
+      "y": 830,
+      "size": 40,
+      "at": 0
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "Two years later, his company went bankrupt anyway.",
+   "pause": 0.06,
+   "toon": {
+    "set": "dump",
+    "cast": [
+     {
+      "who": "ceo",
+      "x": 960,
+      "act": "sad",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "stamp",
+      "t": "BANKRUPT",
+      "x": 960,
+      "y": -380,
+      "at": 0.5,
+      "size": 180
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   },
+   "cap": "2 years later, his company went bankrupt anyway."
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "And Google? Worth trillions.",
+   "pause": 0.06,
+   "toon": {
+    "set": "burstdark",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "shock",
+      "size": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "k": "rain"
+     },
+     {
+      "k": "words",
+      "t": "TRILLIONS",
+      "at": 0.4,
+      "y": -400,
+      "size": 250,
+      "col": "#FFD84D"
+     }
+    ],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "text": "",
+   "say": "He's not even the worst one. That story's on the channel.",
+   "pause": 0.0,
+   "toon": {
+    "set": "living",
+    "cast": [
+     {
+      "who": "buck",
+      "x": 960,
+      "act": "point",
+      "size": 1.3,
+      "face": "smug"
+     }
+    ],
+    "fx": [],
+    "cam": [
+     960,
+     540,
+     1.0,
+     960,
+     530,
+     1.06
+    ]
+   }
+  }
+ ],
+ "style": {
+  "look": "toon"
+ },
+ "captions": false
+}

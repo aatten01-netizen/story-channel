@@ -87,7 +87,7 @@ sh("His team had built that search. He later said, I chose culture over opportun
    [bub("I chose culture over opportunity.",1250,300,.35,w=480)],shot="wide")
 sh("Excite went bankrupt a couple of years later. Google is now worth trillions.","burstdark",[P("boss",820,"sad")],
    [W("TRILLIONS",.45,y=190,size=200,col="#FFD84D")],WIDE)
-sh("Picture having that on your resume. The guy who could've owned Google for less than a house.","burstdark",[B(960,"facepalm")],
+sh("Picture having that on your resume. The guy who could've owned Google for seven hundred fifty thousand dollars.","burstdark",[B(960,"facepalm")],
    [W("LESS THAN A HOUSE",.4,y=190)],shot="close")
 sh("Seven hundred fifty grand. A lot of people pay that for a house today.","living",[B(760,"facepalm")],
    [F("count",.1,to=750000,label="all of Google")],[960,560,1,960,550,1.06],pause=.3)

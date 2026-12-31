@@ -1,75 +1,75 @@
 1
-00:00:00,000 --> 00:00:03,038
+00:00:00,000 --> 00:00:02,954
 A company that sold iced tea added one word
 
 2
-00:00:03,038 --> 00:00:05,738
+00:00:02,954 --> 00:00:05,580
 to its name. And its stock nearly tripled.
 
 3
-00:00:05,708 --> 00:00:10,636
+00:00:05,708 --> 00:00:11,006
 December 2017. Bitcoin is going crazy. Everybody wants in.
 
 4
-00:00:10,583 --> 00:00:13,591
+00:00:11,125 --> 00:00:14,418
 Meanwhile, Long Island Iced Tea is losing money.
 
 5
-00:00:13,541 --> 00:00:15,120
+00:00:14,541 --> 00:00:15,907
 So they make a change.
 
 6
-00:00:14,958 --> 00:00:16,878
+00:00:16,041 --> 00:00:18,008
 New name. Long Blockchain.
 
 7
-00:00:16,666 --> 00:00:19,695
+00:00:18,124 --> 00:00:21,347
 Same company. Still mostly selling iced tea.
 
 8
-00:00:19,541 --> 00:00:22,517
+00:00:21,458 --> 00:00:24,415
 The next morning the stock jumps about two hundred
 
 9
-00:00:22,517 --> 00:00:22,848
+00:00:24,415 --> 00:00:24,744
 percent.
 
 10
-00:00:22,666 --> 00:00:24,565
+00:00:24,874 --> 00:00:26,867
 In one day. Off one word.
 
 11
-00:00:24,499 --> 00:00:27,870
+00:00:27,083 --> 00:00:31,200
 Their plan? Buy a thousand bitcoin mining machines.
 
 12
-00:00:27,874 --> 00:00:29,496
+00:00:31,416 --> 00:00:32,741
 That deal never happened.
 
 13
-00:00:29,499 --> 00:00:32,936
+00:00:32,874 --> 00:00:36,391
 In 2018, the Nasdaq kicked the stock off its
 
 14
-00:00:32,936 --> 00:00:33,318
+00:00:36,391 --> 00:00:36,782
 exchange.
 
 15
-00:00:33,208 --> 00:00:36,774
+00:00:36,916 --> 00:00:40,508
 And in 2021, the SEC charged three people tied
 
 16
-00:00:36,774 --> 00:00:38,754
+00:00:40,508 --> 00:00:42,503
 to it with insider trading.
 
 17
-00:00:38,666 --> 00:00:41,197
+00:00:42,624 --> 00:00:45,030
 People who bought the hype were left holding a
 
 18
-00:00:41,197 --> 00:00:41,759
+00:00:45,030 --> 00:00:45,565
 tea company.
 
 19
-00:00:41,750 --> 00:00:44,288
+00:00:45,708 --> 00:00:48,722
 All because of one word. Blockchain.

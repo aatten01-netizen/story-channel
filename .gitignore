@@ -1,4 +1,5 @@
 out/*/audio.wav
+out/*/mix.wav
 out/*/voice/
 __pycache__/
 voices/*.onnx
