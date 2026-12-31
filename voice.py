@@ -32,7 +32,11 @@ def model():
             subprocess.run(["curl", "-fsSL", "-o", str(VD / f), URL + f], check=True)
     timed = VD / "kokoro-timed.onnx"
     if not timed.exists():                                           # expose how long each sound lasts
-        import onnx
+        try:
+            import onnx
+        except ImportError:
+            subprocess.run(["pip", "install", "-q", "onnx", "--break-system-packages"], check=True)
+            import onnx
         m = onnx.load(str(VD / "kokoro-v1.0.onnx"))
         m.graph.node.append(onnx.helper.make_node("Cast", ["/encoder/Clip_output_0"], ["duration"], to=7))
         m.graph.output.append(onnx.helper.make_tensor_value_info("duration", 7, None))

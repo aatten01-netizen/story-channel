@@ -9,13 +9,13 @@ Buck says no on every level.
 
 CHAPTERS
 0:00 Intro
-0:32 Level 1: The Partner
-1:47 Level 2: The Search Engine
-2:51 Level 3: The Candy
-3:48 Level 4: The Dvd Company
-4:51 Level 5: The Toys
-5:54 Level 6: The Giant
-7:01 What they had in common
+0:35 Level 1: The Partner
+1:53 Level 2: The Search Engine
+3:02 Level 3: The Candy
+4:04 Level 4: The Dvd Company
+5:09 Level 5: The Toys
+6:15 Level 6: The Giant
+7:26 What they had in common
 
 Sources are listed below. General information, not financial or investment advice.
 
@@ -41,6 +41,6 @@ Sources:
 
 **Tags:** every level of, turning down a fortune, yahoo microsoft, excite google, blockbuster netflix, ronald wayne, reeses pieces, star wars merchandise, biggest business mistakes, true story, money mistakes
 
-**Length:** 8:02
+**Length:** 8:31
 
 **Settings:** altered/synthetic content: YES (AI voice). Made for kids: NO. Upload captions.srt as English captions.

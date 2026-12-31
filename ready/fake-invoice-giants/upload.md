@@ -9,15 +9,15 @@ This is the true story of the fake invoice scam, told with Buck, plus how the sa
 
 CHAPTERS
 0:00 Intro
-0:26 How Big Companies Pay
-1:25 The Copycat Company
-2:03 The Paperwork
-2:56 The Money Moves
-4:15 Caught
-5:19 Not the Only One
-5:58 It Happens to Regular People
-6:58 Don't Be Next
-7:53 The Lesson
+0:27 How Big Companies Pay
+1:33 The Copycat Company
+2:12 The Paperwork
+3:09 The Money Moves
+4:36 Caught
+5:43 Not the Only One
+6:24 It Happens to Regular People
+7:30 Don't Be Next
+8:30 The Lesson
 
 Sources are listed below. General information, not financial or legal advice. If you sent money to a scammer, call your bank right away and report it at ic3.gov.
 
@@ -35,6 +35,6 @@ Sources:
 
 **Tags:** fake invoice scam, google facebook scam, business email compromise, bec scam, quanta computer scam, wire fraud, scam stories, true story, money mistakes, invoice fraud
 
-**Length:** 8:24
+**Length:** 9:02
 
 **Settings:** altered/synthetic content: YES (AI voice). Made for kids: NO. Upload captions.srt as English captions.

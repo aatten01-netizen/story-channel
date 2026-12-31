@@ -231,3 +231,20 @@ still for about 3 seconds in most Shorts, and the number often shows up a second
 ## PUBLISH QUEUE (Dec 28, 2026)
 Every vidIQ draft you create gets a WAITING row in PUBLISH-QUEUE.md (time with offset, type, title, full postId) in the same run,
 and DONE plus the link once it is published. The nightly task reads only that file. A draft with no row never goes up.
+
+## VOICE v2 + BUG FIXES (Andy, Dec 31, 2026: "the voice sounds too much AI", "fix little bugs"; newest, wins over older voice rules)
+- voice.py makes the voice now (install: pip install kokoro-onnx==0.7.0 onnx cairocffi scipy). It reads lines together as paragraphs, so
+  write scripts as talk that runs on: contractions ("Yahoo's", "that'd"), short answers ("No. Too low."), a question now and then.
+  Don't write every line as its own headline. "beat": .5 on a scene holds the silence after it. A Short over 55 s: VOICE_SPEED=1.08.
+- Never go back to single-line recording, speed over 1.1, or a moving loudness filter (dynamic loudnorm): that was the robot sound.
+- Voice stays am_michael until Andy picks from docs/voice-upgrade/ (A michael, B puck, C fenrir, D blend).
+- Fixed in toon.py: ear was drawn on the cheek, pants came out under the shoes, broken outlines in dark sets, the bitcoin B, charts over
+  faces and cut off before they finished, wrong numbers while counting, wall signs behind big words, checklists over people, empty first
+  frames. "back": true on a prop draws it behind the person: use it for big things (cars, crates) at size 95+, not toy size in front.
+- Look at two frames of EVERY shot (25% and 85%) before shipping.
+
+## FROM A VIDEO ANDY SENT (Dec 31, 2026; "AI cartoon niche", made by a company selling its own tool)
+Use: something goes wrong in the first second; Buck stars in every Short (same character, new story each time); a real twist near the end;
+one a day; AI label on; not made for kids. Under 70% "viewed" in YouTube Studio = the opening failed; people leaving halfway = the story did.
+Same story with a new coat of paint gets channels demonetized as repetitive: never reuse a script shape two days running.
+Don't use: fake "real photo" endings or made-up stories passed off as true. This channel's promise is that every story is real.

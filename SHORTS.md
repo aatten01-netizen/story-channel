@@ -16,3 +16,6 @@
 | 2027-01-01 | Ford Spent Years on a Car Nobody Wanted | scheduled Jan 1 5:07 PM CT, post 9a5da0ab, youtu.be/9FeNcJyfpe8 |
 | 2027-01-02 | They Paid $1.7 Billion for Snapple. Sold It for $300 Million. | built Dec 27; vidIQ draft for 5:07 PM CT (see LOG) |
 | 2027-01-03 | He Paid 10,000 Bitcoin for Two Pizzas | built Dec 27; vidIQ draft for 5:07 PM CT (see LOG) |
+| 2027-01-04 | Yahoo Said No to $44.6 Billion | built Dec 31; vidIQ draft 819409f4, waiting for Andy's OK |
+| 2027-01-05 | He Could Have Bought Google for $750,000 | built Dec 31; vidIQ draft 93b58761, waiting for Andy's OK |
+| 2027-01-06 | Coke Changed Its Recipe. It Lasted 79 Days. | built Dec 31; vidIQ draft a8bf5077, waiting for Andy's OK |
