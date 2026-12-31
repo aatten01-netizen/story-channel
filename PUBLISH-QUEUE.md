@@ -17,3 +17,8 @@ channel, so this table is the only list of what is waiting. Every new vidIQ draf
 
 HOLD rows are not WAITING: don't publish them until Andy says yes in chat and the row is changed to WAITING.
 Fixed versions of Dec 31-Jan 5 (new voice) are in ready/. Swapping them in also needs Andy's yes (iced tea draft: fef18212-b515-4e64-8e41-87b1f85557f7).
+
+NEW COKE, JAN 6 (Andy said yes Dec 31, with Roger only): get Roger's recording
+https://assets.vidiq.com/voiceovers/18b9bff2-337f-4044-bc1f-1a1284f3a9a3/abe189b1-c366-405b-8e09-ad0a134ad75b.mp3 (or the copy Andy attaches), run
+python3 mix_narrator.py ready/shorts/2027-01-06-new-coke-roger <mp3>, push, import to vidIQ, put the new video in draft a8bf5077 and schedule it for
+2027-01-06T17:07:00-06:00. The video in that draft right now is the OLD VOICE: never publish it as it is. Yahoo and Google stay on HOLD.
