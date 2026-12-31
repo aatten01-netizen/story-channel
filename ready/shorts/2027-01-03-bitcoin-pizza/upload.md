@@ -14,6 +14,6 @@ Sources:
 
 **Tags:** bitcoin pizza, bitcoin pizza day, laszlo hanyecz, crypto, true story, shorts
 
-**Length:** 0:53
+**Length:** 0:56
 
 **Settings:** altered/synthetic content: YES (AI voice). Made for kids: NO. Upload captions.srt as English captions.

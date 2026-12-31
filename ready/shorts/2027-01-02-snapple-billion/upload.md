@@ -14,6 +14,6 @@ Sources:
 
 **Tags:** snapple, quaker oats, worst acquisitions, business fails, true story, shorts
 
-**Length:** 0:54
+**Length:** 0:58
 
 **Settings:** altered/synthetic content: YES (AI voice). Made for kids: NO. Upload captions.srt as English captions.

@@ -14,6 +14,6 @@ Sources:
 
 **Tags:** ford edsel, edsel, biggest car flops, business fails, true story, shorts
 
-**Length:** 0:49
+**Length:** 0:56
 
 **Settings:** altered/synthetic content: YES (AI voice). Made for kids: NO. Upload captions.srt as English captions.

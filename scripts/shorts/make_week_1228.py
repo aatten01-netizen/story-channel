@@ -155,7 +155,7 @@ pizza = dict(meta=dict(title="He Paid 10,000 Bitcoin for Two Pizzas", post="2027
     S("May 22nd. He sends the ten thousand bitcoin.", "living", [P("man", 960, "give", item="phone", size=1.3)], [A("coin", 1140, 520, 50, .3)], cap="May 22nd. He sends the 10,000 bitcoin."),
     S("At the time, that's worth about forty one dollars.", "living", [P("man", 960, "hold", item="pizza", face="happy", size=1.3)], [N(41, "$", "", at=.3, col="#2FAE7B")], cap="At the time, that's worth about $41."),
     S("It's the first time anyone buys a real thing with bitcoin.", "burstblue", [], [A("pizza", 960, 640, 120), ST("FIRST EVER", .4, 170)]),
-    S("Then bitcoin takes off.", "wallst", [P("buck", 960, "shock", size=1.3)], [dict(k="chart", kind="up", box=[700, -330, 520, 330], at=.1)]),
+    S("Then bitcoin takes off.", "wallst", [P("buck", 960, "shock")], [dict(k="chart", kind="up", box=[700, -330, 520, 330], at=.1)]),
     S("A few years later, those coins are worth millions.", "bankin", [P("man", 960, "sad", size=1.3)], [A("coin", 1140, 520, 50)]),
     S("By 2025, at the top, they're worth more than a billion dollars.", "burstdark", [P("man", 960, "facepalm", size=1.3)], [N(1, "$", " BILLION+", at=.3, col=Y)], cap="By 2025, at the top, they're worth more than $1 billion."),
     S("He says he doesn't regret it. Somebody had to go first.", "bedroom", [P("man", 960, "shrug", size=1.3)], [A("pizza", 1240, 760, 45)], night=True),

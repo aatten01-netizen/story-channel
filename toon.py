@@ -1907,6 +1907,11 @@ def frame(sc, t, dur, size=(W, H)):
     VERT[0] = vertical
     BUSY[0] = vertical and any(f["k"] in ("words", "count", "stamp", "chart") for f in sc.get("fx", []))
     name, night = sc.get("set", "living"), bool(sc.get("night"))
+    cast = sc.get("cast", [])
+    if not vertical and cast and any(f["k"] == "list" for f in sc.get("fx", [])):    # a checklist never covers anybody
+        spots = [430] if len(cast) == 1 else [250, 600, 420][:len(cast)]
+        cast = [dict(a, x=spots[min(i, len(spots) - 1)]) for i, a in enumerate(cast)]
+        sc = dict(sc, cam=[960, 540, 1.0, 960, 540, 1.04])
     cam = list(sc.get("cam") or shot_cam(sc) or [960, 540, 1.0, 960, 530, 1.07])
     if len(cam) == 3:
         cam = cam + [cam[0], cam[1], cam[2] * 1.06]
@@ -1916,6 +1921,10 @@ def frame(sc, t, dur, size=(W, H)):
         cx += math.sin(t * 90) * 9                                   # the stamp lands: short shake
         cy += math.cos(t * 80) * 7
     fx = [dict(f, _dur=dur) for f in sc.get("fx", [])]
+    if not cast:                                                     # nobody in the shot: the words can't come in late
+        for f in fx:
+            if f["k"] in ("words", "count"):
+                f["at"] = min(f.get("at", 0), .04)
 
     def run(f, fn):
         k = (p - f.get("at", 0)) * dur / .3
@@ -1936,7 +1945,7 @@ def frame(sc, t, dur, size=(W, H)):
             for f in fx:
                 if f["k"] in BACK or f.get("back"):
                     run(f, FX[f["k"]][0])
-            for a in sc.get("cast", []):
+            for a in cast:
                 person(c, dict(a, _env=sc.get("_env"), _night=name in DARK or (night and name in ("living", "bedroom", "office", "wallst"))), t, p, dur)
             for f in fx:
                 if f["k"] not in BACK and not f.get("back") and FX[f["k"]][1]:
